@@ -1,0 +1,35 @@
+name: Update AION2 Characters
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"   # 30분마다 (UTC 기준). 정각 혼잡을 피하려 하단 오프셋 사용
+  workflow_dispatch: {}       # 수동 실행 버튼
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-characters
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Fetch latest character data (official AION2 API + aion2tool supplement)
+        run: python scripts/update_characters.py
+
+      - name: Commit if changed
+        run: |
+          git config user.name "aion2-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/characters.json assets
+          git diff --cached --quiet || git commit -m "chore: update character data [skip ci]"
+          git push
