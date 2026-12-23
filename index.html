@@ -1,419 +1,862 @@
-<!DOCTYPE html>
-<html lang="ko">
+<!doctype html>
+<html lang="ko" data-theme="dark">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>바바룽 · 해나리 & 찡아 | 아트레이아 원정 기록</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Noto+Serif+KR:wght@500;700;900&family=Noto+Sans+KR:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>트리니엘 · 내 캐릭터 정보 | 아이온2 대시보드</title>
+<meta name="description" content="아이온2 트리니엘 서버 7캐릭 내 캐릭터 정보 — 아이템 레벨, 전투력, 아툴 PVP 점수, 장비·날개·펫·칭호를 한 화면에.">
+<link rel="icon" type="image/svg+xml" href="https://rejoice.kr/favicon.svg">
 <style>
   :root{
-    --obsidian:#0b0c11;
-    --ash:#15171e;
-    --ash-2:#1c1f28;
-    --bone:#e9e3d6;
-    --stone:#8b8d97;
-    --violet:#8b6ae0;   /* 살성 - 그림자 자수정 */
-    --violet-dim:#4a3a75;
-    --crimson:#cf4b4a;  /* 검성 - 잔불의 진홍 */
-    --crimson-dim:#6e2c2c;
-    --line: rgba(233,227,214,0.09);
+    color-scheme: dark;
+    --bg-outer:#0d1117;
+    --bg-inner:#0d1117;
+    --panel:rgba(22,27,34,.95);
+    --panel-2:rgba(13,17,23,.72);
+    --border:rgba(255,255,255,.15);
+    --border-soft:rgba(255,255,255,.08);
+    --accent:#a78bfa;
+    --accent-strong:#ec4899;
+    --purple-light:#c4b5fd;
+    --blue-light:#60a5fa;
+    --text:#e6edf3;
+    --muted:#7d8590;
+    --bright:#ffffff;
+    --good:#4ade80;
+    --warn:#fbbf24;
+    --bad:#f87171;
+    --radius:16px;
   }
-  *{box-sizing:border-box; margin:0; padding:0;}
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
   body{
     background:
-      radial-gradient(1200px 600px at 15% -10%, rgba(139,106,224,0.12), transparent 60%),
-      radial-gradient(1200px 600px at 85% -10%, rgba(207,75,74,0.12), transparent 60%),
-      var(--obsidian);
-    color:var(--bone);
-    font-family:'Noto Sans KR', sans-serif;
-    line-height:1.6;
-    padding-bottom:80px;
+      radial-gradient(1100px 520px at 12% -8%, rgba(124,58,237,.22), transparent 60%),
+      radial-gradient(900px 480px at 92% -4%, rgba(236,72,153,.14), transparent 60%),
+      var(--bg-outer);
+    color:var(--text);
+    font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:15px; line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+    min-height:100vh;
   }
-  .eyebrow{
-    font-family:'Cinzel', serif;
-    letter-spacing:0.22em;
-    text-transform:uppercase;
-    font-size:11px;
-    font-weight:600;
+  a{color:var(--purple-light);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{width:100%;max-width:1360px;margin:0 auto;padding:0 20px}
+  /* ---------- header ---------- */
+  .site-header{
+    position:sticky; top:0; z-index:20;
+    background:rgba(13,17,23,.82);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--border-soft);
   }
-  h1,h2,h3{ font-family:'Noto Serif KR', serif; font-weight:900; letter-spacing:-0.01em; }
-  .mono{ font-family:'JetBrains Mono', monospace; }
-
-  /* ===== HERO ===== */
-  .hero{
-    position:relative;
-    min-height:78vh;
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    border-bottom:1px solid var(--line);
-    overflow:hidden;
+  .header-inner{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:10px;color:var(--bright);font-weight:800;font-size:19px;letter-spacing:-.01em}
+  .brand:hover{text-decoration:none}
+  .brand img{width:30px;height:30px;display:block;filter:drop-shadow(0 0 8px rgba(167,139,250,.45))}
+  .brand .server{
+    font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;
+    background:linear-gradient(135deg,rgba(167,139,250,.2),rgba(236,72,153,.18));
+    border:1px solid rgba(167,139,250,.45);color:var(--purple-light);
   }
-  .hero::before{ /* 결계 균열 */
-    content:"";
-    position:absolute; top:0; bottom:0; left:50%;
-    width:3px; transform:translateX(-50%);
-    background:linear-gradient(180deg, var(--violet), var(--bone) 48%, var(--crimson));
-    box-shadow:0 0 24px rgba(233,227,214,0.35);
-    z-index:5;
+  .header-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .hub-link{
+    font-size:13px;font-weight:700;color:var(--text);
+    padding:8px 12px;border:1px solid var(--border);border-radius:10px;background:var(--panel-2);
   }
-  .side{
-    padding:64px 48px;
-    display:flex; flex-direction:column; justify-content:center;
-    position:relative;
+  .hub-link:hover{border-color:var(--accent);text-decoration:none;color:var(--bright)}
+  .btn{
+    font:inherit;font-weight:800;font-size:13px;cursor:pointer;
+    padding:9px 14px;border-radius:10px;border:1px solid transparent;
+    color:#140b23;background:linear-gradient(135deg,var(--accent),var(--accent-strong));
+    box-shadow:0 6px 20px rgba(124,58,237,.28);
+    transition:filter .15s ease, transform .05s ease;
   }
-  .side.left{ background:linear-gradient(120deg, rgba(139,106,224,0.10), transparent 70%); align-items:flex-end; text-align:right; }
-  .side.right{ background:linear-gradient(240deg, rgba(207,75,74,0.10), transparent 70%); align-items:flex-start; text-align:left; }
-  .side .eyebrow.v{ color:var(--violet); }
-  .side .eyebrow.c{ color:var(--crimson); }
-  .role-tag{
-    display:inline-block; margin-top:14px;
-    padding:5px 14px; border:1px solid currentColor; border-radius:2px;
-    font-family:'Cinzel',serif; font-size:11px; letter-spacing:0.15em;
+  .btn:hover{filter:brightness(1.08)}
+  .btn:active{transform:translateY(1px)}
+  .btn[disabled]{opacity:.6;cursor:progress}
+  .btn.ghost{background:var(--panel-2);color:var(--text);border-color:var(--border);box-shadow:none}
+  .btn.ghost:hover{border-color:var(--accent);color:var(--bright)}
+  /* ---------- kpi ---------- */
+  .kpi-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:22px 0 10px}
+  .kpi{
+    background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);
+    padding:16px 18px;position:relative;overflow:hidden;
   }
-  .charname{ font-size:clamp(40px,6vw,64px); margin-top:18px; line-height:1.05; }
-  .charname .job{ display:block; font-size:0.42em; color:var(--stone); font-weight:500; margin-top:8px; letter-spacing:0.02em; }
-  .side p.desc{ max-width:380px; margin-top:18px; color:var(--stone); font-size:14.5px; }
-  .side .linkbtn{
-    margin-top:26px; font-family:'Cinzel',serif; font-size:11px; letter-spacing:0.12em;
-    text-decoration:none; color:var(--bone); border-bottom:1px solid var(--stone); padding-bottom:4px;
-    transition:.2s;
+  .kpi::after{content:"";position:absolute;inset:0;background:linear-gradient(135deg,rgba(167,139,250,.08),transparent 55%);pointer-events:none}
+  .kpi .k-label{font-size:12px;color:var(--muted);font-weight:700;letter-spacing:.02em;display:flex;align-items:center;gap:6px}
+  .kpi .k-value{font-size:26px;font-weight:900;color:var(--bright);letter-spacing:-.02em;margin-top:4px;line-height:1.2;font-variant-numeric:tabular-nums}
+  .kpi .k-sub{font-size:12px;color:var(--muted);margin-top:2px}
+  .kpi.hero .k-value{background:linear-gradient(135deg,#fff,var(--purple-light) 60%,var(--accent-strong));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .meta-line{font-size:12.5px;color:var(--muted);display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+  .meta-line b{color:var(--text)}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--good);display:inline-block;box-shadow:0 0 8px var(--good);margin-right:4px;vertical-align:middle}
+  /* ---------- toolbar ---------- */
+  .toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:8px 0 16px}
+  .chips{display:flex;gap:8px;flex-wrap:wrap}
+  .chip{
+    font:inherit;font-size:13px;font-weight:700;cursor:pointer;
+    padding:7px 13px;border-radius:999px;border:1px solid var(--border);
+    background:var(--panel-2);color:var(--text);display:inline-flex;align-items:center;gap:6px;
   }
-  .side.left .linkbtn:hover{ color:var(--violet); border-color:var(--violet); }
-  .side.right .linkbtn:hover{ color:var(--crimson); border-color:var(--crimson); }
-  .hero-footer{
-    position:absolute; bottom:22px; left:0; right:0; text-align:center;
-    font-family:'Cinzel',serif; font-size:11px; letter-spacing:0.3em; color:var(--stone); z-index:6;
+  .chip .c-dot{width:8px;height:8px;border-radius:50%;background:currentColor}
+  .chip:hover{border-color:var(--accent);color:var(--bright)}
+  .chip.active{background:linear-gradient(135deg,rgba(167,139,250,.28),rgba(236,72,153,.22));border-color:var(--accent);color:var(--bright);box-shadow:0 0 0 1px rgba(167,139,250,.25) inset}
+  .chip .count{font-size:11px;color:var(--muted);font-weight:700}
+  .chip.active .count{color:var(--purple-light)}
+  .sortbox{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted);font-weight:700}
+  select{
+    font:inherit;font-size:13px;font-weight:700;color:var(--text);
+    background:var(--panel-2);border:1px solid var(--border);border-radius:10px;padding:8px 10px;cursor:pointer;
   }
-
-  /* ===== SECTION SHELL ===== */
-  .wrap{ max-width:1080px; margin:0 auto; padding:0 32px; }
-  section.block{ padding:72px 0; border-bottom:1px solid var(--line); }
-  .block-head{ display:flex; align-items:baseline; gap:16px; margin-bottom:36px; }
-  .block-head .num{ font-family:'JetBrains Mono',monospace; color:var(--stone); font-size:13px; }
-  .block-head h2{ font-size:clamp(24px,3vw,32px); }
-  .block-head .rule{ flex:1; height:1px; background:var(--line); }
-
-  /* ===== BUILD TABS ===== */
-  .tabs{ display:flex; gap:10px; margin-bottom:28px; }
-  .tab{
-    font-family:'Cinzel',serif; font-size:12px; letter-spacing:0.1em;
-    padding:10px 20px; border:1px solid var(--line); border-radius:2px; cursor:pointer;
-    background:var(--ash); color:var(--stone); transition:.2s;
+  select:focus-visible,.chip:focus-visible,.btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  /* ---------- grid & cards ---------- */
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(285px,1fr));gap:18px;padding-bottom:10px}
+  .card{
+    background:var(--panel);border:1px solid var(--border);border-radius:18px;overflow:hidden;
+    display:flex;flex-direction:column;position:relative;
+    transition:transform .16s ease,border-color .16s ease,box-shadow .16s ease;
   }
-  .tab.active[data-c="v"]{ color:var(--violet); border-color:var(--violet-dim); background:rgba(139,106,224,0.08); }
-  .tab.active[data-c="c"]{ color:var(--crimson); border-color:var(--crimson-dim); background:rgba(207,75,74,0.08); }
-
-  .buildpanel{ display:none; }
-  .buildpanel.active{ display:grid; grid-template-columns:1.1fr 1fr; gap:36px; }
-  @media (max-width:760px){ .buildpanel.active{ grid-template-columns:1fr; } .hero{ grid-template-columns:1fr; } .hero::before{ display:none; } .side{ align-items:flex-start!important; text-align:left!important; padding:44px 24px; } }
-
-  .card{ background:var(--ash); border:1px solid var(--line); border-radius:4px; padding:26px 28px; }
-  .card h3{ font-size:16px; margin-bottom:14px; color:var(--bone); }
-  .card h3 .tag{ font-family:'JetBrains Mono',monospace; font-size:11px; color:var(--stone); font-weight:400; margin-left:8px;}
-  .card ol, .card ul{ padding-left:18px; color:var(--stone); font-size:14px; }
-  .card li{ margin-bottom:8px; }
-  .card li b{ color:var(--bone); font-weight:700; }
-  .skillgrid{ display:flex; flex-wrap:wrap; gap:8px; margin-top:6px; }
-  .pill{ font-family:'JetBrains Mono',monospace; font-size:11.5px; padding:5px 10px; border-radius:20px; border:1px solid var(--line); color:var(--stone); }
-  .cycle{ margin-top:20px; padding-top:18px; border-top:1px dashed var(--line); }
-  .cycle .flow{ display:flex; flex-wrap:wrap; align-items:center; gap:6px; font-size:13px; color:var(--bone); margin-top:8px;}
-  .cycle .flow span.arrow{ color:var(--stone); }
-
-  /* ===== PATCH NOTES ===== */
-  .patchlist{ display:flex; flex-direction:column; gap:18px; }
-  .patchitem{ display:grid; grid-template-columns:110px 1fr; gap:20px; padding:18px 0; border-bottom:1px solid var(--line); }
-  .patchitem:last-child{ border-bottom:none; }
-  .patchdate{ font-family:'JetBrains Mono',monospace; color:var(--stone); font-size:13px; }
-  .patchitem h4{ font-family:'Noto Serif KR',serif; font-size:16px; margin-bottom:6px; }
-  .patchitem p{ color:var(--stone); font-size:14px; }
-  .badge{ display:inline-block; font-family:'Cinzel',serif; font-size:10px; letter-spacing:0.1em; padding:3px 9px; border-radius:20px; margin-right:6px; margin-bottom:8px; }
-  .badge.new{ background:rgba(139,106,224,0.15); color:var(--violet); border:1px solid var(--violet-dim); }
-  .badge.class{ background:rgba(207,75,74,0.15); color:var(--crimson); border:1px solid var(--crimson-dim); }
-
-  /* ===== MARKET ===== */
-  .marketgrid{ display:grid; grid-template-columns:repeat(auto-fit, minmax(220px,1fr)); gap:16px; }
-  .marketcard{ background:var(--ash); border:1px solid var(--line); border-radius:4px; padding:20px; }
-  .marketcard .label{ font-family:'Cinzel',serif; font-size:11px; letter-spacing:0.1em; color:var(--stone); margin-bottom:10px; display:block;}
-  .marketcard a{ color:var(--bone); text-decoration:none; font-weight:700; font-size:15px; }
-  .marketcard a:hover{ color:var(--violet); }
-  .marketcard p{ font-size:13px; color:var(--stone); margin-top:8px; }
-  .note{ margin-top:22px; padding:16px 18px; background:rgba(207,75,74,0.06); border:1px solid var(--crimson-dim); border-radius:4px; font-size:13.5px; color:var(--stone); }
-
-  /* ===== LINK HUB ===== */
-  .linktable{ width:100%; border-collapse:collapse; }
-  .linktable tr{ border-bottom:1px solid var(--line); }
-  .linktable td{ padding:16px 8px; font-size:14px; vertical-align:top; }
-  .linktable td.site{ font-family:'Noto Serif KR',serif; font-weight:700; width:200px; }
-  .linktable a{ color:var(--violet); text-decoration:none; font-family:'JetBrains Mono',monospace; font-size:12.5px; }
-  .linktable a:hover{ text-decoration:underline; }
-  .linktable td.desc{ color:var(--stone); }
-
-  footer{ text-align:center; padding:48px 0 0; color:var(--stone); font-size:12px; font-family:'JetBrains Mono',monospace; }
-
-  /* ===== LIVE FEED ===== */
-  .feedgrid{ display:grid; grid-template-columns:repeat(3, 1fr); gap:20px; }
-  @media (max-width:820px){ .feedgrid{ grid-template-columns:1fr; } }
-  .feedcol h3{ font-size:15px; margin-bottom:14px; padding-bottom:10px; border-bottom:1px solid var(--line); }
-  .feedcol ul{ list-style:none; display:flex; flex-direction:column; gap:10px; }
-  .feedcol a{ color:var(--bone); text-decoration:none; font-size:13.5px; line-height:1.5; display:block; }
-  .feedcol a:hover{ color:var(--violet); }
-  .feedcol .empty{ color:var(--stone); font-size:13px; }
-  .feed-meta{ display:flex; justify-content:space-between; align-items:center; margin-bottom:20px; }
-  .feed-meta .ts{ font-family:'JetBrains Mono',monospace; font-size:12px; color:var(--stone); }
-  .feed-meta button{
-    font-family:'Cinzel',serif; font-size:11px; letter-spacing:0.1em; color:var(--bone);
-    background:var(--ash); border:1px solid var(--line); border-radius:2px; padding:8px 16px; cursor:pointer;
+  .card:hover{transform:translateY(-3px);border-color:rgba(167,139,250,.55);box-shadow:0 14px 34px rgba(0,0,0,.45),0 0 0 1px rgba(167,139,250,.18) inset}
+  .card-media{position:relative;aspect-ratio:1/1;background:#05070b;overflow:hidden}
+  .card-media img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s ease}
+  .card:hover .card-media img{transform:scale(1.035)}
+  .card-media .grad{position:absolute;inset:auto 0 0 0;height:46%;background:linear-gradient(to top,rgba(13,17,23,.96),rgba(13,17,23,.35) 55%,transparent);pointer-events:none}
+  .media-top{position:absolute;top:10px;left:10px;right:10px;display:flex;justify-content:space-between;gap:8px;z-index:2}
+  .badges{display:flex;gap:6px;flex-wrap:wrap}
+  .badge{
+    font-size:11px;font-weight:800;padding:3px 8px;border-radius:999px;letter-spacing:.01em;
+    background:rgba(13,17,23,.72);border:1px solid var(--border);color:var(--text);backdrop-filter:blur(6px);
   }
-  .feed-meta button:hover{ border-color:var(--violet); color:var(--violet); }
+  .badge.race-asmo{color:#fca5a5;border-color:rgba(248,113,113,.5);background:rgba(127,29,29,.35)}
+  .badge.race-elyos{color:#93c5fd;border-color:rgba(96,165,250,.5);background:rgba(30,64,175,.35)}
+  .badge.job{color:var(--jc,#c4b5fd);border-color:color-mix(in srgb,var(--jc,#a78bfa) 55%,transparent);background:color-mix(in srgb,var(--jc,#a78bfa) 16%,rgba(13,17,23,.7))}
+  .badge.lv{color:var(--bright);border-color:var(--border);background:rgba(13,17,23,.72)}
+  .no-img{background:radial-gradient(circle at 50% 30%,color-mix(in srgb,var(--jc,#a78bfa) 38%,#05070b),#05070b 72%)}
+  .no-img img{display:none}
+  .fallback{
+    display:none;position:absolute;inset:0;flex-direction:column;align-items:center;justify-content:center;gap:8px;
+    color:var(--bright);text-align:center;padding:20px;
+  }
+  .no-img .fallback{display:flex}
+  .fallback .fb-ring{
+    width:104px;height:104px;border-radius:50%;display:grid;place-items:center;
+    font-size:44px;font-weight:900;color:#0d1117;
+    background:linear-gradient(135deg,var(--jc,#a78bfa),#fff3);
+    border:3px solid color-mix(in srgb,var(--jc,#a78bfa) 70%,#fff);
+    box-shadow:0 0 34px color-mix(in srgb,var(--jc,#a78bfa) 55%,transparent);
+  }
+  .fallback .fb-job{font-size:14px;font-weight:800;letter-spacing:.04em;color:var(--purple-light)}
+  .fallback .fb-sub{font-size:12px;color:var(--muted)}
+  .card-body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:12px;flex:1}
+  .card-head{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
+  .card-name{margin:0;font-size:21px;font-weight:900;color:var(--bright);letter-spacing:-.01em;line-height:1.2}
+  .card-guild{font-size:12.5px;color:var(--muted);font-weight:600;margin-top:2px;display:flex;align-items:center;gap:5px}
+  .card-guild b{color:var(--purple-light);font-weight:800}
+  .rank-pill{
+    font-size:11.5px;font-weight:800;color:var(--text);white-space:nowrap;
+    padding:4px 8px;border-radius:8px;border:1px solid var(--border);background:var(--panel-2);
+  }
+  .stats{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .stat{
+    background:var(--panel-2);border:1px solid var(--border-soft);border-radius:12px;padding:9px 11px;min-width:0;
+  }
+  .stat .s-label{font-size:11px;color:var(--muted);font-weight:700;display:flex;align-items:center;gap:4px;white-space:nowrap}
+  .stat .s-value{font-size:18px;font-weight:900;color:var(--bright);font-variant-numeric:tabular-nums;letter-spacing:-.01em;line-height:1.25;margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .stat .s-value small{font-size:11px;font-weight:700;color:var(--muted);margin-left:2px}
+  .stat.accent{border-color:rgba(167,139,250,.4);background:linear-gradient(135deg,rgba(167,139,250,.14),rgba(22,27,34,.7))}
+  .stat.accent .s-value{color:var(--purple-light)}
+  .stat.pvp .s-value{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+  .tier{font-size:11px;font-weight:900;padding:1px 6px;border-radius:6px;border:1px solid var(--border);background:rgba(13,17,23,.6)}
+  .tier.silver{color:#e5e7eb;border-color:rgba(203,213,225,.6)}
+  .tier.bronze{color:#f0b27a;border-color:rgba(214,138,66,.6)}
+  .tier.gold{color:#fde68a;border-color:rgba(251,191,36,.6)}
+  .tier.none{color:var(--muted)}
+  .card-foot{margin-top:auto;display:flex;gap:8px;padding-top:2px}
+  .card-foot .btn{flex:1;text-align:center;display:inline-flex;align-items:center;justify-content:center;gap:4px;text-decoration:none;font-size:13px;padding:10px 10px}
+  .card.notfound{border-style:dashed;border-color:rgba(255,255,255,.22);opacity:.96}
+  .card.notfound .card-media{aspect-ratio:1/0.72}
+  .note-box{font-size:12.5px;color:var(--muted);line-height:1.55;background:rgba(13,17,23,.6);border:1px solid var(--border-soft);border-radius:10px;padding:10px 12px}
+  .note-box b{color:var(--text)}
+  .similar{display:flex;align-items:center;gap:8px;justify-content:space-between;border:1px solid rgba(251,191,36,.35);background:rgba(120,53,15,.22);border-radius:10px;padding:9px 11px;font-size:12.5px}
+  .similar b{color:#fde68a;font-size:14px}
+  /* ---------- footer ---------- */
+  .site-footer{margin:30px 0 34px;padding-top:18px;border-top:1px solid var(--border-soft);color:var(--muted);font-size:12.5px;line-height:1.7}
+  .site-footer b{color:var(--text)}
+  .site-footer .row{display:flex;gap:14px;flex-wrap:wrap;justify-content:space-between}
+  /* ---------- modal ---------- */
+  .modal-backdrop{
+    position:fixed;inset:0;z-index:60;background:rgba(4,6,10,.78);backdrop-filter:blur(4px);
+    display:none;align-items:flex-start;justify-content:center;padding:28px 14px;overflow-y:auto;
+  }
+  .modal-backdrop.open{display:flex}
+  .modal{
+    width:100%;max-width:980px;background:#11151d;border:1px solid var(--border);border-radius:20px;
+    box-shadow:0 30px 80px rgba(0,0,0,.6);overflow:hidden;position:relative;
+  }
+  .modal-close{
+    position:absolute;top:12px;right:12px;z-index:3;
+    width:38px;height:38px;border-radius:50%;border:1px solid var(--border);
+    background:rgba(13,17,23,.78);color:var(--bright);font-size:20px;line-height:1;cursor:pointer;
+  }
+  .modal-close:hover{border-color:var(--accent)}
+  .m-head{
+    display:flex;gap:18px;padding:20px 20px 16px;align-items:center;
+    background:linear-gradient(135deg,rgba(124,58,237,.22),rgba(236,72,153,.10) 55%,transparent);
+    border-bottom:1px solid var(--border-soft);
+  }
+  .m-portrait{width:112px;height:112px;border-radius:16px;overflow:hidden;border:2px solid var(--jc,#a78bfa);flex:0 0 auto;background:#05070b;position:relative}
+  .m-portrait img{width:100%;height:100%;object-fit:cover;display:block}
+  .m-title{min-width:0;flex:1}
+  .m-title h2{margin:2px 0 4px;font-size:26px;font-weight:900;color:var(--bright);letter-spacing:-.02em}
+  .m-meta{font-size:13px;color:var(--muted);display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+  .m-meta b{color:var(--text)}
+  .m-links{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+  .m-body{padding:18px 20px 22px;display:flex;flex-direction:column;gap:20px}
+  .sec-title{font-size:13px;font-weight:800;color:var(--purple-light);letter-spacing:.04em;margin:0 0 10px;display:flex;align-items:center;gap:8px}
+  .sec-title::before{content:"";width:4px;height:14px;border-radius:2px;background:linear-gradient(180deg,var(--accent),var(--accent-strong))}
+  .sec-title small{font-weight:600;color:var(--muted);font-size:11.5px;letter-spacing:0}
+  .m-kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+  .m-kpi{background:var(--panel-2);border:1px solid var(--border-soft);border-radius:12px;padding:11px 12px}
+  .m-kpi .l{font-size:11px;color:var(--muted);font-weight:700}
+  .m-kpi .v{font-size:20px;font-weight:900;color:var(--bright);font-variant-numeric:tabular-nums;letter-spacing:-.01em;line-height:1.25}
+  .m-kpi .s{font-size:11px;color:var(--muted)}
+  .m-kpi.hl{border-color:rgba(167,139,250,.45);background:linear-gradient(135deg,rgba(167,139,250,.16),rgba(22,27,34,.7))}
+  .m-kpi.hl .v{color:var(--purple-light)}
+  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .panel{background:var(--panel-2);border:1px solid var(--border-soft);border-radius:14px;padding:14px 16px}
+  .bar-row{display:flex;align-items:center;gap:10px;font-size:12.5px;margin-bottom:7px}
+  .bar-row:last-child{margin-bottom:0}
+  .bar-row .bl{width:74px;color:var(--muted);font-weight:700;white-space:nowrap}
+  .bar-row .track{flex:1;height:8px;border-radius:99px;background:rgba(255,255,255,.08);overflow:hidden}
+  .bar-row .fill{height:100%;border-radius:99px;background:linear-gradient(90deg,var(--accent),var(--accent-strong));min-width:3px}
+  .bar-row .bv{width:56px;text-align:right;font-weight:800;color:var(--bright);font-variant-numeric:tabular-nums;white-space:nowrap}
+  .rank-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px}
+  .rank-item{background:rgba(13,17,23,.65);border:1px solid var(--border-soft);border-radius:10px;padding:8px 10px;font-size:12px}
+  .rank-item .rl{color:var(--muted);font-weight:700;font-size:11px}
+  .rank-item .rv{font-weight:900;color:var(--bright);font-size:14px}
+  .rank-item .rs{color:var(--muted);font-size:11px}
+  .hex-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .hex-item{background:rgba(13,17,23,.65);border:1px solid var(--border-soft);border-radius:10px;padding:8px 10px;display:flex;justify-content:space-between;align-items:baseline;gap:6px}
+  .hex-item .hl{font-size:12px;color:var(--muted);font-weight:700}
+  .hex-item .hv{font-size:14px;font-weight:900;color:var(--bright);font-variant-numeric:tabular-nums}
+  .stat-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .stat-cell{background:rgba(13,17,23,.65);border:1px solid var(--border-soft);border-radius:10px;padding:8px 10px;font-size:12px}
+  .stat-cell .sn{color:var(--muted);font-weight:700;font-size:11px;display:flex;justify-content:space-between}
+  .stat-cell .sv{font-size:16px;font-weight:900;color:var(--bright);font-variant-numeric:tabular-nums}
+  .stat-cell .se{color:var(--muted);font-size:11px;line-height:1.4;margin-top:2px}
+  .god-stats{display:flex;flex-wrap:wrap;gap:6px}
+  .god-chip{font-size:11.5px;font-weight:700;border:1px solid var(--border-soft);background:rgba(13,17,23,.65);border-radius:8px;padding:4px 8px;color:var(--text)}
+  .god-chip b{color:var(--purple-light);margin-left:4px}
+  .gear-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .gear-item{display:flex;gap:9px;align-items:center;background:rgba(13,17,23,.65);border:1px solid var(--border-soft);border-radius:10px;padding:7px 9px;min-width:0}
+  .gear-item img{width:38px;height:38px;border-radius:8px;object-fit:cover;background:#05070b;flex:0 0 auto}
+  .gear-item .gi{min-width:0;flex:1}
+  .gear-item .gs{font-size:11px;color:var(--muted);font-weight:700}
+  .gear-item .gn{font-size:12.5px;font-weight:800;color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .gear-item .gl{font-size:11px;color:var(--purple-light);font-weight:800;white-space:nowrap}
+  .arcana-row{display:flex;flex-wrap:wrap;gap:6px}
+  .arcana-chip{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:700;background:rgba(13,17,23,.65);border:1px solid var(--border-soft);border-radius:999px;padding:3px 8px 3px 4px}
+  .arcana-chip img{width:22px;height:22px;border-radius:50%;object-fit:cover}
+  .dae-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .dae-row{display:flex;align-items:center;gap:8px;font-size:12px}
+  .dae-row .dn{width:62px;font-weight:700;color:var(--text);white-space:nowrap}
+  .dae-row .track{flex:1;height:7px;border-radius:99px;background:rgba(255,255,255,.08);overflow:hidden}
+  .dae-row .fill{height:100%;background:linear-gradient(90deg,#60a5fa,var(--accent));border-radius:99px}
+  .dae-row .dv{width:62px;text-align:right;font-variant-numeric:tabular-nums;color:var(--muted);font-weight:700}
+  .title-list{display:flex;flex-direction:column;gap:8px}
+  .title-item{background:rgba(13,17,23,.65);border:1px solid var(--border-soft);border-radius:10px;padding:8px 10px;font-size:12px}
+  .title-item .tn{font-weight:800;color:var(--text)}
+  .title-item .ts{color:var(--muted);font-size:11.5px;margin-top:2px}
+  .kv{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:13px}
+  .kv dt{color:var(--muted);font-weight:700}
+  .kv dd{margin:0;color:var(--text)}
+  .petwing{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .pw{display:flex;gap:9px;align-items:center;background:rgba(13,17,23,.65);border:1px solid var(--border-soft);border-radius:10px;padding:8px 10px}
+  .pw img{width:40px;height:40px;border-radius:8px;object-fit:cover;background:#05070b}
+  .pw .pl{font-size:11px;color:var(--muted);font-weight:700}
+  .pw .pn{font-size:13px;font-weight:800;color:var(--text)}
+  .pw .ps{font-size:11px;color:var(--purple-light);font-weight:700}
+  .m-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;font-size:12px;color:var(--muted);border-top:1px solid var(--border-soft);padding-top:14px}
+  /* ---------- toast ---------- */
+  .toast{
+    position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);z-index:90;
+    background:rgba(17,21,29,.96);border:1px solid var(--border);border-radius:12px;
+    padding:11px 16px;font-size:13px;font-weight:700;color:var(--bright);
+    box-shadow:0 14px 40px rgba(0,0,0,.5);opacity:0;pointer-events:none;transition:opacity .2s ease,transform .2s ease;max-width:92vw;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .toast.err{border-color:rgba(248,113,113,.6)}
+  /* ---------- responsive ---------- */
+  @media (max-width:1024px){
+    .kpi-row{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .m-kpis{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .two-col{grid-template-columns:1fr}
+    .gear-grid{grid-template-columns:1fr}
+  }
+  @media (max-width:680px){
+    body{font-size:14px}
+    .wrap{padding:0 14px}
+    .kpi-row{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+    .kpi{padding:12px 13px}
+    .kpi .k-value{font-size:20px}
+    .grid{grid-template-columns:1fr;gap:14px}
+    .header-inner{padding:10px 0}
+    .brand{font-size:16px}
+    .hub-link{padding:7px 9px;font-size:12px}
+    .btn{padding:8px 11px;font-size:12.5px}
+    .m-head{padding:16px 14px 12px;gap:12px}
+    .m-portrait{width:84px;height:84px}
+    .m-title h2{font-size:21px}
+    .m-body{padding:14px 14px 18px}
+    .m-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .stat-grid,.hex-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .rank-grid{grid-template-columns:1fr}
+    .dae-grid{grid-template-columns:1fr}
+    .petwing{grid-template-columns:1fr}
+  }
 </style>
 </head>
 <body>
 
-  <!-- HERO -->
-  <div class="hero">
-    <div class="side left">
-      <span class="eyebrow v">본캐 · 살성 · MAIN</span>
-      <div class="charname">해나리<span class="job">암살자, 배후의 그림자</span></div>
-      <span class="role-tag" style="color:var(--violet)">치명타 · 백어택 딜러</span>
-      <p class="desc">문양을 각인하고 터뜨려 폭딜을 꽂는 근접 어쌔신. 은신과 회피로 살아남고, 등을 잡는 순간 전투가 끝난다.</p>
-      <a class="linkbtn" href="https://aion2.plaync.com/ko-kr/characters/2018/lrXpidRveDSY43S2JfjQrn5-7djFW8svH8khm86-RgM=" target="_blank">공식 캐릭터 정보실 →</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="./">
+      <img src="https://rejoice.kr/favicon.svg" alt="" width="30" height="30">
+      <span class="server">트리니엘</span>
+      <span>내 캐릭터 정보</span>
+    </a>
+    <div class="header-actions">
+      <a class="hub-link" href="https://rejoice.kr/">rejoice.kr 허브 →</a>
+      <button class="btn" id="refresh-btn" type="button" title="최신 data/characters.json 을 다시 불러옵니다">🔄 실시간 새로고침</button>
     </div>
-    <div class="side right">
-      <span class="eyebrow c">부캐 · 검성 · SUB</span>
-      <div class="charname">찡아<span class="job">대검전사, 흔들리지 않는 창날</span></div>
-      <span class="role-tag" style="color:var(--crimson)">근접 브루저 · 흡혈딜탱</span>
-      <p class="desc">붙어서 끊임없이 내려친다. 흡혈로 버티고, 지켈의 축복이 도는 순간 폭발적인 연계가 쏟아진다.</p>
-      <a class="linkbtn" href="https://aion2.plaync.com/ko-kr/characters/index" target="_blank">공식 캐릭터 검색 →</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="kpi-row" id="kpi-row" aria-label="요약"></section>
+  <div class="meta-line" id="meta-line"></div>
+
+  <section class="toolbar">
+    <div class="chips" id="job-chips" role="tablist" aria-label="직업 필터"></div>
+    <div class="sortbox">
+      <label for="sort-select">정렬</label>
+      <select id="sort-select">
+        <option value="default">등록순</option>
+        <option value="combat_power">전투력순</option>
+        <option value="item_level">아이템 레벨순</option>
+        <option value="pvp">아툴 PVP 점수순</option>
+      </select>
     </div>
-    <div class="hero-footer">바바룽 서버 · 마족 · AION2 원정 기록</div>
-  </div>
+  </section>
 
-  <div class="wrap">
+  <section class="grid" id="grid" aria-live="polite"></section>
 
-    <!-- BUILD -->
-    <section class="block">
-      <div class="block-head"><span class="num">01</span><h2>빌드 · 스킬트리</h2><span class="rule"></span></div>
-
-      <div class="tabs">
-        <div class="tab active" data-c="v" onclick="showTab('assassin')">살성 · 해나리</div>
-        <div class="tab" data-c="c" onclick="showTab('gladiator')">검성 · 찡아</div>
+  <footer class="site-footer">
+    <div class="row">
+      <div>
+        <b>출처</b> · AION2 공식 캐릭터 정보실 API (<a href="https://aion2.plaync.com/ko-kr/characters/index" target="_blank" rel="noopener">aion2.plaync.com</a>) ·
+        아툴 (<a href="https://www.aion2tool.com/" target="_blank" rel="noopener">aion2tool.com</a>) 스코어 참고
       </div>
+      <div><a href="https://rejoice.kr/">rejoice.kr</a></div>
+    </div>
+    <div style="margin-top:8px">
+      아이온2 공식 API는 다른 도메인 브라우저에서의 직접 호출(CORS)을 허용하지 않아,
+      GitHub Actions가 <b>30분마다</b> 서버측에서 최신 정보를 조회해 <code>data/characters.json</code>을 자동 갱신합니다.
+      <b>🔄 실시간 새로고침</b>을 누르면 가장 최근에 갱신된 데이터를 즉시 다시 불러옵니다.
+      아툴 PVP 점수·랭킹 퍼센트는 아툴 페이지에서만 계산되는 값으로 2026-12-23 확인 스냅샷입니다.
+    </div>
+  </footer>
+</main>
 
-      <div id="assassin" class="buildpanel active">
-        <div class="card">
-          <h3>핵심 메커니즘 <span class="tag">PVE 기준</span></h3>
-          <p style="color:var(--stone); font-size:14px;">평타·스킬로 <b>문양</b>을 쌓고 → <b>문양 폭발</b>로 대상을 기절시킨 뒤 → <b>심장 찌르기</b>를 무한 난사(치명타가 터질 때마다 재사용 대기시간 초기화)하는 구조. 심장 찌르기 16레벨 확보 전후로 화력 차이가 크므로, 초반에는 장비의 '+스킬 레벨' 옵션 확보가 최우선입니다.</p>
-          <div class="cycle">
-            <div class="eyebrow" style="color:var(--stone)">딜 사이클</div>
-            <div class="flow">
-              <span>실명(오프너)</span><span class="arrow">→</span><span>평타/강공격으로 문양 각인</span><span class="arrow">→</span><span>문양 폭발(기절)</span><span class="arrow">→</span><span style="color:var(--violet)">환영 분신 + 심장 찌르기 난사</span>
-            </div>
-          </div>
-        </div>
-        <div class="card">
-          <h3>20레벨 우선 투자</h3>
-          <div class="skillgrid">
-            <span class="pill">심장 찌르기</span><span class="pill">기습</span><span class="pill">빠른 베기</span><span class="pill">문양 폭발</span>
-          </div>
-          <h3 style="margin-top:22px;">핵심 패시브 · 버프</h3>
-          <ul>
-            <li><b>트리니엘의 비수</b> — 스킬 피해·쿨감, 후방 공격 시 피해 50% 증가</li>
-            <li><b>환영 분신</b> — 10초간 추가 피해 딜소스, 극딜 타이밍 필수</li>
-            <li><b>신속의 계약</b> — 전투 속도 증가로 문양 적립 가속</li>
-            <li><b>맹수의 송곳니</b> — 보스 그로기 게이지 대량 삭감</li>
-          </ul>
-        </div>
-      </div>
-
-      <div id="gladiator" class="buildpanel">
-        <div class="card">
-          <h3>핵심 메커니즘 <span class="tag">PVE 기준</span></h3>
-          <p style="color:var(--stone); font-size:14px;">'붙어서 끊임없이 때리는' 컨셉의 근접 브루저. <b>지켈의 축복</b>이 사실상 0티어 버프이며 15레벨 이상을 목표로 합니다. 흡혈 스킬로 유지력을 확보하고, 넘어짐(CC)으로 딜 각을 만드는 것이 핵심입니다.</p>
-          <div class="cycle">
-            <div class="eyebrow" style="color:var(--stone)">딜 사이클</div>
-            <div class="flow">
-              <span>발목 격파로 접근</span><span class="arrow">→</span><span>전투 준비 버프 가동</span><span class="arrow">→</span><span style="color:var(--crimson)">지켈의 축복 + 분쇄 파동</span><span class="arrow">→</span><span>재시전 초기화 연계</span>
-            </div>
-          </div>
-        </div>
-        <div class="card">
-          <h3>필수 스킬 구성</h3>
-          <div class="skillgrid">
-            <span class="pill">지켈의 축복</span><span class="pill">분쇄 파동</span><span class="pill">절단의 맹타</span><span class="pill">유린의 검(16↑)</span><span class="pill">내려찍기(16~20)</span>
-          </div>
-          <h3 style="margin-top:22px;">PvE 스티그마 세팅</h3>
-          <ul>
-            <li><b>균형의 갑옷 · 지켈의 축복</b> — 15레벨, 여유되면 20레벨까지</li>
-            <li><b>돌격 자세 · 막기 · 경로 폭발</b> — 접근/생존/그로기 대응용</li>
-            <li><b>유린의 검</b> — 피해의 30% 생명력 흡수, 막기·회피 무시</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- PATCH -->
-    <section class="block">
-      <div class="block-head"><span class="num">02</span><h2>최신 업데이트</h2><span class="rule"></span></div>
-      <div class="patchlist">
-        <div class="patchitem">
-          <div class="patchdate">2026.07.01</div>
-          <div>
-            <span class="badge new">챕터1 오픈</span><span class="badge class">신규 지역</span>
-            <h4>Chapter 1. 모래와 서리의 땅</h4>
-            <p>천족 신규 영지 '엘테넨', 마족 신규 영지 '모르헤임'이 추가되었습니다. 베르테론/알트가르드 영웅 퀘스트 완료 후 생성되는 공간 이동 포탈로 진입하며, 레벨·아이템 레벨·전투력 조건이 필요합니다. 신규 영지는 챕터1-1차/2차로 순차 공개됩니다.</p>
-          </div>
-        </div>
-        <div class="patchitem">
-          <div class="patchdate">2026.06.14</div>
-          <div>
-            <span class="badge class">신규 클래스</span>
-            <h4>권성 예고 (여름 쇼케이스)</h4>
-            <p>주먹과 발을 사용하는 격투 클래스 '권성' 공개. 정신력 대신 '분노' 자원을 사용하며, 분노를 모아 터뜨리면 폭주 상태로 돌입해 스킬 세트가 변경되는 것이 핵심 메커니즘입니다.</p>
-          </div>
-        </div>
-        <div class="patchitem">
-          <div class="patchdate">진행 중</div>
-          <div>
-            <span class="badge new">시즌 전환</span>
-            <h4>챕터1 1차 어비스 매칭 · 데바 패스 3종</h4>
-            <p>시즌3 매칭 체계가 챕터1 1차 어비스 매칭으로 전환되었고(홈 서버 정보·아티팩트 점령전·서버 우세 현황 반영), 성장 지원용 데바 패스 3종(불꽃의 유산 · 영웅의 초대장 · 환영의 첫 만남)이 진행 중입니다.</p>
-          </div>
-        </div>
-      </div>
-      <div class="note">패치노트는 매주 수요일 정기점검과 함께 갱신됩니다. 최신 원문은 <a href="https://aion2.plaync.com/ko-kr/board/update/list" style="color:var(--crimson)">공식 업데이트 게시판</a>에서 확인하세요.</div>
-    </section>
-
-    <!-- MARKET -->
-    <section class="block">
-      <div class="block-head"><span class="num">03</span><h2>시세 · 경매장</h2><span class="rule"></span></div>
-      <p style="color:var(--stone); font-size:14px; margin-bottom:24px;">경매장 시세는 서버별로 실시간 변동됩니다. 인게임 경매장이 가장 정확하며, 아래 사이트에서 키나 시세·아이템 거래가를 참고할 수 있습니다.</p>
-      <div class="marketgrid">
-        <div class="marketcard">
-          <span class="label">KINA RATE</span>
-          <a href="https://gamebit.co.kr/aion" target="_blank">게임비트 – 아이온2 키나 시세</a>
-          <p>서버별 실시간 키나 시세·차트·등락률·거래량</p>
-        </div>
-        <div class="marketcard">
-          <span class="label">ACCOUNT / ITEM</span>
-          <a href="https://www.jeo8gye.com/trade/list?game_code=210" target="_blank">저팔계 – 시세확인</a>
-          <p>서버·직업별 계정 시세 및 감정 서비스</p>
-        </div>
-        <div class="marketcard">
-          <span class="label">MARKETPLACE</span>
-          <a href="https://www.itemmania.com/buy/all/aion2" target="_blank">아이템매니아</a>
-          <p>키나·큐나·다이아·아이템·계정 통합 거래</p>
-        </div>
-        <div class="marketcard">
-          <span class="label">MARKETPLACE</span>
-          <a href="https://www.itembay.com/item/sell/game-3603" target="_blank">아이템베이</a>
-          <p>게임머니·아이템·계정 판매 리스트</p>
-        </div>
-      </div>
-      <div class="note" style="border-color:var(--violet-dim); background:rgba(139,106,224,0.06);">개인 간 거래 사이트는 사기 위험이 있으니 공식 경매장·검증된 채널 이용을 권장합니다.</div>
-    </section>
-
-    <!-- LIVE FEED -->
-    <section class="block">
-      <div class="block-head"><span class="num">04</span><h2>인벤 실시간 소식</h2><span class="rule"></span></div>
-      <div class="feed-meta">
-        <span class="ts" id="feed-ts">불러오는 중…</span>
-        <button onclick="loadFeed()">새로고침</button>
-      </div>
-      <div class="feedgrid" id="feed-grid">
-        <div class="feedcol"><h3>살성 게시판</h3><ul class="empty"><li>불러오는 중…</li></ul></div>
-        <div class="feedcol"><h3>검성 게시판</h3><ul class="empty"><li>불러오는 중…</li></ul></div>
-        <div class="feedcol"><h3>자유 게시판(패치노트 등)</h3><ul class="empty"><li>불러오는 중…</li></ul></div>
-      </div>
-      <div class="note" style="border-color:var(--violet-dim); background:rgba(139,106,224,0.06);">
-        GitHub Actions가 매시간 인벤 게시판의 최신 글 제목만 자동으로 수집합니다. 본문은 저작권상 가져오지 않으니, 제목 클릭 시 원문으로 이동해서 확인하세요.
-      </div>
-    </section>
-
-    <!-- LINK HUB -->
-    <section class="block" style="border-bottom:none;">
-      <div class="block-head"><span class="num">05</span><h2>정보 사이트 모음</h2><span class="rule"></span></div>
-      <table class="linktable">
-        <tr>
-          <td class="site">공식 캐릭터 정보실</td>
-          <td class="desc">캐릭터 스탯·장비·아르카나 확인. 본캐 링크는 상단 히어로에 고정.</td>
-          <td><a href="https://aion2.plaync.com/ko-kr/characters/index" target="_blank">바로가기</a></td>
-        </tr>
-        <tr>
-          <td class="site">아툴 (aion2tool)</td>
-          <td class="desc">캐릭터 검색·랭킹·직업별 통계, 스펙업 순서·PVP 세팅 추천</td>
-          <td><a href="https://aion2tool.com/" target="_blank">바로가기</a></td>
-        </tr>
-        <tr>
-          <td class="site">아온이 (aon2.info)</td>
-          <td class="desc">캐릭터 검색·랭킹·통계 비공식 정보 사이트</td>
-          <td><a href="https://www.aon2.info/" target="_blank">바로가기</a></td>
-        </tr>
-        <tr>
-          <td class="site">아이온잉 (aion.ing)</td>
-          <td class="desc">캐릭터 리뷰, 강화 시뮬레이터, 큐나 계산기</td>
-          <td><a href="https://aion.ing/p/sr/" target="_blank">바로가기</a></td>
-        </tr>
-        <tr>
-          <td class="site">아이온2 인벤</td>
-          <td class="desc">직업별 게시판, 패치노트, 공략 · 살성/검성 게시판 다수</td>
-          <td><a href="https://aion2.inven.co.kr/" target="_blank">바로가기</a></td>
-        </tr>
-        <tr>
-          <td class="site">스킬 시뮬레이터</td>
-          <td class="desc">인벤 DB, 스킬트리 직접 조합해보기</td>
-          <td><a href="https://aion2.inven.co.kr/db/skillsimulator/193" target="_blank">바로가기</a></td>
-        </tr>
-      </table>
-    </section>
-
-    <footer>
-      2026.07.03 기준 수집 정보 · 다음 대화에서 "업데이트해줘"라고 하면 최신 정보로 다시 갱신해 드립니다.
-    </footer>
-  </div>
+<div class="modal-backdrop" id="modal-backdrop" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" id="modal"></div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
-function showTab(id){
-  document.querySelectorAll('.buildpanel').forEach(p=>p.classList.remove('active'));
-  document.getElementById(id).classList.add('active');
-  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
-  event.currentTarget.classList.add('active');
-}
+(function () {
+  "use strict";
 
-const FEED_ORDER = ['assassin','gladiator','general'];
+  var STATE = { data: null, job: "all", sort: "default", modalId: null };
 
-async function loadFeed(){
-  const ts = document.getElementById('feed-ts');
-  const grid = document.getElementById('feed-grid');
-  ts.textContent = '불러오는 중…';
-  try{
-    const res = await fetch('./data/latest.json', { cache: 'no-store' });
-    if(!res.ok) throw new Error('데이터 없음');
-    const data = await res.json();
-    ts.textContent = '마지막 업데이트 · ' + (data.updated_at || '알 수 없음');
+  var JOB_COLORS = {
+    "살성": "#c084fc",
+    "검성": "#f87171",
+    "마도성": "#fbbf24",
+    "정령성": "#2dd4bf",
+    "궁성": "#4ade80",
+    "수호성": "#60a5fa",
+    "권성": "#fb923c"
+  };
 
-    grid.innerHTML = FEED_ORDER.map(key => {
-      const board = data.boards && data.boards[key];
-      const label = board ? board.label : key;
-      const posts = board && board.posts ? board.posts : [];
-      const items = posts.length
-        ? posts.map(p => `<li><a href="${p.url}" target="_blank">${escapeHtml(p.title)}</a></li>`).join('')
-        : `<li class="empty">아직 수집된 글이 없어요.</li>`;
-      return `<div class="feedcol"><h3>${escapeHtml(label)}</h3><ul>${items}</ul></div>`;
-    }).join('');
-  }catch(err){
-    ts.textContent = '피드를 아직 불러올 수 없어요 (첫 자동 실행 전이거나 오류)';
-    grid.innerHTML = FEED_ORDER.map(key =>
-      `<div class="feedcol"><h3>${key}</h3><ul class="empty"><li>데이터 준비 중입니다.</li></ul></div>`
-    ).join('');
+  function esc(v) {
+    if (v === null || v === undefined) return "";
+    return String(v)
+      .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
   }
-}
+  function num(v) {
+    if (v === null || v === undefined || isNaN(Number(v))) return "—";
+    return Number(v).toLocaleString("ko-KR");
+  }
+  function jobColor(job) { return JOB_COLORS[job] || "#a78bfa"; }
+  function $(id) { return document.getElementById(id); }
 
-function escapeHtml(str){
-  return String(str).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-}
+  function toast(msg, isErr) {
+    var el = $("toast");
+    el.textContent = msg;
+    el.classList.toggle("err", !!isErr);
+    el.classList.add("show");
+    clearTimeout(toast._t);
+    toast._t = setTimeout(function () { el.classList.remove("show"); }, 3200);
+  }
 
-loadFeed();
+  /* ---------------- data ---------------- */
+  async function fetchData(bust) {
+    var url = "data/characters.json" + (bust ? "?t=" + Date.now() : "");
+    var res = await fetch(url, { cache: "no-store" });
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    return res.json();
+  }
+
+  /* ---------------- render: KPI ---------------- */
+  function renderKpis() {
+    var d = STATE.data;
+    var chars = d.characters || [];
+    var ok = chars.filter(function (c) { return c.status === "ok"; });
+    var maxCp = Math.max.apply(null, ok.map(function (c) { return c.combat_power || 0; }));
+    var maxIl = Math.max.apply(null, ok.map(function (c) { return c.item_level || 0; }));
+    var cpChar = ok.find(function (c) { return c.combat_power === maxCp; });
+    var ilChar = ok.find(function (c) { return c.item_level === maxIl; });
+    var meta = d.meta || {};
+    $("kpi-row").innerHTML =
+      '<div class="kpi">' +
+        '<div class="k-label">등록 캐릭터</div>' +
+        '<div class="k-value">' + ok.length + ' <span style="font-size:15px;color:var(--muted)">/ ' + chars.length + '</span></div>' +
+        '<div class="k-sub">' + (chars.length - ok.length > 0 ? "미등록 " + (chars.length - ok.length) + "명 포함" : "전원 등록") + '</div>' +
+      '</div>' +
+      '<div class="kpi hero">' +
+        '<div class="k-label">최고 전투력</div>' +
+        '<div class="k-value">' + num(maxCp) + '</div>' +
+        '<div class="k-sub">' + esc(cpChar ? cpChar.name : "") + ' · ' + esc(cpChar ? cpChar.job : "") + '</div>' +
+      '</div>' +
+      '<div class="kpi">' +
+        '<div class="k-label">최고 아이템 레벨</div>' +
+        '<div class="k-value">' + num(maxIl) + '</div>' +
+        '<div class="k-sub">' + esc(ilChar ? ilChar.name : "") + ' · ' + esc(ilChar ? ilChar.job : "") + '</div>' +
+      '</div>' +
+      '<div class="kpi">' +
+        '<div class="k-label">기준일</div>' +
+        '<div class="k-value" style="font-size:22px">' + esc(meta.baseline_date || "—") + '</div>' +
+        '<div class="k-sub">' + esc(meta.server || "트리니엘") + ' 서버</div>' +
+      '</div>';
+
+    $("meta-line").innerHTML =
+      '<span><i class="dot"></i>마지막 자동 갱신 <b>' + esc(meta.updated_at_kst || meta.updated_at || "—") + '</b></span>' +
+      '<span>· 공식 캐릭터 정보실 API 실시간 조회' + (meta.atool_snapshot_date ? ' · 아툴 PVP 스냅샷 ' + esc(meta.atool_snapshot_date) : '') + '</span>' +
+      '<span>· 자동 갱신 주기 30분(GitHub Actions)</span>';
+  }
+
+  /* ---------------- render: filters ---------------- */
+  function renderChips() {
+    var chars = STATE.data.characters || [];
+    var counts = {};
+    var order = [];
+    chars.forEach(function (c) {
+      if (c.status !== "ok") return;
+      if (!counts[c.job]) { counts[c.job] = 0; order.push(c.job); }
+      counts[c.job]++;
+    });
+    var html = '<button class="chip' + (STATE.job === "all" ? " active" : "") + '" data-job="all" role="tab">전체 <span class="count">' + chars.length + '</span></button>';
+    order.forEach(function (job) {
+      html += '<button class="chip' + (STATE.job === job ? " active" : "") + '" data-job="' + esc(job) + '" role="tab" style="color:' + jobColor(job) + '">' +
+        '<span class="c-dot"></span>' + esc(job) + ' <span class="count">' + counts[job] + '</span></button>';
+    });
+    html += '<button class="chip' + (STATE.job === "__none__" ? " active" : "") + '" data-job="__none__" role="tab" style="color:var(--muted)">미등록 <span class="count">' + (chars.length - chars.filter(function (c) { return c.status === "ok"; }).length) + '</span></button>';
+    $("job-chips").innerHTML = html;
+  }
+
+  /* ---------------- render: cards ---------------- */
+  function tierClass(t) {
+    if (t === "실버") return "silver";
+    if (t === "브론즈") return "bronze";
+    if (t === "골드") return "gold";
+    return "none";
+  }
+
+  function cardHtml(c) {
+    var jc = jobColor(c.job);
+    if (c.status !== "ok") {
+      var sim = c.similar;
+      return '<article class="card notfound" data-id="' + esc(c.id) + '" style="--jc:' + jc + '">' +
+        '<div class="card-media no-img">' +
+          '<div class="fallback">' +
+            '<div class="fb-ring">?</div>' +
+            '<div class="fb-job">미등록 / 검색 불가</div>' +
+            '<div class="fb-sub">트리니엘 서버에서 검색되지 않음</div>' +
+          '</div>' +
+          '<div class="media-top"><div class="badges"><span class="badge">미등록</span></div></div>' +
+        '</div>' +
+        '<div class="card-body">' +
+          '<div class="card-head"><div><h3 class="card-name">' + esc(c.name) + '</h3><div class="card-guild">트리니엘 · 닉네임 미검색</div></div></div>' +
+          '<div class="note-box">' + esc(c.note || "아이온2 공식 캐릭터 검색에서 찾을 수 없습니다.") + '</div>' +
+          (sim ? '<div class="similar"><div>유사 닉네임 <b>' + esc(sim.name) + '</b><br><span style="color:var(--muted)">' + esc(sim.job) + ' · ' + esc(sim.race) + ' · Lv.' + esc(sim.level) + ' · 전투력 ' + num(sim.combat_power) + '</span></div><a class="btn ghost" href="' + esc(sim.official_url) + '" target="_blank" rel="noopener">보기 →</a></div>' : '') +
+          '<div class="card-foot">' +
+            '<a class="btn ghost" href="https://aion2.plaync.com/ko-kr/characters/index" target="_blank" rel="noopener">공식 정보실 검색</a>' +
+            '<a class="btn ghost" href="' + esc(c.atool_url) + '" target="_blank" rel="noopener">아툴에서 보기 →</a>' +
+          '</div>' +
+        '</div>' +
+      '</article>';
+    }
+
+    var at = c.atool || {};
+    var pvp = at.pvp;
+    var rankPill = at.server_rank ? '<span class="rank-pill" title="아툴 전투력 서버 순위">서버 ' + num(at.server_rank) + '위</span>' : '';
+    var pvpHtml = pvp
+      ? '<div class="s-value">' + num(pvp.score) + '<span class="tier ' + tierClass(pvp.tier) + '">' + esc(pvp.tier) + '</span></div>'
+      : '<div class="s-value" style="color:var(--muted);font-size:15px">미집계</div>';
+    var pveHtml = at.pve_score
+      ? '<div class="s-value">' + num(at.pve_score) + '</div>'
+      : '<div class="s-value" style="color:var(--muted);font-size:15px">미집계</div>';
+
+    return '<article class="card" data-id="' + esc(c.id) + '" style="--jc:' + jc + '">' +
+      '<div class="card-media">' +
+        (c.image ? '<img src="' + esc(c.image) + '" alt="' + esc(c.name) + ' 캐릭터 이미지" loading="lazy" width="512" height="512">' : '') +
+        '<div class="fallback"><div class="fb-ring">' + esc((c.job || "?").slice(0, 1)) + '</div><div class="fb-job">' + esc(c.job || "") + '</div><div class="fb-sub">이미지 없음</div></div>' +
+        '<div class="grad"></div>' +
+        '<div class="media-top">' +
+          '<div class="badges">' +
+            '<span class="badge ' + (c.race === "천족" ? "race-elyos" : "race-asmo") + '">' + esc(c.race) + '</span>' +
+            '<span class="badge job">' + esc(c.job) + '</span>' +
+          '</div>' +
+          '<span class="badge lv">Lv.' + esc(c.level) + '</span>' +
+        '</div>' +
+      '</div>' +
+      '<div class="card-body">' +
+        '<div class="card-head">' +
+          '<div>' +
+            '<h3 class="card-name">' + esc(c.name) + '</h3>' +
+            '<div class="card-guild">레기온 <b>' + esc(c.guild || "없음") + '</b></div>' +
+          '</div>' +
+          rankPill +
+        '</div>' +
+        '<div class="stats">' +
+          '<div class="stat"><div class="s-label">아이템 레벨</div><div class="s-value">' + num(c.item_level) + '</div></div>' +
+          '<div class="stat accent"><div class="s-label">전투력</div><div class="s-value">' + num(c.combat_power) + '</div></div>' +
+          '<div class="stat"><div class="s-label">아툴 전투 점수 <span title="아툴 PVE 딜 세팅 점수">PVE</span></div>' + pveHtml + '</div>' +
+          '<div class="stat pvp"><div class="s-label">아툴 PVP 점수</div>' + pvpHtml + '</div>' +
+        '</div>' +
+        '<div class="card-foot">' +
+          '<button class="btn" type="button" data-action="detail" data-id="' + esc(c.id) + '">상세 보기</button>' +
+          '<a class="btn ghost" href="' + esc(c.atool_url || "#") + '" target="_blank" rel="noopener">아툴에서 보기 →</a>' +
+        '</div>' +
+      '</div>' +
+    '</article>';
+  }
+
+  function visibleCharacters() {
+    var chars = (STATE.data.characters || []).slice();
+    if (STATE.job === "__none__") chars = chars.filter(function (c) { return c.status !== "ok"; });
+    else if (STATE.job !== "all") chars = chars.filter(function (c) { return c.status === "ok" && c.job === STATE.job; });
+
+    if (STATE.sort === "combat_power") {
+      chars.sort(function (a, b) { return (b.combat_power || 0) - (a.combat_power || 0); });
+    } else if (STATE.sort === "item_level") {
+      chars.sort(function (a, b) { return (b.item_level || 0) - (a.item_level || 0); });
+    } else if (STATE.sort === "pvp") {
+      chars.sort(function (a, b) {
+        var av = (a.atool && a.atool.pvp && a.atool.pvp.score) || -1;
+        var bv = (b.atool && b.atool.pvp && b.atool.pvp.score) || -1;
+        return bv - av;
+      });
+    }
+    return chars;
+  }
+
+  function renderGrid() {
+    var list = visibleCharacters();
+    var grid = $("grid");
+    if (!list.length) {
+      grid.innerHTML = '<div class="note-box" style="grid-column:1/-1">조건에 맞는 캐릭터가 없습니다.</div>';
+      return;
+    }
+    grid.innerHTML = list.map(cardHtml).join("");
+    // 이미지 로드 실패 시 직업 색 폴백 배지로 전환
+    grid.querySelectorAll(".card-media img").forEach(function (img) {
+      img.addEventListener("error", function () {
+        var media = img.closest(".card-media");
+        if (media) media.classList.add("no-img");
+      });
+    });
+  }
+
+  function render() {
+    renderKpis();
+    renderChips();
+    renderGrid();
+  }
+
+  /* ---------------- modal ---------------- */
+  function barRow(label, val, max) {
+    var pct = Math.max(2, Math.min(100, Math.round((val / max) * 100)));
+    return '<div class="bar-row"><div class="bl">' + esc(label) + '</div><div class="track"><div class="fill" style="width:' + pct + '%"></div></div><div class="bv">' + esc(val) + '</div></div>';
+  }
+
+  function modalHtml(c) {
+    var jc = jobColor(c.job);
+    var at = c.atool || {};
+    var pvp = at.pvp;
+    var cr = at.combat_rank;
+    var hx = at.hexagon;
+
+    var head =
+      '<button class="modal-close" type="button" id="modal-close" aria-label="닫기">✕</button>' +
+      '<div class="m-head" style="--jc:' + jc + '">' +
+        '<div class="m-portrait">' + (c.image ? '<img src="' + esc(c.image) + '" alt="' + esc(c.name) + '">' : '') + '</div>' +
+        '<div class="m-title">' +
+          '<div class="m-meta">' +
+            '<span class="badge ' + (c.race === "천족" ? "race-elyos" : "race-asmo") + '">' + esc(c.race) + '</span>' +
+            '<span class="badge job" style="--jc:' + jc + '">' + esc(c.job) + '</span>' +
+            '<span class="badge">Lv.' + esc(c.level) + '</span>' +
+            '<span class="badge">' + esc(c.server) + '</span>' +
+          '</div>' +
+          '<h2 id="modal-title">' + esc(c.name) + '</h2>' +
+          '<div class="m-meta">레기온 <b>' + esc(c.guild || "없음") + '</b> · 성별 ' + esc(c.gender || "—") +
+            (at.server_rank ? ' · 아툴 전투력 서버 <b>' + num(at.server_rank) + '위</b> (상위 ' + esc(at.server_rank_percent) + '%)' : '') +
+            '</div>' +
+          '<div class="m-links">' +
+            '<a class="btn" href="' + esc(at.page_url || c.atool_url) + '" target="_blank" rel="noopener">아툴에서 보기 →</a>' +
+            (c.official_url ? '<a class="btn ghost" href="' + esc(c.official_url) + '" target="_blank" rel="noopener">공식 정보실에서 보기 →</a>' : '') +
+          '</div>' +
+        '</div>' +
+      '</div>';
+
+    var kpis =
+      '<section>' +
+        '<h4 class="sec-title">핵심 수치</h4>' +
+        '<div class="m-kpis">' +
+          '<div class="m-kpi"><div class="l">아이템 레벨</div><div class="v">' + num(c.item_level) + '</div><div class="s">공식</div></div>' +
+          '<div class="m-kpi hl"><div class="l">전투력</div><div class="v">' + num(c.combat_power) + '</div><div class="s">' + (cr && at.best_combat_power && at.best_combat_power !== c.combat_power ? '달성 최고 ' + num(at.best_combat_power) : '공식 현재 값') + '</div></div>' +
+          '<div class="m-kpi"><div class="l">아툴 전투 점수 (PVE)</div><div class="v">' + (at.pve_score ? num(at.pve_score) : "미집계") + '</div><div class="s">' + (at.pve_score ? '아툴 PVE 딜 세팅 점수' : '아툴 페이지 미표시') + '</div></div>' +
+          '<div class="m-kpi hl"><div class="l">아툴 PVP 점수</div><div class="v">' + (pvp ? num(pvp.score) + ' <span class="tier ' + tierClass(pvp.tier) + '">' + esc(pvp.tier) + '</span>' : '미집계') + '</div><div class="s">' + (pvp ? '1,000점 만점 · 상위 ' + esc(pvp.overall_percent) + '%' : '아툴 페이지 미표시') + '</div></div>' +
+          '<div class="m-kpi"><div class="l">대표 칭호</div><div class="v" style="font-size:14px;line-height:1.35">' + esc((c.title && c.title.name) || "—") + '</div><div class="s">' + esc((c.title && c.title.grade) || "") + ' · 보유 ' + num(c.title && c.title.owned) + '/' + num(c.title && c.title.total) + '</div></div>' +
+        '</div>' +
+      '</section>';
+
+    var pvpSection = "";
+    if (pvp) {
+      var axes = pvp.axes || {};
+      var axisKeys = Object.keys(axes);
+      pvpSection =
+        '<section class="two-col">' +
+          '<div class="panel">' +
+            '<h4 class="sec-title" style="margin-top:0">아툴 PVP 6축 <small>아툴 PVP 점수 · ' + esc(at.pvp_captured_at || "") + ' 확인값</small></h4>' +
+            axisKeys.map(function (k) { return barRow(k, axes[k], 100); }).join("") +
+            '<div class="rank-grid">' +
+              '<div class="rank-item"><div class="rl">전체 랭킹</div><div class="rv">상위 ' + esc(pvp.overall_percent) + '%</div><div class="rs">' + num(pvp.overall_rank) + '위 / ' + num(pvp.overall_total) + '명</div></div>' +
+              '<div class="rank-item"><div class="rl">직업 랭킹 (' + esc(c.job) + ')</div><div class="rv">상위 ' + esc(pvp.job_percent) + '%</div><div class="rs">' + num(pvp.job_rank) + '위 / ' + num(pvp.job_total) + '명</div></div>' +
+              '<div class="rank-item"><div class="rl">서버 랭킹 (' + esc(c.server) + ')</div><div class="rv">상위 ' + esc(pvp.server_percent) + '%</div><div class="rs">' + num(pvp.server_rank) + '위 / ' + num(pvp.server_total) + '명</div></div>' +
+            '</div>' +
+          '</div>' +
+          (hx ?
+          '<div class="panel">' +
+            '<h4 class="sec-title" style="margin-top:0">딜 스탯 육각형 <small>아툴 페이지 ' + esc(at.pvp_captured_at || "") + ' 표시값</small></h4>' +
+            '<div class="hex-grid">' +
+              Object.keys(hx).map(function (k) {
+                var v = hx[k];
+                var txt = (k === "공격력") ? num(v) : (v > 0 ? "+" : "") + esc(v) + "%";
+                return '<div class="hex-item"><span class="hl">' + esc(k) + '</span><span class="hv">' + txt + '</span></div>';
+              }).join("") +
+            '</div>' +
+            (cr ?
+            '<h4 class="sec-title" style="margin-top:16px">전투력 랭킹 <small>달성 최고 전투력 기준</small></h4>' +
+            '<div class="rank-grid">' +
+              '<div class="rank-item"><div class="rl">전체</div><div class="rv">상위 ' + esc(cr.overall_percent) + '%</div><div class="rs">' + num(cr.overall_rank) + '위 / ' + num(cr.overall_total) + '명</div></div>' +
+              '<div class="rank-item"><div class="rl">직업 (' + esc(c.job) + ')</div><div class="rv">상위 ' + esc(cr.job_percent) + '%</div><div class="rs">' + num(cr.job_rank) + '위 / ' + num(cr.job_total) + '명</div></div>' +
+              '<div class="rank-item"><div class="rl">서버 (' + esc(c.server) + ')</div><div class="rv">상위 ' + esc(cr.server_percent) + '%</div><div class="rs">' + num(cr.server_rank) + '위 / ' + num(cr.server_total) + '명</div></div>' +
+            '</div>' +
+            '<div class="rs" style="margin-top:8px;font-size:11.5px;color:var(--muted)">아이템 레벨 구간 (' + esc(cr.bracket_label) + ') 상위 ' + esc(cr.bracket_percent) + '% · ' + num(cr.bracket_rank) + '위 / ' + num(cr.bracket_total) + '명</div>'
+            : '') +
+          '</div>' : '') +
+        '</section>';
+    } else {
+      pvpSection = '<section><div class="panel"><h4 class="sec-title" style="margin-top:0">아툴 PVP 점수</h4><div class="note-box">아툴 페이지에 PVP 점수가 집계되어 있지 않습니다.</div></div></section>';
+    }
+
+    var statHtml = "";
+    if (c.stats && c.stats.length) {
+      statHtml =
+        '<section>' +
+          '<h4 class="sec-title">스탯 <small>공식 캐릭터 정보실</small></h4>' +
+          '<div class="stat-grid">' +
+            c.stats.map(function (s) {
+              return '<div class="stat-cell"><div class="sn"><span>' + esc(s.name) + '</span><span>' + esc(s.type) + '</span></div><div class="sv">' + num(s.value) + '</div>' + ((s.effects || []).length ? '<div class="se">' + s.effects.map(esc).join(" · ") + '</div>' : '') + '</div>';
+            }).join("") +
+          '</div>' +
+          ((c.god_stats || []).length ?
+            '<div class="god-stats" style="margin-top:8px">' + c.god_stats.map(function (s) { return '<span class="god-chip">' + esc(s.name) + '<b>' + num(s.value) + '</b></span>'; }).join("") + '</div>' : '') +
+        '</section>';
+    }
+
+    var petwingHtml = "";
+    if (c.wing || c.pet) {
+      petwingHtml =
+        '<section>' +
+          '<h4 class="sec-title">날개 · 펫</h4>' +
+          '<div class="petwing">' +
+            (c.wing ? '<div class="pw">' + (c.wing.icon ? '<img src="' + esc(c.wing.icon) + '" alt="">' : '') + '<div><div class="pl">날개</div><div class="pn">' + esc(c.wing.name) + '</div><div class="ps">' + esc(c.wing.grade) + (c.wing.enchant ? ' · +' + esc(c.wing.enchant) : '') + '</div></div></div>' : '') +
+            (c.pet ? '<div class="pw">' + (c.pet.icon ? '<img src="' + esc(c.pet.icon) + '" alt="">' : '') + '<div><div class="pl">펫</div><div class="pn">' + esc(c.pet.name) + '</div><div class="ps">Lv.' + esc(c.pet.level) + '</div></div></div>' : '') +
+          '</div>' +
+        '</section>';
+    }
+
+    var gearHtml = "";
+    if (c.gear && c.gear.length) {
+      gearHtml =
+        '<section>' +
+          '<h4 class="sec-title">장비 <small>' + c.gear.length + '부위 · 공식 캐릭터 정보실</small></h4>' +
+          '<div class="gear-grid">' +
+            c.gear.map(function (g) {
+              var lab = (g.enchant ? "+" + g.enchant : "") + (g.exceed ? " · 초월 +" + g.exceed : "");
+              return '<div class="gear-item">' + (g.icon ? '<img src="' + esc(g.icon) + '" alt="" loading="lazy">' : '') +
+                '<div class="gi"><div class="gs">' + esc(g.slot) + ' · ' + esc(g.grade) + '</div><div class="gn" title="' + esc(g.name) + '">' + esc(g.name) + '</div></div>' +
+                '<div class="gl">' + esc(lab) + '</div></div>';
+            }).join("") +
+          '</div>' +
+          ((c.arcana || []).length ?
+            '<h4 class="sec-title" style="margin-top:14px">아르카나 <small>' + c.arcana.length + '개</small></h4>' +
+            '<div class="arcana-row">' + c.arcana.map(function (a) {
+              return '<span class="arcana-chip">' + (a.icon ? '<img src="' + esc(a.icon) + '" alt="" loading="lazy">' : '') + esc(a.name) + (a.enchant ? ' +' + esc(a.enchant) : '') + '</span>';
+            }).join("") + '</div>' : '') +
+        '</section>';
+    }
+
+    var daeHtml = "";
+    if (c.daevanion && c.daevanion.length) {
+      daeHtml =
+        '<section>' +
+          '<h4 class="sec-title">데바니온 <small>보드별 개방 노드</small></h4>' +
+          '<div class="dae-grid">' +
+            c.daevanion.map(function (b) {
+              var pct = b.total ? Math.round((b.open / b.total) * 100) : 0;
+              return '<div class="dae-row"><span class="dn">' + esc(b.name) + '</span><div class="track"><div class="fill" style="width:' + pct + '%"></div></div><span class="dv">' + esc(b.open) + '/' + esc(b.total) + '</span></div>';
+            }).join("") +
+          '</div>' +
+        '</section>';
+    }
+
+    var titleHtml = "";
+    if (c.title) {
+      titleHtml =
+        '<section>' +
+          '<h4 class="sec-title">칭호 <small>보유 ' + num(c.title.owned) + ' / ' + num(c.title.total) + '</small></h4>' +
+          '<div class="title-list">' +
+            '<div class="title-item"><span class="tn">대표 칭호 · ' + esc(c.title.name || "—") + '</span> <span class="ts">' + esc(c.title.grade || "") + '</span></div>' +
+            (c.title.equipped || []).map(function (t) {
+              return '<div class="title-item"><span class="tn">' + esc(t.name) + '</span> <span class="ts">[' + esc(t.category) + ' · ' + esc(t.grade) + '] ' + (t.stats || []).map(esc).join(" · ") + '</span></div>';
+            }).join("") +
+          '</div>' +
+        '</section>';
+    }
+
+    var foot =
+      '<div class="m-foot">' +
+        '<span>갱신 시각 · 공식 <b>' + esc((c.updated_at || "").replace("T", " ").slice(0, 16)) + '</b>' +
+          (at.updated_at ? ' · 아툴 데이터 ' + esc(at.updated_at) : '') +
+          (at.pvp_captured_at ? ' · 아툴 PVP/랭킹 스냅샷 ' + esc(at.pvp_captured_at) : '') +
+        '</span>' +
+        '<span>캐릭터 ID ' + esc((c.character_id || "").slice(0, 12)) + '…</span>' +
+      '</div>';
+
+    return head + '<div class="m-body">' + kpis + pvpSection + statHtml + petwingHtml + gearHtml + daeHtml + titleHtml + foot + '</div>';
+  }
+
+  function openModal(id) {
+    var c = (STATE.data.characters || []).find(function (x) { return x.id === id; });
+    if (!c) return;
+    STATE.modalId = id;
+    var modal = $("modal");
+    modal.innerHTML = modalHtml(c);
+    $("modal-backdrop").classList.add("open");
+    $("modal-backdrop").setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
+    var closeBtn = $("modal-close");
+    if (closeBtn) closeBtn.addEventListener("click", closeModal);
+    modal.querySelectorAll(".m-portrait img").forEach(function (img) {
+      img.addEventListener("error", function () { img.style.display = "none"; });
+    });
+  }
+  function closeModal() {
+    STATE.modalId = null;
+    $("modal-backdrop").classList.remove("open");
+    $("modal-backdrop").setAttribute("aria-hidden", "true");
+    document.body.style.overflow = "";
+    $("modal").innerHTML = "";
+  }
+
+  /* ---------------- events ---------------- */
+  document.addEventListener("click", function (e) {
+    var t = e.target;
+    var chip = t.closest ? t.closest(".chip") : null;
+    if (chip) {
+      STATE.job = chip.getAttribute("data-job");
+      renderChips();
+      renderGrid();
+      return;
+    }
+    var detailBtn = t.closest ? t.closest('[data-action="detail"]') : null;
+    if (detailBtn) {
+      openModal(detailBtn.getAttribute("data-id"));
+      return;
+    }
+    if (t === $("modal-backdrop")) closeModal();
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && STATE.modalId) closeModal();
+  });
+  $("sort-select").addEventListener("change", function (e) {
+    STATE.sort = e.target.value;
+    renderGrid();
+  });
+
+  var refreshing = false;
+  async function refresh(manual) {
+    if (refreshing) return;
+    refreshing = true;
+    var btn = $("refresh-btn");
+    btn.disabled = true;
+    var prevText = btn.textContent;
+    btn.textContent = "⏳ 불러오는 중…";
+    try {
+      var data = await fetchData(true);
+      STATE.data = data;
+      render();
+      if (STATE.modalId) openModal(STATE.modalId);
+      if (manual) toast("최신 데이터로 갱신됨 · " + (data.meta && data.meta.updated_at_kst ? data.meta.updated_at_kst : ""));
+    } catch (err) {
+      if (manual) toast("갱신 실패 — 현재 데이터를 유지합니다", true);
+    } finally {
+      btn.disabled = false;
+      btn.textContent = prevText;
+      refreshing = false;
+    }
+  }
+  $("refresh-btn").addEventListener("click", function () { refresh(true); });
+
+  /* ---------------- boot ---------------- */
+  (async function boot() {
+    try {
+      STATE.data = await fetchData(false);
+      render();
+    } catch (err) {
+      $("grid").innerHTML = '<div class="note-box" style="grid-column:1/-1">캐릭터 데이터를 불러오지 못했습니다. 잠시 후 <b>🔄 실시간 새로고침</b>을 눌러 보세요.</div>';
+      return;
+    }
+    // 5분마다 자동으로 최신 JSON 재확인 (조용히)
+    setInterval(function () { refresh(false); }, 5 * 60 * 1000);
+  })();
+})();
 </script>
 </body>
 </html>

@@ -1,0 +1,3958 @@
+{
+  "meta": {
+    "schema": 2,
+    "title": "트리니엘 · 내 캐릭터 정보",
+    "server": "트리니엘",
+    "server_id": 2003,
+    "baseline_date": "2026-12-23",
+    "updated_at": "2026-12-23T14:31:46+09:00",
+    "updated_at_kst": "2026-12-23 14:31 KST",
+    "registered": 6,
+    "requested": 7,
+    "source_primary": "AION2 공식 캐릭터 정보실 API (api-search.plaync.com · aion2.plaync.com)",
+    "source_secondary": "아툴 aion2tool.com (전투력 서버순위·아툴 전투 점수·PVP 스냅샷)",
+    "atool_snapshot_date": "2026-12-23",
+    "notes": [
+      "공식 API는 브라우저 교차 출처(Origin 헤더) 요청을 403으로 거부하므로, GitHub Actions가 서버측에서 주기 조회해 이 JSON을 갱신합니다.",
+      "아툴 PVP 점수·딜 스탯 육각형·전투력 랭킹 퍼센트는 아툴 페이지에서 직접 확인한 2026-12-23 스냅샷(data/atool_snapshot.json)입니다."
+    ]
+  },
+  "characters": [
+    {
+      "id": "jjinga",
+      "name": "찡아",
+      "status": "not_found",
+      "server": "트리니엘",
+      "server_id": 2003,
+      "official_url": null,
+      "atool_url": "https://www.aion2tool.com/char/serverid=2003/%EC%B0%A1%EC%95%84",
+      "note": "아이온2 공식 캐릭터 검색에서 '트리니엘' 서버에 '찡아' 정확 일치 캐릭터가 없습니다. (같은 서버에 유사 닉네임 '찡찡아'만 검색됨)",
+      "similar": {
+        "name": "찡찡아",
+        "job": "검성",
+        "race": "마족",
+        "level": 45,
+        "combat_power": 179280,
+        "server": "트리니엘",
+        "official_url": "https://aion2.plaync.com/ko-kr/characters/2003/4TM83IsO3cfwogMtf1vDH1sRJIxjaguEnBzxNUNUCts%3D",
+        "atool_url": "https://www.aion2tool.com/char/serverid=2003/%EC%B0%A1%EC%B0%A1%EC%95%84"
+      },
+      "updated_at": "2026-12-23T14:31:46+09:00"
+    },
+    {
+      "id": "haenari",
+      "name": "해나리",
+      "status": "ok",
+      "server": "트리니엘",
+      "server_id": 2003,
+      "official_url": "https://aion2.plaync.com/ko-kr/characters/2003/giCHouisTg4uAQlW8cFVt0-NCw8f_s3nSzHXYVF-hlQ%3D",
+      "atool_url": "https://www.aion2tool.com/char/serverid=2003/%ED%95%B4%EB%82%98%EB%A6%AC",
+      "character_id": "giCHouisTg4uAQlW8cFVt0-NCw8f_s3nSzHXYVF-hlQ=",
+      "race": "마족",
+      "race_id": 2,
+      "job": "살성",
+      "job_id": 20,
+      "level": 55,
+      "gender": "여성",
+      "guild": "Dream",
+      "item_level": 6468,
+      "combat_power": 1023209,
+      "title": {
+        "name": "비탄의 설원을 지배한",
+        "grade": "Legend",
+        "owned": 359,
+        "total": 490,
+        "equipped": [
+          {
+            "name": "종족의 굴레를 벗다",
+            "grade": "Unique",
+            "category": "Attack",
+            "stats": [
+              "PVE 피해 증폭 +5.5%",
+              "추가 공격력 +30",
+              "치명타 +80"
+            ]
+          },
+          {
+            "name": "만물을 다스리다",
+            "grade": "Unique",
+            "category": "Defense",
+            "stats": [
+              "추가 방어력 +300",
+              "후방 피해 내성 +5.5%",
+              "보스 피해 내성 +6%"
+            ]
+          },
+          {
+            "name": "아이고, 입을 옷이 없네",
+            "grade": "Unique",
+            "category": "Etc",
+            "stats": [
+              "전투 속도 +5%",
+              "생명력 자연 회복 +40",
+              "재시전 시간 감소 +5%"
+            ]
+          }
+        ]
+      },
+      "wing": {
+        "name": "타락한 황금깃의 날개",
+        "grade": "Unique",
+        "enchant": 10,
+        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingE_005.png"
+      },
+      "pet": {
+        "name": "꼬마 공룡 인형",
+        "level": 5,
+        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_BlueDragon_01.png"
+      },
+      "daevanion": [
+        {
+          "name": "네자칸",
+          "open": 134,
+          "total": 152,
+          "percent": 88
+        },
+        {
+          "name": "지켈",
+          "open": 132,
+          "total": 152,
+          "percent": 87
+        },
+        {
+          "name": "바이젤",
+          "open": 114,
+          "total": 152,
+          "percent": 75
+        },
+        {
+          "name": "트리니엘",
+          "open": 120,
+          "total": 152,
+          "percent": 79
+        },
+        {
+          "name": "루미엘",
+          "open": 59,
+          "total": 152,
+          "percent": 39
+        },
+        {
+          "name": "아리엘",
+          "open": 152,
+          "total": 152,
+          "percent": 100
+        },
+        {
+          "name": "아스펠",
+          "open": 81,
+          "total": 152,
+          "percent": 53
+        },
+        {
+          "name": "마르쿠탄",
+          "open": 152,
+          "total": 152,
+          "percent": 100
+        },
+        {
+          "name": "유스티엘",
+          "open": 152,
+          "total": 152,
+          "percent": 100
+        }
+      ],
+      "stats": [
+        {
+          "name": "위력",
+          "type": "STR",
+          "value": 330,
+          "effects": [
+            "공격력 증가 +33%"
+          ]
+        },
+        {
+          "name": "민첩",
+          "type": "DEX",
+          "value": 142,
+          "effects": [
+            "회피 증가 +14.2%",
+            "막기 증가 +14.2%",
+            "치명타 저항 증가 +14.2%"
+          ]
+        },
+        {
+          "name": "지식",
+          "type": "INT",
+          "value": 177,
+          "effects": [
+            "상태이상 적중 +17.7%"
+          ]
+        },
+        {
+          "name": "체력",
+          "type": "CON",
+          "value": 78,
+          "effects": [
+            "생명력 증가 +7.8%"
+          ]
+        },
+        {
+          "name": "정확",
+          "type": "AGI",
+          "value": 328,
+          "effects": [
+            "명중 증가 +32.8%",
+            "치명타 증가 +32.8%"
+          ]
+        },
+        {
+          "name": "의지",
+          "type": "WIS",
+          "value": 119,
+          "effects": [
+            "상태이상 저항 +11.9%"
+          ]
+        }
+      ],
+      "god_stats": [
+        {
+          "name": "정의[네자칸]",
+          "type": "Justice",
+          "value": 59,
+          "effects": [
+            "방어력 증가 +5.9%",
+            "완벽 +5.9%"
+          ]
+        },
+        {
+          "name": "자유[바이젤]",
+          "type": "Freedom",
+          "value": 98,
+          "effects": [
+            "명중 증가 +9.8%",
+            "회피 증가 +9.8%"
+          ]
+        },
+        {
+          "name": "환상[카이시넬]",
+          "type": "Illusion",
+          "value": 122,
+          "effects": [
+            "재시전 시간 -12.2%",
+            "철벽 관통 +12.2%"
+          ]
+        },
+        {
+          "name": "생명[유스티엘]",
+          "type": "Life",
+          "value": 81,
+          "effects": [
+            "생명력 증가 +8.1%",
+            "재생 +8.1%"
+          ]
+        },
+        {
+          "name": "시간[시엘]",
+          "type": "Time",
+          "value": 168,
+          "effects": [
+            "전투 속도 +16.8%",
+            "강타 저항 +16.8%"
+          ]
+        },
+        {
+          "name": "파괴[지켈]",
+          "type": "Destruction",
+          "value": 178,
+          "effects": [
+            "공격력 증가 +17.8%",
+            "완벽 저항 +17.8%"
+          ]
+        },
+        {
+          "name": "죽음[트리니엘]",
+          "type": "Death",
+          "value": 108,
+          "effects": [
+            "치명타 증가 +10.8%",
+            "재생 관통 +10.8%"
+          ]
+        },
+        {
+          "name": "지혜[루미엘]",
+          "type": "Wisdom",
+          "value": 200,
+          "effects": [
+            "정신력 소모량 -20%",
+            "강타 +20%"
+          ]
+        },
+        {
+          "name": "운명[마르쿠탄]",
+          "type": "Destiny",
+          "value": 81,
+          "effects": [
+            "정신력 증가 +8.1%",
+            "철벽 +8.1%"
+          ]
+        },
+        {
+          "name": "공간[이스라펠]",
+          "type": "Space",
+          "value": 118,
+          "effects": [
+            "이동 속도 +11.8%",
+            "막기 증가 +11.8%"
+          ]
+        },
+        {
+          "name": "아이템레벨",
+          "type": "ItemLevel",
+          "value": 6468,
+          "effects": []
+        }
+      ],
+      "gear": [
+        {
+          "slot": "주무기",
+          "slot_code": "MainHand",
+          "name": "[진] 빛나는 멸룡왕의 단검",
+          "grade": "Epic",
+          "enchant": 20,
+          "exceed": 5,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_DA_0117_T05_s.png"
+        },
+        {
+          "slot": "보조무기",
+          "slot_code": "SubHand",
+          "name": "멸룡왕의 가더",
+          "grade": "Epic",
+          "enchant": 20,
+          "exceed": 5,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_0117_T05.png"
+        },
+        {
+          "slot": "상의",
+          "slot_code": "Torso",
+          "name": "용암 심장의 흉갑",
+          "grade": "Epic",
+          "enchant": 20,
+          "exceed": 3,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Gerod_01_Torso.png"
+        },
+        {
+          "slot": "하의",
+          "slot_code": "Pants",
+          "name": "용암 심장의 각반",
+          "grade": "Epic",
+          "enchant": 12,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Gerod_01_Pants.png"
+        },
+        {
+          "slot": "투구",
+          "slot_code": "Helmet",
+          "name": "용암 심장의 투구",
+          "grade": "Epic",
+          "enchant": 12,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Gerod_01_Helmet.png"
+        },
+        {
+          "slot": "견갑",
+          "slot_code": "Shoulder",
+          "name": "용암 심장의 견갑",
+          "grade": "Epic",
+          "enchant": 20,
+          "exceed": 2,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Gerod_01_Shoulder.png"
+        },
+        {
+          "slot": "장갑",
+          "slot_code": "Gloves",
+          "name": "용암 심장의 장갑",
+          "grade": "Epic",
+          "enchant": 12,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Gerod_01_Gloves.png"
+        },
+        {
+          "slot": "장화",
+          "slot_code": "Boots",
+          "name": "해방된 백야의 장화",
+          "grade": "Epic",
+          "enchant": 20,
+          "exceed": 2,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0087_T05_Boots.png"
+        },
+        {
+          "slot": "망토",
+          "slot_code": "Cape",
+          "name": "용암 심장의 망토",
+          "grade": "Epic",
+          "enchant": 11,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Gerod_01_Cape.png"
+        },
+        {
+          "slot": "허리띠",
+          "slot_code": "Belt",
+          "name": "고결의 허리띠",
+          "grade": "Epic",
+          "enchant": 20,
+          "exceed": 2,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Belt_R_041.png"
+        },
+        {
+          "slot": "목걸이",
+          "slot_code": "Necklace",
+          "name": "용암 심장의 목걸이",
+          "grade": "Epic",
+          "enchant": 20,
+          "exceed": 5,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_0075.png"
+        },
+        {
+          "slot": "귀걸이 1",
+          "slot_code": "Earring1",
+          "name": "용암 심장의 귀걸이",
+          "grade": "Epic",
+          "enchant": 20,
+          "exceed": 5,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0075.png"
+        },
+        {
+          "slot": "귀걸이 2",
+          "slot_code": "Earring2",
+          "name": "용암 심장의 귀걸이",
+          "grade": "Epic",
+          "enchant": 20,
+          "exceed": 5,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0075.png"
+        },
+        {
+          "slot": "반지 1",
+          "slot_code": "Ring1",
+          "name": "빛나는 건룡왕의 반지",
+          "grade": "Unique",
+          "enchant": 15,
+          "exceed": 5,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0036.png"
+        },
+        {
+          "slot": "반지 2",
+          "slot_code": "Ring2",
+          "name": "빛나는 건룡왕의 반지",
+          "grade": "Unique",
+          "enchant": 15,
+          "exceed": 5,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0036.png"
+        },
+        {
+          "slot": "팔찌 2",
+          "slot_code": "Bracelet2",
+          "name": "침식된 잔영의 팔찌",
+          "grade": "Epic",
+          "enchant": 20,
+          "exceed": 5,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Bracelet_ErosionPurifier.png"
+        },
+        {
+          "slot": "팔찌 1",
+          "slot_code": "Bracelet1",
+          "name": "침식된 잔영의 팔찌",
+          "grade": "Epic",
+          "enchant": 20,
+          "exceed": 5,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Bracelet_ErosionPurifier.png"
+        },
+        {
+          "slot": "브로치 1",
+          "slot_code": "Brooch1",
+          "name": "칼드릭스의 브로치",
+          "grade": "Unique",
+          "enchant": 15,
+          "exceed": 5,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Brooch_A_u_001.png"
+        },
+        {
+          "slot": "브로치 2",
+          "slot_code": "Brooch2",
+          "name": "칼드릭스의 브로치",
+          "grade": "Unique",
+          "enchant": 15,
+          "exceed": 5,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Brooch_A_u_001.png"
+        },
+        {
+          "slot": "인장 1",
+          "slot_code": "Seal1",
+          "name": "델트라스의 인장",
+          "grade": "Unique",
+          "enchant": 15,
+          "exceed": 5,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Seal_u_002.png"
+        },
+        {
+          "slot": "인장 2",
+          "slot_code": "Seal2",
+          "name": "델트라스의 인장",
+          "grade": "Unique",
+          "enchant": 15,
+          "exceed": 5,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Seal_u_002.png"
+        },
+        {
+          "slot": "룬 1",
+          "slot_code": "Rune1",
+          "name": "격돌의 룬",
+          "grade": "Special",
+          "enchant": 6,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png"
+        },
+        {
+          "slot": "룬 2",
+          "slot_code": "Rune2",
+          "name": "격돌의 룬",
+          "grade": "Special",
+          "enchant": 6,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png"
+        },
+        {
+          "slot": "아뮬렛",
+          "slot_code": "Amulet",
+          "name": "계시의 아뮬렛",
+          "grade": "Epic",
+          "enchant": 20,
+          "exceed": 5,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Craft_Conversion_Crystal_L_lv6_01.png"
+        },
+        {
+          "slot": "펜던트",
+          "slot_code": "Pendant",
+          "name": "드라코닉 펜던트",
+          "grade": "Unique",
+          "enchant": 7,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Pendant_A_u_001.png"
+        }
+      ],
+      "arcana": [
+        {
+          "slot": "아르카나 1",
+          "slot_code": "Arcana1",
+          "name": "수호의 성배",
+          "grade": "Unique",
+          "enchant": 5,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Grail_u_CureSet1.png"
+        },
+        {
+          "slot": "아르카나 2",
+          "slot_code": "Arcana2",
+          "name": "수호의 양피지",
+          "grade": "Unique",
+          "enchant": 5,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Parchment_u_CureSet1.png"
+        },
+        {
+          "slot": "아르카나 3",
+          "slot_code": "Arcana3",
+          "name": "징벌의 나침반",
+          "grade": "Unique",
+          "enchant": 5,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Compass_u_PveSet1.png"
+        },
+        {
+          "slot": "아르카나 4",
+          "slot_code": "Arcana4",
+          "name": "징벌의 종",
+          "grade": "Unique",
+          "enchant": 5,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Bell_u_PveSet1.png"
+        },
+        {
+          "slot": "아르카나 5",
+          "slot_code": "Arcana5",
+          "name": "징벌의 거울",
+          "grade": "Unique",
+          "enchant": 5,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Mirror_u_PveSet1.png"
+        },
+        {
+          "slot": "아르카나 6",
+          "slot_code": "Arcana6",
+          "name": "징벌의 천칭",
+          "grade": "Unique",
+          "enchant": 5,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Libra_u_PveSet1.png"
+        },
+        {
+          "slot": "아르카나 7",
+          "slot_code": "Arcana7",
+          "name": "수호의 열쇠",
+          "grade": "Unique",
+          "enchant": 5,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Key_u_CureSet1.png"
+        },
+        {
+          "slot": "아르카나 8",
+          "slot_code": "Arcana8",
+          "name": "수호의 모래시계",
+          "grade": "Unique",
+          "enchant": 5,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Hourglass_u_CureSet1.png"
+        },
+        {
+          "slot": "아르카나 9",
+          "slot_code": "Arcana9",
+          "name": "불굴의 주사위",
+          "grade": "Unique",
+          "enchant": 5,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Dice_u_PvpSet1.png"
+        },
+        {
+          "slot": "아르카나 10",
+          "slot_code": "Arcana10",
+          "name": "불굴의 등불",
+          "grade": "Unique",
+          "enchant": 5,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Lantern_u_PvpSet1.png"
+        }
+      ],
+      "image": "assets/haenari.jpg",
+      "image_remote": "https://profileimg.plaync.com/game_profile_images/aion2/images?gameServerKey=2003&charKey=568016503002409476",
+      "atool": {
+        "updated_at": "2026. 12. 23. 14:22:12",
+        "server_rank": 762,
+        "server_rank_percent": 36.34,
+        "pve_score": null,
+        "pve_score_updated_at": null,
+        "in_game_combat_power": 1023209,
+        "nc_combat_power": 1023209,
+        "lumiel_points": 88,
+        "pvp": {
+          "score": 456,
+          "tier": "실버",
+          "overall_percent": 56.5,
+          "overall_rank": 50436,
+          "overall_total": 89271,
+          "job_percent": 57.6,
+          "job_rank": 4640,
+          "job_total": 8059,
+          "server_percent": 58.7,
+          "server_rank": 2610,
+          "server_total": 4443,
+          "axes": {
+            "화력": 43,
+            "적중": 48,
+            "상태이상": 26,
+            "회피·막기": 39,
+            "저항": 54,
+            "생존": 33
+          }
+        },
+        "combat_rank": {
+          "overall_percent": 8.42,
+          "overall_rank": 49341,
+          "overall_total": 586246,
+          "job_percent": 10.2,
+          "job_rank": 4965,
+          "job_total": 48685,
+          "server_percent": 11.33,
+          "server_rank": 2405,
+          "server_total": 21236,
+          "bracket_label": "6,100~6,700",
+          "bracket_percent": 12.84,
+          "bracket_rank": 5072,
+          "bracket_total": 39489
+        },
+        "hexagon": {
+          "공격력": 9299,
+          "피증": 133.1,
+          "무피증": 66.1,
+          "전후피증": 11.8,
+          "전속": 67.1,
+          "강타": 29.5
+        },
+        "best_combat_power": 1023209,
+        "pvp_captured_at": "2026-12-23",
+        "page_url": "https://www.aion2tool.com/char/serverid=2003/%ED%95%B4%EB%82%98%EB%A6%AC"
+      },
+      "updated_at": "2026-12-23T14:31:46+09:00"
+    },
+    {
+      "id": "jeongdanbi",
+      "name": "정단비",
+      "status": "ok",
+      "server": "트리니엘",
+      "server_id": 2003,
+      "official_url": "https://aion2.plaync.com/ko-kr/characters/2003/giCHouisTg4uAQlW8cFVt4Z-RwLSbYlKes5ymK6PrqE%3D",
+      "atool_url": "https://www.aion2tool.com/char/serverid=2003/%EC%A0%95%EB%8B%A8%EB%B9%84",
+      "character_id": "giCHouisTg4uAQlW8cFVt4Z-RwLSbYlKes5ymK6PrqE=",
+      "race": "마족",
+      "race_id": 2,
+      "job": "검성",
+      "job_id": 8,
+      "level": 55,
+      "gender": "여성",
+      "guild": "Dream",
+      "item_level": 5669,
+      "combat_power": 704062,
+      "title": {
+        "name": "무스펠의 성배를 지배한",
+        "grade": "Legend",
+        "owned": 337,
+        "total": 490,
+        "equipped": [
+          {
+            "name": "종족의 굴레를 벗다",
+            "grade": "Unique",
+            "category": "Attack",
+            "stats": [
+              "PVE 피해 증폭 +5.5%",
+              "추가 공격력 +30",
+              "치명타 +80"
+            ]
+          },
+          {
+            "name": "만물을 다스리다",
+            "grade": "Unique",
+            "category": "Defense",
+            "stats": [
+              "추가 방어력 +300",
+              "후방 피해 내성 +5.5%",
+              "보스 피해 내성 +6%"
+            ]
+          },
+          {
+            "name": "아이고, 입을 옷이 없네",
+            "grade": "Unique",
+            "category": "Etc",
+            "stats": [
+              "전투 속도 +5%",
+              "생명력 자연 회복 +40",
+              "재시전 시간 감소 +5%"
+            ]
+          }
+        ]
+      },
+      "wing": {
+        "name": "잠식된 금빛 날개",
+        "grade": "Unique",
+        "enchant": 6,
+        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingC_009.png"
+      },
+      "pet": {
+        "name": "하프물범",
+        "level": 5,
+        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Seal_01.png"
+      },
+      "daevanion": [
+        {
+          "name": "네자칸",
+          "open": 121,
+          "total": 152,
+          "percent": 80
+        },
+        {
+          "name": "지켈",
+          "open": 120,
+          "total": 152,
+          "percent": 79
+        },
+        {
+          "name": "바이젤",
+          "open": 129,
+          "total": 152,
+          "percent": 85
+        },
+        {
+          "name": "트리니엘",
+          "open": 123,
+          "total": 152,
+          "percent": 81
+        },
+        {
+          "name": "루미엘",
+          "open": 58,
+          "total": 152,
+          "percent": 38
+        },
+        {
+          "name": "아리엘",
+          "open": 152,
+          "total": 152,
+          "percent": 100
+        },
+        {
+          "name": "아스펠",
+          "open": 16,
+          "total": 152,
+          "percent": 11
+        },
+        {
+          "name": "마르쿠탄",
+          "open": 152,
+          "total": 152,
+          "percent": 100
+        },
+        {
+          "name": "유스티엘",
+          "open": 152,
+          "total": 152,
+          "percent": 100
+        }
+      ],
+      "stats": [
+        {
+          "name": "위력",
+          "type": "STR",
+          "value": 320,
+          "effects": [
+            "공격력 증가 +32%"
+          ]
+        },
+        {
+          "name": "민첩",
+          "type": "DEX",
+          "value": 142,
+          "effects": [
+            "회피 증가 +14.2%",
+            "막기 증가 +14.2%",
+            "치명타 저항 증가 +14.2%"
+          ]
+        },
+        {
+          "name": "지식",
+          "type": "INT",
+          "value": 177,
+          "effects": [
+            "상태이상 적중 +17.7%"
+          ]
+        },
+        {
+          "name": "체력",
+          "type": "CON",
+          "value": 55,
+          "effects": [
+            "생명력 증가 +5.5%"
+          ]
+        },
+        {
+          "name": "정확",
+          "type": "AGI",
+          "value": 286,
+          "effects": [
+            "명중 증가 +28.6%",
+            "치명타 증가 +28.6%"
+          ]
+        },
+        {
+          "name": "의지",
+          "type": "WIS",
+          "value": 119,
+          "effects": [
+            "상태이상 저항 +11.9%"
+          ]
+        }
+      ],
+      "god_stats": [
+        {
+          "name": "정의[네자칸]",
+          "type": "Justice",
+          "value": 35,
+          "effects": [
+            "방어력 증가 +3.5%",
+            "완벽 +3.5%"
+          ]
+        },
+        {
+          "name": "자유[바이젤]",
+          "type": "Freedom",
+          "value": 111,
+          "effects": [
+            "명중 증가 +11.1%",
+            "회피 증가 +11.1%"
+          ]
+        },
+        {
+          "name": "환상[카이시넬]",
+          "type": "Illusion",
+          "value": 79,
+          "effects": [
+            "재시전 시간 -7.9%",
+            "철벽 관통 +7.9%"
+          ]
+        },
+        {
+          "name": "생명[유스티엘]",
+          "type": "Life",
+          "value": 84,
+          "effects": [
+            "생명력 증가 +8.4%",
+            "재생 +8.4%"
+          ]
+        },
+        {
+          "name": "시간[시엘]",
+          "type": "Time",
+          "value": 163,
+          "effects": [
+            "전투 속도 +16.3%",
+            "강타 저항 +16.3%"
+          ]
+        },
+        {
+          "name": "파괴[지켈]",
+          "type": "Destruction",
+          "value": 168,
+          "effects": [
+            "공격력 증가 +16.8%",
+            "완벽 저항 +16.8%"
+          ]
+        },
+        {
+          "name": "죽음[트리니엘]",
+          "type": "Death",
+          "value": 141,
+          "effects": [
+            "치명타 증가 +14.1%",
+            "재생 관통 +14.1%"
+          ]
+        },
+        {
+          "name": "지혜[루미엘]",
+          "type": "Wisdom",
+          "value": 192,
+          "effects": [
+            "정신력 소모량 -19.2%",
+            "강타 +19.2%"
+          ]
+        },
+        {
+          "name": "운명[마르쿠탄]",
+          "type": "Destiny",
+          "value": 80,
+          "effects": [
+            "정신력 증가 +8%",
+            "철벽 +8%"
+          ]
+        },
+        {
+          "name": "공간[이스라펠]",
+          "type": "Space",
+          "value": 86,
+          "effects": [
+            "이동 속도 +8.6%",
+            "막기 증가 +8.6%"
+          ]
+        },
+        {
+          "name": "아이템레벨",
+          "type": "ItemLevel",
+          "value": 5669,
+          "effects": []
+        }
+      ],
+      "gear": [
+        {
+          "slot": "주무기",
+          "slot_code": "MainHand",
+          "name": "용암 심장의 공포대검",
+          "grade": "Epic",
+          "enchant": 20,
+          "exceed": 3,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_GS_SF_01.png"
+        },
+        {
+          "slot": "보조무기",
+          "slot_code": "SubHand",
+          "name": "용암 심장의 결계",
+          "grade": "Epic",
+          "enchant": 20,
+          "exceed": 3,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_SF_01.png"
+        },
+        {
+          "slot": "상의",
+          "slot_code": "Torso",
+          "name": "바실루스의 흉갑",
+          "grade": "Unique",
+          "enchant": 10,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0167_T03_Torso.png"
+        },
+        {
+          "slot": "하의",
+          "slot_code": "Pants",
+          "name": "바실루스의 각반",
+          "grade": "Unique",
+          "enchant": 10,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0167_T03_Pants.png"
+        },
+        {
+          "slot": "투구",
+          "slot_code": "Helmet",
+          "name": "용암 심장의 투구",
+          "grade": "Epic",
+          "enchant": 12,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Gerod_01_Helmet.png"
+        },
+        {
+          "slot": "견갑",
+          "slot_code": "Shoulder",
+          "name": "용암 심장의 견갑",
+          "grade": "Epic",
+          "enchant": 10,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Gerod_01_Shoulder.png"
+        },
+        {
+          "slot": "장갑",
+          "slot_code": "Gloves",
+          "name": "용암 심장의 장갑",
+          "grade": "Epic",
+          "enchant": 10,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Gerod_01_Gloves.png"
+        },
+        {
+          "slot": "장화",
+          "slot_code": "Boots",
+          "name": "바실루스의 장화",
+          "grade": "Unique",
+          "enchant": 10,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0167_T03_Boots.png"
+        },
+        {
+          "slot": "망토",
+          "slot_code": "Cape",
+          "name": "바실루스의 망토",
+          "grade": "Unique",
+          "enchant": 10,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0167_T03_Cape.png"
+        },
+        {
+          "slot": "허리띠",
+          "slot_code": "Belt",
+          "name": "고결의 허리띠",
+          "grade": "Epic",
+          "enchant": 0,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Belt_R_041.png"
+        },
+        {
+          "slot": "목걸이",
+          "slot_code": "Necklace",
+          "name": "용암 심장의 목걸이",
+          "grade": "Epic",
+          "enchant": 10,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_0075.png"
+        },
+        {
+          "slot": "귀걸이 1",
+          "slot_code": "Earring1",
+          "name": "흩어진 광휘의 귀걸이",
+          "grade": "Unique",
+          "enchant": 15,
+          "exceed": 3,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_Beads_03.png"
+        },
+        {
+          "slot": "귀걸이 2",
+          "slot_code": "Earring2",
+          "name": "흩어진 광휘의 귀걸이",
+          "grade": "Unique",
+          "enchant": 15,
+          "exceed": 3,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_Beads_03.png"
+        },
+        {
+          "slot": "반지 1",
+          "slot_code": "Ring1",
+          "name": "흩어진 광휘의 반지",
+          "grade": "Unique",
+          "enchant": 15,
+          "exceed": 3,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_Beads_03.png"
+        },
+        {
+          "slot": "반지 2",
+          "slot_code": "Ring2",
+          "name": "흩어진 광휘의 반지",
+          "grade": "Unique",
+          "enchant": 15,
+          "exceed": 3,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_Beads_03.png"
+        },
+        {
+          "slot": "팔찌 1",
+          "slot_code": "Bracelet1",
+          "name": "루드라의 팔찌",
+          "grade": "Epic",
+          "enchant": 20,
+          "exceed": 2,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Bracelet_R_026.png"
+        },
+        {
+          "slot": "팔찌 2",
+          "slot_code": "Bracelet2",
+          "name": "심연의 팔찌",
+          "grade": "Unique",
+          "enchant": 15,
+          "exceed": 3,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Bracelet_n_02.png"
+        },
+        {
+          "slot": "브로치 2",
+          "slot_code": "Brooch2",
+          "name": "칼드릭스의 브로치",
+          "grade": "Unique",
+          "enchant": 15,
+          "exceed": 3,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Brooch_A_u_001.png"
+        },
+        {
+          "slot": "브로치 1",
+          "slot_code": "Brooch1",
+          "name": "칼드릭스의 브로치",
+          "grade": "Unique",
+          "enchant": 15,
+          "exceed": 3,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Brooch_A_u_001.png"
+        },
+        {
+          "slot": "인장 2",
+          "slot_code": "Seal2",
+          "name": "해방자의 인장",
+          "grade": "Legend",
+          "enchant": 10,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Seal_l_001.png"
+        },
+        {
+          "slot": "인장 1",
+          "slot_code": "Seal1",
+          "name": "해방자의 인장",
+          "grade": "Legend",
+          "enchant": 10,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Seal_l_001.png"
+        },
+        {
+          "slot": "룬 2",
+          "slot_code": "Rune2",
+          "name": "격돌의 룬",
+          "grade": "Special",
+          "enchant": 6,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png"
+        },
+        {
+          "slot": "룬 1",
+          "slot_code": "Rune1",
+          "name": "격돌의 룬",
+          "grade": "Special",
+          "enchant": 6,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png"
+        },
+        {
+          "slot": "아뮬렛",
+          "slot_code": "Amulet",
+          "name": "계시의 아뮬렛",
+          "grade": "Epic",
+          "enchant": 0,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Craft_Conversion_Crystal_L_lv6_01.png"
+        },
+        {
+          "slot": "펜던트",
+          "slot_code": "Pendant",
+          "name": "드라코닉 펜던트",
+          "grade": "Unique",
+          "enchant": 4,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Pendant_A_u_001.png"
+        }
+      ],
+      "arcana": [
+        {
+          "slot": "아르카나 1",
+          "slot_code": "Arcana1",
+          "name": "수호의 성배",
+          "grade": "Unique",
+          "enchant": 5,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Grail_u_CureSet1.png"
+        },
+        {
+          "slot": "아르카나 2",
+          "slot_code": "Arcana2",
+          "name": "수호의 양피지",
+          "grade": "Unique",
+          "enchant": 5,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Parchment_u_CureSet1.png"
+        },
+        {
+          "slot": "아르카나 3",
+          "slot_code": "Arcana3",
+          "name": "징벌의 나침반",
+          "grade": "Unique",
+          "enchant": 5,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Compass_u_PveSet1.png"
+        },
+        {
+          "slot": "아르카나 4",
+          "slot_code": "Arcana4",
+          "name": "징벌의 종",
+          "grade": "Unique",
+          "enchant": 5,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Bell_u_PveSet1.png"
+        },
+        {
+          "slot": "아르카나 5",
+          "slot_code": "Arcana5",
+          "name": "징벌의 거울",
+          "grade": "Unique",
+          "enchant": 5,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Mirror_u_PveSet1.png"
+        },
+        {
+          "slot": "아르카나 6",
+          "slot_code": "Arcana6",
+          "name": "징벌의 천칭",
+          "grade": "Unique",
+          "enchant": 5,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Libra_u_PveSet1.png"
+        },
+        {
+          "slot": "아르카나 7",
+          "slot_code": "Arcana7",
+          "name": "수호의 열쇠",
+          "grade": "Unique",
+          "enchant": 5,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Key_u_CureSet1.png"
+        },
+        {
+          "slot": "아르카나 8",
+          "slot_code": "Arcana8",
+          "name": "수호의 모래시계",
+          "grade": "Unique",
+          "enchant": 0,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Hourglass_u_CureSet1.png"
+        },
+        {
+          "slot": "아르카나 9",
+          "slot_code": "Arcana9",
+          "name": "불굴의 주사위",
+          "grade": "Unique",
+          "enchant": 5,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Dice_u_PvpSet1.png"
+        },
+        {
+          "slot": "아르카나 10",
+          "slot_code": "Arcana10",
+          "name": "불굴의 등불",
+          "grade": "Unique",
+          "enchant": 0,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Lantern_u_PvpSet1.png"
+        }
+      ],
+      "image": "assets/jeongdanbi.jpg",
+      "image_remote": "https://profileimg.plaync.com/game_profile_images/aion2/images?gameServerKey=2003&charKey=568016503002227621",
+      "atool": {
+        "updated_at": "2026. 12. 23. 14:22:41",
+        "server_rank": 522,
+        "server_rank_percent": 24.89,
+        "pve_score": null,
+        "pve_score_updated_at": null,
+        "in_game_combat_power": 704062,
+        "nc_combat_power": 704062,
+        "lumiel_points": 85,
+        "pvp": {
+          "score": 300,
+          "tier": "브론즈",
+          "overall_percent": 75.7,
+          "overall_rank": 67625,
+          "overall_total": 89274,
+          "job_percent": 75.1,
+          "job_rank": 8956,
+          "job_total": 11932,
+          "server_percent": 76.1,
+          "server_rank": 3380,
+          "server_total": 4443,
+          "axes": {
+            "화력": 24,
+            "적중": 31,
+            "상태이상": 40,
+            "회피·막기": 17,
+            "저항": 26,
+            "생존": 23
+          }
+        },
+        "combat_rank": {
+          "overall_percent": 20.67,
+          "overall_rank": 121206,
+          "overall_total": 586246,
+          "job_percent": 22.22,
+          "job_rank": 16095,
+          "job_total": 72447,
+          "server_percent": 24.54,
+          "server_rank": 5212,
+          "server_total": 21236,
+          "bracket_label": "5,300~5,900",
+          "bracket_percent": 47.42,
+          "bracket_rank": 19750,
+          "bracket_total": 41648
+        },
+        "hexagon": {
+          "공격력": 6798,
+          "피증": 70.8,
+          "무피증": 52.0,
+          "전후피증": 7.4,
+          "전속": 64.9,
+          "강타": 26.3
+        },
+        "best_combat_power": 704062,
+        "pvp_captured_at": "2026-12-23",
+        "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%A0%95%EB%8B%A8%EB%B9%84"
+      },
+      "updated_at": "2026-12-23T14:31:46+09:00"
+    },
+    {
+      "id": "kkaseu",
+      "name": "까스활명수",
+      "status": "ok",
+      "server": "트리니엘",
+      "server_id": 2003,
+      "official_url": "https://aion2.plaync.com/ko-kr/characters/2003/giCHouisTg4uAQlW8cFVt9kn9mgpXjVN-Nxjoo2DmYU%3D",
+      "atool_url": "https://www.aion2tool.com/char/serverid=2003/%EA%B9%8C%EC%8A%A4%ED%99%9C%EB%AA%85%EC%88%98",
+      "character_id": "giCHouisTg4uAQlW8cFVt9kn9mgpXjVN-Nxjoo2DmYU=",
+      "race": "마족",
+      "race_id": 2,
+      "job": "마도성",
+      "job_id": 28,
+      "level": 55,
+      "gender": "여성",
+      "guild": "Dream",
+      "item_level": 5648,
+      "combat_power": 726640,
+      "title": {
+        "name": "무스펠의 성배를 지배한",
+        "grade": "Legend",
+        "owned": 334,
+        "total": 490,
+        "equipped": [
+          {
+            "name": "종족의 굴레를 벗다",
+            "grade": "Unique",
+            "category": "Attack",
+            "stats": [
+              "PVE 피해 증폭 +5.5%",
+              "추가 공격력 +30",
+              "치명타 +80"
+            ]
+          },
+          {
+            "name": "만물을 다스리다",
+            "grade": "Unique",
+            "category": "Defense",
+            "stats": [
+              "추가 방어력 +300",
+              "후방 피해 내성 +5.5%",
+              "보스 피해 내성 +6%"
+            ]
+          },
+          {
+            "name": "아이고, 입을 옷이 없네",
+            "grade": "Unique",
+            "category": "Etc",
+            "stats": [
+              "전투 속도 +5%",
+              "생명력 자연 회복 +40",
+              "재시전 시간 감소 +5%"
+            ]
+          }
+        ]
+      },
+      "wing": {
+        "name": "공허의 탈리스라 날개",
+        "grade": "Unique",
+        "enchant": 5,
+        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingA_011.png"
+      },
+      "pet": {
+        "name": "1주년 바이크",
+        "level": 5,
+        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_MotorCycle_01_V01.png"
+      },
+      "daevanion": [
+        {
+          "name": "네자칸",
+          "open": 123,
+          "total": 152,
+          "percent": 81
+        },
+        {
+          "name": "지켈",
+          "open": 111,
+          "total": 152,
+          "percent": 73
+        },
+        {
+          "name": "바이젤",
+          "open": 129,
+          "total": 152,
+          "percent": 85
+        },
+        {
+          "name": "트리니엘",
+          "open": 120,
+          "total": 152,
+          "percent": 79
+        },
+        {
+          "name": "루미엘",
+          "open": 41,
+          "total": 152,
+          "percent": 27
+        },
+        {
+          "name": "아리엘",
+          "open": 152,
+          "total": 152,
+          "percent": 100
+        },
+        {
+          "name": "아스펠",
+          "open": 44,
+          "total": 152,
+          "percent": 29
+        },
+        {
+          "name": "마르쿠탄",
+          "open": 152,
+          "total": 152,
+          "percent": 100
+        },
+        {
+          "name": "유스티엘",
+          "open": 152,
+          "total": 152,
+          "percent": 100
+        }
+      ],
+      "stats": [
+        {
+          "name": "위력",
+          "type": "STR",
+          "value": 320,
+          "effects": [
+            "공격력 증가 +32%"
+          ]
+        },
+        {
+          "name": "민첩",
+          "type": "DEX",
+          "value": 113,
+          "effects": [
+            "회피 증가 +11.3%",
+            "막기 증가 +11.3%",
+            "치명타 저항 증가 +11.3%"
+          ]
+        },
+        {
+          "name": "지식",
+          "type": "INT",
+          "value": 177,
+          "effects": [
+            "상태이상 적중 +17.7%"
+          ]
+        },
+        {
+          "name": "체력",
+          "type": "CON",
+          "value": 55,
+          "effects": [
+            "생명력 증가 +5.5%"
+          ]
+        },
+        {
+          "name": "정확",
+          "type": "AGI",
+          "value": 123,
+          "effects": [
+            "명중 증가 +12.3%",
+            "치명타 증가 +12.3%"
+          ]
+        },
+        {
+          "name": "의지",
+          "type": "WIS",
+          "value": 119,
+          "effects": [
+            "상태이상 저항 +11.9%"
+          ]
+        }
+      ],
+      "god_stats": [
+        {
+          "name": "정의[네자칸]",
+          "type": "Justice",
+          "value": 75,
+          "effects": [
+            "방어력 증가 +7.5%",
+            "완벽 +7.5%"
+          ]
+        },
+        {
+          "name": "자유[바이젤]",
+          "type": "Freedom",
+          "value": 74,
+          "effects": [
+            "명중 증가 +7.4%",
+            "회피 증가 +7.4%"
+          ]
+        },
+        {
+          "name": "환상[카이시넬]",
+          "type": "Illusion",
+          "value": 112,
+          "effects": [
+            "재시전 시간 -11.2%",
+            "철벽 관통 +11.2%"
+          ]
+        },
+        {
+          "name": "생명[유스티엘]",
+          "type": "Life",
+          "value": 85,
+          "effects": [
+            "생명력 증가 +8.5%",
+            "재생 +8.5%"
+          ]
+        },
+        {
+          "name": "시간[시엘]",
+          "type": "Time",
+          "value": 168,
+          "effects": [
+            "전투 속도 +16.8%",
+            "강타 저항 +16.8%"
+          ]
+        },
+        {
+          "name": "파괴[지켈]",
+          "type": "Destruction",
+          "value": 178,
+          "effects": [
+            "공격력 증가 +17.8%",
+            "완벽 저항 +17.8%"
+          ]
+        },
+        {
+          "name": "죽음[트리니엘]",
+          "type": "Death",
+          "value": 105,
+          "effects": [
+            "치명타 증가 +10.5%",
+            "재생 관통 +10.5%"
+          ]
+        },
+        {
+          "name": "지혜[루미엘]",
+          "type": "Wisdom",
+          "value": 194,
+          "effects": [
+            "정신력 소모량 -19.4%",
+            "강타 +19.4%"
+          ]
+        },
+        {
+          "name": "운명[마르쿠탄]",
+          "type": "Destiny",
+          "value": 84,
+          "effects": [
+            "정신력 증가 +8.4%",
+            "철벽 +8.4%"
+          ]
+        },
+        {
+          "name": "공간[이스라펠]",
+          "type": "Space",
+          "value": 104,
+          "effects": [
+            "이동 속도 +10.4%",
+            "막기 증가 +10.4%"
+          ]
+        },
+        {
+          "name": "아이템레벨",
+          "type": "ItemLevel",
+          "value": 5648,
+          "effects": []
+        }
+      ],
+      "gear": [
+        {
+          "slot": "주무기",
+          "slot_code": "MainHand",
+          "name": "용암 심장의 고서",
+          "grade": "Epic",
+          "enchant": 20,
+          "exceed": 3,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_MB_SF_01.png"
+        },
+        {
+          "slot": "보조무기",
+          "slot_code": "SubHand",
+          "name": "용암 심장의 결계",
+          "grade": "Epic",
+          "enchant": 20,
+          "exceed": 3,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_SF_01.png"
+        },
+        {
+          "slot": "상의",
+          "slot_code": "Torso",
+          "name": "바실루스의 흉갑",
+          "grade": "Unique",
+          "enchant": 10,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0167_T03_Torso.png"
+        },
+        {
+          "slot": "하의",
+          "slot_code": "Pants",
+          "name": "바실루스의 각반",
+          "grade": "Unique",
+          "enchant": 10,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0167_T03_Pants.png"
+        },
+        {
+          "slot": "투구",
+          "slot_code": "Helmet",
+          "name": "바실루스의 투구",
+          "grade": "Unique",
+          "enchant": 10,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0167_T03_Helmet.png"
+        },
+        {
+          "slot": "견갑",
+          "slot_code": "Shoulder",
+          "name": "용암 심장의 견갑",
+          "grade": "Epic",
+          "enchant": 10,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Gerod_01_Shoulder.png"
+        },
+        {
+          "slot": "장갑",
+          "slot_code": "Gloves",
+          "name": "바실루스의 장갑",
+          "grade": "Unique",
+          "enchant": 10,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0167_T03_Gloves.png"
+        },
+        {
+          "slot": "장화",
+          "slot_code": "Boots",
+          "name": "바실루스의 장화",
+          "grade": "Unique",
+          "enchant": 10,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0167_T03_Boots.png"
+        },
+        {
+          "slot": "망토",
+          "slot_code": "Cape",
+          "name": "용암 심장의 망토",
+          "grade": "Epic",
+          "enchant": 10,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Gerod_01_Cape.png"
+        },
+        {
+          "slot": "허리띠",
+          "slot_code": "Belt",
+          "name": "고결의 허리띠",
+          "grade": "Epic",
+          "enchant": 0,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Belt_R_041.png"
+        },
+        {
+          "slot": "목걸이",
+          "slot_code": "Necklace",
+          "name": "흩어진 광휘의 목걸이",
+          "grade": "Unique",
+          "enchant": 15,
+          "exceed": 3,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_Beads_03.png"
+        },
+        {
+          "slot": "귀걸이 1",
+          "slot_code": "Earring1",
+          "name": "흩어진 광휘의 귀걸이",
+          "grade": "Unique",
+          "enchant": 15,
+          "exceed": 3,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_Beads_03.png"
+        },
+        {
+          "slot": "귀걸이 2",
+          "slot_code": "Earring2",
+          "name": "흩어진 광휘의 귀걸이",
+          "grade": "Unique",
+          "enchant": 15,
+          "exceed": 4,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_Beads_03.png"
+        },
+        {
+          "slot": "반지 1",
+          "slot_code": "Ring1",
+          "name": "건룡왕의 반지",
+          "grade": "Unique",
+          "enchant": 15,
+          "exceed": 3,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0036.png"
+        },
+        {
+          "slot": "반지 2",
+          "slot_code": "Ring2",
+          "name": "빛나는 건룡왕의 반지",
+          "grade": "Unique",
+          "enchant": 15,
+          "exceed": 3,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0036.png"
+        },
+        {
+          "slot": "팔찌 2",
+          "slot_code": "Bracelet2",
+          "name": "침식된 잔영의 팔찌",
+          "grade": "Epic",
+          "enchant": 20,
+          "exceed": 2,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Bracelet_ErosionPurifier.png"
+        },
+        {
+          "slot": "팔찌 1",
+          "slot_code": "Bracelet1",
+          "name": "침식된 잔영의 팔찌",
+          "grade": "Epic",
+          "enchant": 20,
+          "exceed": 2,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Bracelet_ErosionPurifier.png"
+        },
+        {
+          "slot": "브로치 1",
+          "slot_code": "Brooch1",
+          "name": "칼드릭스의 브로치",
+          "grade": "Unique",
+          "enchant": 15,
+          "exceed": 3,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Brooch_A_u_001.png"
+        },
+        {
+          "slot": "브로치 2",
+          "slot_code": "Brooch2",
+          "name": "칼드릭스의 브로치",
+          "grade": "Unique",
+          "enchant": 15,
+          "exceed": 4,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Brooch_A_u_001.png"
+        },
+        {
+          "slot": "인장 2",
+          "slot_code": "Seal2",
+          "name": "해방자의 인장",
+          "grade": "Legend",
+          "enchant": 11,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Seal_l_001.png"
+        },
+        {
+          "slot": "인장 1",
+          "slot_code": "Seal1",
+          "name": "해방자의 인장",
+          "grade": "Legend",
+          "enchant": 11,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Seal_l_001.png"
+        },
+        {
+          "slot": "룬 1",
+          "slot_code": "Rune1",
+          "name": "격돌의 룬",
+          "grade": "Special",
+          "enchant": 6,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png"
+        },
+        {
+          "slot": "룬 2",
+          "slot_code": "Rune2",
+          "name": "격돌의 룬",
+          "grade": "Special",
+          "enchant": 6,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png"
+        },
+        {
+          "slot": "아뮬렛",
+          "slot_code": "Amulet",
+          "name": "계시의 아뮬렛",
+          "grade": "Epic",
+          "enchant": 1,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Craft_Conversion_Crystal_L_lv6_01.png"
+        },
+        {
+          "slot": "펜던트",
+          "slot_code": "Pendant",
+          "name": "드라코닉 펜던트",
+          "grade": "Unique",
+          "enchant": 3,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Pendant_A_u_001.png"
+        }
+      ],
+      "arcana": [
+        {
+          "slot": "아르카나 1",
+          "slot_code": "Arcana1",
+          "name": "수호의 성배",
+          "grade": "Unique",
+          "enchant": 5,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Grail_u_CureSet1.png"
+        },
+        {
+          "slot": "아르카나 2",
+          "slot_code": "Arcana2",
+          "name": "수호의 양피지",
+          "grade": "Unique",
+          "enchant": 5,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Parchment_u_CureSet1.png"
+        },
+        {
+          "slot": "아르카나 3",
+          "slot_code": "Arcana3",
+          "name": "징벌의 나침반",
+          "grade": "Unique",
+          "enchant": 5,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Compass_u_PveSet1.png"
+        },
+        {
+          "slot": "아르카나 4",
+          "slot_code": "Arcana4",
+          "name": "징벌의 종",
+          "grade": "Unique",
+          "enchant": 5,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Bell_u_PveSet1.png"
+        },
+        {
+          "slot": "아르카나 5",
+          "slot_code": "Arcana5",
+          "name": "징벌의 거울",
+          "grade": "Unique",
+          "enchant": 5,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Mirror_u_PveSet1.png"
+        },
+        {
+          "slot": "아르카나 6",
+          "slot_code": "Arcana6",
+          "name": "징벌의 천칭",
+          "grade": "Unique",
+          "enchant": 5,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Libra_u_PveSet1.png"
+        },
+        {
+          "slot": "아르카나 7",
+          "slot_code": "Arcana7",
+          "name": "수호의 열쇠",
+          "grade": "Unique",
+          "enchant": 0,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Key_u_CureSet1.png"
+        },
+        {
+          "slot": "아르카나 8",
+          "slot_code": "Arcana8",
+          "name": "수호의 모래시계",
+          "grade": "Unique",
+          "enchant": 0,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Hourglass_u_CureSet1.png"
+        },
+        {
+          "slot": "아르카나 9",
+          "slot_code": "Arcana9",
+          "name": "불굴의 주사위",
+          "grade": "Unique",
+          "enchant": 0,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Dice_u_PvpSet1.png"
+        },
+        {
+          "slot": "아르카나 10",
+          "slot_code": "Arcana10",
+          "name": "불굴의 등불",
+          "grade": "Unique",
+          "enchant": 0,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Lantern_u_PvpSet1.png"
+        }
+      ],
+      "image": "assets/kkaseu.jpg",
+      "image_remote": "https://profileimg.plaync.com/game_profile_images/aion2/images?gameServerKey=2003&charKey=568016503002233233",
+      "atool": {
+        "updated_at": "2026. 12. 23. 14:22:46",
+        "server_rank": 417,
+        "server_rank_percent": 19.89,
+        "pve_score": null,
+        "pve_score_updated_at": null,
+        "in_game_combat_power": 726640,
+        "nc_combat_power": 726640,
+        "lumiel_points": 62,
+        "pvp": {
+          "score": 304,
+          "tier": "브론즈",
+          "overall_percent": 75.3,
+          "overall_rank": 67198,
+          "overall_total": 89274,
+          "job_percent": 75.0,
+          "job_rank": 6641,
+          "job_total": 8849,
+          "server_percent": 75.6,
+          "server_rank": 3361,
+          "server_total": 4443,
+          "axes": {
+            "화력": 31,
+            "적중": 19,
+            "상태이상": 31,
+            "회피·막기": 27,
+            "저항": 39,
+            "생존": 25
+          }
+        },
+        "combat_rank": {
+          "overall_percent": 19.49,
+          "overall_rank": 114237,
+          "overall_total": 586246,
+          "job_percent": 20.15,
+          "job_rank": 11270,
+          "job_total": 55918,
+          "server_percent": 23.31,
+          "server_rank": 4950,
+          "server_total": 21236,
+          "bracket_label": "5,300~5,900",
+          "bracket_percent": 35.32,
+          "bracket_rank": 14711,
+          "bracket_total": 41648
+        },
+        "hexagon": {
+          "공격력": 7111,
+          "피증": 89.0,
+          "무피증": 51.0,
+          "전후피증": 2.7,
+          "전속": 62.9,
+          "강타": 27.4
+        },
+        "best_combat_power": 726640,
+        "pvp_captured_at": "2026-12-23",
+        "page_url": "https://www.aion2tool.com/char/serverid=2003/%EA%B9%8C%EC%8A%A4%ED%99%9C%EB%AA%85%EC%88%98"
+      },
+      "updated_at": "2026-12-23T14:31:46+09:00"
+    },
+    {
+      "id": "penzal",
+      "name": "펜잘",
+      "status": "ok",
+      "server": "트리니엘",
+      "server_id": 2003,
+      "official_url": "https://aion2.plaync.com/ko-kr/characters/2003/giCHouisTg4uAQlW8cFVt-v3b5sEQU6g3bh5hx-eqdw%3D",
+      "atool_url": "https://www.aion2tool.com/char/serverid=2003/%ED%8E%9C%EC%9E%98",
+      "character_id": "giCHouisTg4uAQlW8cFVt-v3b5sEQU6g3bh5hx-eqdw=",
+      "race": "마족",
+      "race_id": 2,
+      "job": "정령성",
+      "job_id": 24,
+      "level": 52,
+      "gender": "여성",
+      "guild": "Dream",
+      "item_level": 5624,
+      "combat_power": 675238,
+      "title": {
+        "name": "무스펠의 성배를 지배한",
+        "grade": "Legend",
+        "owned": 299,
+        "total": 490,
+        "equipped": [
+          {
+            "name": "종족의 굴레를 벗다",
+            "grade": "Unique",
+            "category": "Attack",
+            "stats": [
+              "PVE 피해 증폭 +5.5%",
+              "추가 공격력 +30",
+              "치명타 +80"
+            ]
+          },
+          {
+            "name": "만물을 다스리다",
+            "grade": "Unique",
+            "category": "Defense",
+            "stats": [
+              "추가 방어력 +300",
+              "후방 피해 내성 +5.5%",
+              "보스 피해 내성 +6%"
+            ]
+          },
+          {
+            "name": "아이고, 입을 옷이 없네",
+            "grade": "Unique",
+            "category": "Etc",
+            "stats": [
+              "전투 속도 +5%",
+              "생명력 자연 회복 +40",
+              "재시전 시간 감소 +5%"
+            ]
+          }
+        ]
+      },
+      "wing": {
+        "name": "공허의 탈리스라 날개",
+        "grade": "Unique",
+        "enchant": 0,
+        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingA_011.png"
+      },
+      "pet": {
+        "name": "하프물범",
+        "level": 5,
+        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Seal_01.png"
+      },
+      "daevanion": [
+        {
+          "name": "네자칸",
+          "open": 115,
+          "total": 152,
+          "percent": 76
+        },
+        {
+          "name": "지켈",
+          "open": 114,
+          "total": 152,
+          "percent": 75
+        },
+        {
+          "name": "바이젤",
+          "open": 130,
+          "total": 152,
+          "percent": 86
+        },
+        {
+          "name": "트리니엘",
+          "open": 121,
+          "total": 152,
+          "percent": 80
+        },
+        {
+          "name": "루미엘",
+          "open": 0,
+          "total": 152,
+          "percent": 0
+        },
+        {
+          "name": "아리엘",
+          "open": 152,
+          "total": 152,
+          "percent": 100
+        },
+        {
+          "name": "아스펠",
+          "open": 43,
+          "total": 152,
+          "percent": 28
+        },
+        {
+          "name": "마르쿠탄",
+          "open": 152,
+          "total": 152,
+          "percent": 100
+        },
+        {
+          "name": "유스티엘",
+          "open": 152,
+          "total": 152,
+          "percent": 100
+        }
+      ],
+      "stats": [
+        {
+          "name": "위력",
+          "type": "STR",
+          "value": 320,
+          "effects": [
+            "공격력 증가 +32%"
+          ]
+        },
+        {
+          "name": "민첩",
+          "type": "DEX",
+          "value": 113,
+          "effects": [
+            "회피 증가 +11.3%",
+            "막기 증가 +11.3%",
+            "치명타 저항 증가 +11.3%"
+          ]
+        },
+        {
+          "name": "지식",
+          "type": "INT",
+          "value": 177,
+          "effects": [
+            "상태이상 적중 +17.7%"
+          ]
+        },
+        {
+          "name": "체력",
+          "type": "CON",
+          "value": 84,
+          "effects": [
+            "생명력 증가 +8.4%"
+          ]
+        },
+        {
+          "name": "정확",
+          "type": "AGI",
+          "value": 190,
+          "effects": [
+            "명중 증가 +19%",
+            "치명타 증가 +19%"
+          ]
+        },
+        {
+          "name": "의지",
+          "type": "WIS",
+          "value": 119,
+          "effects": [
+            "상태이상 저항 +11.9%"
+          ]
+        }
+      ],
+      "god_stats": [
+        {
+          "name": "정의[네자칸]",
+          "type": "Justice",
+          "value": 35,
+          "effects": [
+            "방어력 증가 +3.5%",
+            "완벽 +3.5%"
+          ]
+        },
+        {
+          "name": "자유[바이젤]",
+          "type": "Freedom",
+          "value": 86,
+          "effects": [
+            "명중 증가 +8.6%",
+            "회피 증가 +8.6%"
+          ]
+        },
+        {
+          "name": "환상[카이시넬]",
+          "type": "Illusion",
+          "value": 102,
+          "effects": [
+            "재시전 시간 -10.2%",
+            "철벽 관통 +10.2%"
+          ]
+        },
+        {
+          "name": "생명[유스티엘]",
+          "type": "Life",
+          "value": 82,
+          "effects": [
+            "생명력 증가 +8.2%",
+            "재생 +8.2%"
+          ]
+        },
+        {
+          "name": "시간[시엘]",
+          "type": "Time",
+          "value": 162,
+          "effects": [
+            "전투 속도 +16.2%",
+            "강타 저항 +16.2%"
+          ]
+        },
+        {
+          "name": "파괴[지켈]",
+          "type": "Destruction",
+          "value": 172,
+          "effects": [
+            "공격력 증가 +17.2%",
+            "완벽 저항 +17.2%"
+          ]
+        },
+        {
+          "name": "죽음[트리니엘]",
+          "type": "Death",
+          "value": 106,
+          "effects": [
+            "치명타 증가 +10.6%",
+            "재생 관통 +10.6%"
+          ]
+        },
+        {
+          "name": "지혜[루미엘]",
+          "type": "Wisdom",
+          "value": 185,
+          "effects": [
+            "정신력 소모량 -18.5%",
+            "강타 +18.5%"
+          ]
+        },
+        {
+          "name": "운명[마르쿠탄]",
+          "type": "Destiny",
+          "value": 72,
+          "effects": [
+            "정신력 증가 +7.2%",
+            "철벽 +7.2%"
+          ]
+        },
+        {
+          "name": "공간[이스라펠]",
+          "type": "Space",
+          "value": 86,
+          "effects": [
+            "이동 속도 +8.6%",
+            "막기 증가 +8.6%"
+          ]
+        },
+        {
+          "name": "아이템레벨",
+          "type": "ItemLevel",
+          "value": 5624,
+          "effects": []
+        }
+      ],
+      "gear": [
+        {
+          "slot": "주무기",
+          "slot_code": "MainHand",
+          "name": "용암 심장의 공허옥",
+          "grade": "Epic",
+          "enchant": 20,
+          "exceed": 3,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_OR_SF_01.png"
+        },
+        {
+          "slot": "보조무기",
+          "slot_code": "SubHand",
+          "name": "용암 심장의 결계",
+          "grade": "Epic",
+          "enchant": 20,
+          "exceed": 2,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_SF_01.png"
+        },
+        {
+          "slot": "상의",
+          "slot_code": "Torso",
+          "name": "비상하는 데바의 흉갑",
+          "grade": "Unique",
+          "enchant": 15,
+          "exceed": 3,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0178_T04_Torso.png"
+        },
+        {
+          "slot": "하의",
+          "slot_code": "Pants",
+          "name": "비상하는 데바의 각반",
+          "grade": "Unique",
+          "enchant": 15,
+          "exceed": 3,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0178_T04_Pants.png"
+        },
+        {
+          "slot": "투구",
+          "slot_code": "Helmet",
+          "name": "비상하는 데바의 투구",
+          "grade": "Unique",
+          "enchant": 15,
+          "exceed": 3,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0178_T04_Helmet.png"
+        },
+        {
+          "slot": "견갑",
+          "slot_code": "Shoulder",
+          "name": "용암 심장의 견갑",
+          "grade": "Epic",
+          "enchant": 20,
+          "exceed": 2,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Gerod_01_Shoulder.png"
+        },
+        {
+          "slot": "장갑",
+          "slot_code": "Gloves",
+          "name": "비상하는 데바의 장갑",
+          "grade": "Unique",
+          "enchant": 15,
+          "exceed": 3,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0178_T04_Gloves.png"
+        },
+        {
+          "slot": "장화",
+          "slot_code": "Boots",
+          "name": "비상하는 데바의 장화",
+          "grade": "Unique",
+          "enchant": 15,
+          "exceed": 3,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0178_T04_Boots.png"
+        },
+        {
+          "slot": "망토",
+          "slot_code": "Cape",
+          "name": "비상하는 데바의 망토",
+          "grade": "Unique",
+          "enchant": 15,
+          "exceed": 3,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0178_T04_Cape.png"
+        },
+        {
+          "slot": "허리띠",
+          "slot_code": "Belt",
+          "name": "고결의 허리띠",
+          "grade": "Epic",
+          "enchant": 0,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Belt_R_041.png"
+        },
+        {
+          "slot": "목걸이",
+          "slot_code": "Necklace",
+          "name": "비상하는 데바의 목걸이",
+          "grade": "Unique",
+          "enchant": 15,
+          "exceed": 3,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_Beads_03.png"
+        },
+        {
+          "slot": "귀걸이 2",
+          "slot_code": "Earring2",
+          "name": "비상하는 데바의 귀걸이",
+          "grade": "Unique",
+          "enchant": 15,
+          "exceed": 3,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_Beads_03.png"
+        },
+        {
+          "slot": "귀걸이 1",
+          "slot_code": "Earring1",
+          "name": "비상하는 데바의 귀걸이",
+          "grade": "Unique",
+          "enchant": 15,
+          "exceed": 3,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_Beads_03.png"
+        },
+        {
+          "slot": "반지 2",
+          "slot_code": "Ring2",
+          "name": "비상하는 데바의 반지",
+          "grade": "Unique",
+          "enchant": 15,
+          "exceed": 3,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_Beads_03.png"
+        },
+        {
+          "slot": "반지 1",
+          "slot_code": "Ring1",
+          "name": "비상하는 데바의 반지",
+          "grade": "Unique",
+          "enchant": 15,
+          "exceed": 3,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_Beads_03.png"
+        },
+        {
+          "slot": "팔찌 1",
+          "slot_code": "Bracelet1",
+          "name": "침식의 팔찌",
+          "grade": "Unique",
+          "enchant": 15,
+          "exceed": 3,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Bracelet_ErosionPurifier_01.png"
+        },
+        {
+          "slot": "팔찌 2",
+          "slot_code": "Bracelet2",
+          "name": "침식의 팔찌",
+          "grade": "Unique",
+          "enchant": 15,
+          "exceed": 3,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Bracelet_ErosionPurifier_01.png"
+        },
+        {
+          "slot": "브로치 1",
+          "slot_code": "Brooch1",
+          "name": "칼드릭스의 브로치",
+          "grade": "Unique",
+          "enchant": 15,
+          "exceed": 3,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Brooch_A_u_001.png"
+        },
+        {
+          "slot": "브로치 2",
+          "slot_code": "Brooch2",
+          "name": "칼드릭스의 브로치",
+          "grade": "Unique",
+          "enchant": 15,
+          "exceed": 2,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Brooch_A_u_001.png"
+        },
+        {
+          "slot": "인장 2",
+          "slot_code": "Seal2",
+          "name": "해방자의 인장",
+          "grade": "Legend",
+          "enchant": 10,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Seal_l_001.png"
+        },
+        {
+          "slot": "인장 1",
+          "slot_code": "Seal1",
+          "name": "해방자의 인장",
+          "grade": "Legend",
+          "enchant": 10,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Seal_l_001.png"
+        },
+        {
+          "slot": "룬 1",
+          "slot_code": "Rune1",
+          "name": "격돌의 룬",
+          "grade": "Special",
+          "enchant": 5,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png"
+        },
+        {
+          "slot": "룬 2",
+          "slot_code": "Rune2",
+          "name": "격돌의 룬",
+          "grade": "Special",
+          "enchant": 5,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png"
+        },
+        {
+          "slot": "아뮬렛",
+          "slot_code": "Amulet",
+          "name": "계시의 아뮬렛",
+          "grade": "Epic",
+          "enchant": 0,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Craft_Conversion_Crystal_L_lv6_01.png"
+        },
+        {
+          "slot": "펜던트",
+          "slot_code": "Pendant",
+          "name": "드라코닉 펜던트",
+          "grade": "Unique",
+          "enchant": 3,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Pendant_A_u_001.png"
+        }
+      ],
+      "arcana": [
+        {
+          "slot": "아르카나 1",
+          "slot_code": "Arcana1",
+          "name": "수호의 성배",
+          "grade": "Unique",
+          "enchant": 5,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Grail_u_CureSet1.png"
+        },
+        {
+          "slot": "아르카나 2",
+          "slot_code": "Arcana2",
+          "name": "수호의 양피지",
+          "grade": "Unique",
+          "enchant": 5,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Parchment_u_CureSet1.png"
+        },
+        {
+          "slot": "아르카나 3",
+          "slot_code": "Arcana3",
+          "name": "징벌의 나침반",
+          "grade": "Unique",
+          "enchant": 5,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Compass_u_PveSet1.png"
+        },
+        {
+          "slot": "아르카나 4",
+          "slot_code": "Arcana4",
+          "name": "징벌의 종",
+          "grade": "Unique",
+          "enchant": 5,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Bell_u_PveSet1.png"
+        },
+        {
+          "slot": "아르카나 5",
+          "slot_code": "Arcana5",
+          "name": "징벌의 거울",
+          "grade": "Unique",
+          "enchant": 5,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Mirror_u_PveSet1.png"
+        },
+        {
+          "slot": "아르카나 6",
+          "slot_code": "Arcana6",
+          "name": "징벌의 천칭",
+          "grade": "Unique",
+          "enchant": 5,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Libra_u_PveSet1.png"
+        },
+        {
+          "slot": "아르카나 7",
+          "slot_code": "Arcana7",
+          "name": "수호의 열쇠",
+          "grade": "Unique",
+          "enchant": 0,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Key_u_CureSet1.png"
+        },
+        {
+          "slot": "아르카나 8",
+          "slot_code": "Arcana8",
+          "name": "수호의 모래시계",
+          "grade": "Unique",
+          "enchant": 0,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Hourglass_u_CureSet1.png"
+        },
+        {
+          "slot": "아르카나 9",
+          "slot_code": "Arcana9",
+          "name": "불굴의 주사위",
+          "grade": "Unique",
+          "enchant": 2,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Dice_u_PvpSet1.png"
+        },
+        {
+          "slot": "아르카나 10",
+          "slot_code": "Arcana10",
+          "name": "불굴의 등불",
+          "grade": "Unique",
+          "enchant": 0,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Lantern_u_PvpSet1.png"
+        }
+      ],
+      "image": "assets/penzal.jpg",
+      "image_remote": "https://profileimg.plaync.com/game_profile_images/aion2/images?gameServerKey=2003&charKey=568016503002384595",
+      "atool": {
+        "updated_at": "2026. 12. 23. 14:22:50",
+        "server_rank": 344,
+        "server_rank_percent": 16.4,
+        "pve_score": 307498,
+        "pve_score_updated_at": "2026-07-25T09:39:03",
+        "in_game_combat_power": 794262,
+        "nc_combat_power": 675238,
+        "lumiel_points": 0,
+        "pvp": {
+          "score": 390,
+          "tier": "브론즈",
+          "overall_percent": 64.3,
+          "overall_rank": 57447,
+          "overall_total": 89274,
+          "job_percent": 64.9,
+          "job_rank": 3572,
+          "job_total": 5501,
+          "server_percent": 65.6,
+          "server_rank": 2916,
+          "server_total": 4443,
+          "axes": {
+            "화력": 37,
+            "적중": 33,
+            "상태이상": 45,
+            "회피·막기": 40,
+            "저항": 28,
+            "생존": 42
+          }
+        },
+        "combat_rank": {
+          "overall_percent": 16.8,
+          "overall_rank": 98511,
+          "overall_total": 586246,
+          "job_percent": 11.07,
+          "job_rank": 4754,
+          "job_total": 42961,
+          "server_percent": 20.45,
+          "server_rank": 4342,
+          "server_total": 21236,
+          "bracket_label": "5,300~5,900",
+          "bracket_percent": 59.3,
+          "bracket_rank": 24700,
+          "bracket_total": 41648
+        },
+        "hexagon": {
+          "공격력": 6743,
+          "피증": 77.3,
+          "무피증": 49.4,
+          "전후피증": 0.3,
+          "전속": 62.1,
+          "강타": 26.0
+        },
+        "best_combat_power": 794262,
+        "pvp_captured_at": "2026-12-23",
+        "page_url": "https://www.aion2tool.com/char/serverid=2003/%ED%8E%9C%EC%9E%98"
+      },
+      "updated_at": "2026-12-23T14:31:46+09:00"
+    },
+    {
+      "id": "almagel",
+      "name": "알마겔",
+      "status": "ok",
+      "server": "트리니엘",
+      "server_id": 2003,
+      "official_url": "https://aion2.plaync.com/ko-kr/characters/2003/giCHouisTg4uAQlW8cFVt4b5JEOA5R-TXgw-AKVzSqo%3D",
+      "atool_url": "https://www.aion2tool.com/char/serverid=2003/%EC%95%8C%EB%A7%88%EA%B2%94",
+      "character_id": "giCHouisTg4uAQlW8cFVt4b5JEOA5R-TXgw-AKVzSqo=",
+      "race": "마족",
+      "race_id": 2,
+      "job": "궁성",
+      "job_id": 16,
+      "level": 55,
+      "gender": "여성",
+      "guild": "Dream",
+      "item_level": 5365,
+      "combat_power": 618556,
+      "title": {
+        "name": "무스펠의 성배를 지배한",
+        "grade": "Legend",
+        "owned": 318,
+        "total": 490,
+        "equipped": [
+          {
+            "name": "종족의 굴레를 벗다",
+            "grade": "Unique",
+            "category": "Attack",
+            "stats": [
+              "PVE 피해 증폭 +5.5%",
+              "추가 공격력 +30",
+              "치명타 +80"
+            ]
+          },
+          {
+            "name": "만물을 다스리다",
+            "grade": "Unique",
+            "category": "Defense",
+            "stats": [
+              "추가 방어력 +300",
+              "후방 피해 내성 +5.5%",
+              "보스 피해 내성 +6%"
+            ]
+          },
+          {
+            "name": "아이고, 입을 옷이 없네",
+            "grade": "Unique",
+            "category": "Etc",
+            "stats": [
+              "전투 속도 +5%",
+              "생명력 자연 회복 +40",
+              "재시전 시간 감소 +5%"
+            ]
+          }
+        ]
+      },
+      "wing": {
+        "name": "공허의 탈리스라 날개",
+        "grade": "Unique",
+        "enchant": 5,
+        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingA_011.png"
+      },
+      "pet": {
+        "name": "하프물범",
+        "level": 5,
+        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Seal_01.png"
+      },
+      "daevanion": [
+        {
+          "name": "네자칸",
+          "open": 119,
+          "total": 152,
+          "percent": 78
+        },
+        {
+          "name": "지켈",
+          "open": 110,
+          "total": 152,
+          "percent": 72
+        },
+        {
+          "name": "바이젤",
+          "open": 110,
+          "total": 152,
+          "percent": 72
+        },
+        {
+          "name": "트리니엘",
+          "open": 110,
+          "total": 152,
+          "percent": 72
+        },
+        {
+          "name": "루미엘",
+          "open": 46,
+          "total": 152,
+          "percent": 30
+        },
+        {
+          "name": "아리엘",
+          "open": 152,
+          "total": 152,
+          "percent": 100
+        },
+        {
+          "name": "아스펠",
+          "open": 34,
+          "total": 152,
+          "percent": 22
+        },
+        {
+          "name": "마르쿠탄",
+          "open": 152,
+          "total": 152,
+          "percent": 100
+        },
+        {
+          "name": "유스티엘",
+          "open": 152,
+          "total": 152,
+          "percent": 100
+        }
+      ],
+      "stats": [
+        {
+          "name": "위력",
+          "type": "STR",
+          "value": 320,
+          "effects": [
+            "공격력 증가 +32%"
+          ]
+        },
+        {
+          "name": "민첩",
+          "type": "DEX",
+          "value": 113,
+          "effects": [
+            "회피 증가 +11.3%",
+            "막기 증가 +11.3%",
+            "치명타 저항 증가 +11.3%"
+          ]
+        },
+        {
+          "name": "지식",
+          "type": "INT",
+          "value": 177,
+          "effects": [
+            "상태이상 적중 +17.7%"
+          ]
+        },
+        {
+          "name": "체력",
+          "type": "CON",
+          "value": 55,
+          "effects": [
+            "생명력 증가 +5.5%"
+          ]
+        },
+        {
+          "name": "정확",
+          "type": "AGI",
+          "value": 318,
+          "effects": [
+            "명중 증가 +31.8%",
+            "치명타 증가 +31.8%"
+          ]
+        },
+        {
+          "name": "의지",
+          "type": "WIS",
+          "value": 119,
+          "effects": [
+            "상태이상 저항 +11.9%"
+          ]
+        }
+      ],
+      "god_stats": [
+        {
+          "name": "정의[네자칸]",
+          "type": "Justice",
+          "value": 35,
+          "effects": [
+            "방어력 증가 +3.5%",
+            "완벽 +3.5%"
+          ]
+        },
+        {
+          "name": "자유[바이젤]",
+          "type": "Freedom",
+          "value": 144,
+          "effects": [
+            "명중 증가 +14.4%",
+            "회피 증가 +14.4%"
+          ]
+        },
+        {
+          "name": "환상[카이시넬]",
+          "type": "Illusion",
+          "value": 87,
+          "effects": [
+            "재시전 시간 -8.7%",
+            "철벽 관통 +8.7%"
+          ]
+        },
+        {
+          "name": "생명[유스티엘]",
+          "type": "Life",
+          "value": 55,
+          "effects": [
+            "생명력 증가 +5.5%",
+            "재생 +5.5%"
+          ]
+        },
+        {
+          "name": "시간[시엘]",
+          "type": "Time",
+          "value": 166,
+          "effects": [
+            "전투 속도 +16.6%",
+            "강타 저항 +16.6%"
+          ]
+        },
+        {
+          "name": "파괴[지켈]",
+          "type": "Destruction",
+          "value": 171,
+          "effects": [
+            "공격력 증가 +17.1%",
+            "완벽 저항 +17.1%"
+          ]
+        },
+        {
+          "name": "죽음[트리니엘]",
+          "type": "Death",
+          "value": 95,
+          "effects": [
+            "치명타 증가 +9.5%",
+            "재생 관통 +9.5%"
+          ]
+        },
+        {
+          "name": "지혜[루미엘]",
+          "type": "Wisdom",
+          "value": 196,
+          "effects": [
+            "정신력 소모량 -19.6%",
+            "강타 +19.6%"
+          ]
+        },
+        {
+          "name": "운명[마르쿠탄]",
+          "type": "Destiny",
+          "value": 114,
+          "effects": [
+            "정신력 증가 +11.4%",
+            "철벽 +11.4%"
+          ]
+        },
+        {
+          "name": "공간[이스라펠]",
+          "type": "Space",
+          "value": 86,
+          "effects": [
+            "이동 속도 +8.6%",
+            "막기 증가 +8.6%"
+          ]
+        },
+        {
+          "name": "아이템레벨",
+          "type": "ItemLevel",
+          "value": 5365,
+          "effects": []
+        }
+      ],
+      "gear": [
+        {
+          "slot": "주무기",
+          "slot_code": "MainHand",
+          "name": "용암 심장의 화염궁",
+          "grade": "Epic",
+          "enchant": 20,
+          "exceed": 3,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_BW_SF_01.png"
+        },
+        {
+          "slot": "보조무기",
+          "slot_code": "SubHand",
+          "name": "용암 심장의 결계",
+          "grade": "Epic",
+          "enchant": 20,
+          "exceed": 2,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_SF_01.png"
+        },
+        {
+          "slot": "상의",
+          "slot_code": "Torso",
+          "name": "바실루스의 흉갑",
+          "grade": "Unique",
+          "enchant": 10,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0167_T03_Torso.png"
+        },
+        {
+          "slot": "하의",
+          "slot_code": "Pants",
+          "name": "두르바티의 각반",
+          "grade": "Unique",
+          "enchant": 10,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Hugo_01_Pants.png"
+        },
+        {
+          "slot": "투구",
+          "slot_code": "Helmet",
+          "name": "두르바티의 투구",
+          "grade": "Unique",
+          "enchant": 10,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Hugo_01_Helmet.png"
+        },
+        {
+          "slot": "견갑",
+          "slot_code": "Shoulder",
+          "name": "두르바티의 견갑",
+          "grade": "Unique",
+          "enchant": 10,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Hugo_01_Shoulder.png"
+        },
+        {
+          "slot": "장갑",
+          "slot_code": "Gloves",
+          "name": "바실루스의 장갑",
+          "grade": "Unique",
+          "enchant": 10,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0167_T03_Gloves.png"
+        },
+        {
+          "slot": "장화",
+          "slot_code": "Boots",
+          "name": "바실루스의 장화",
+          "grade": "Unique",
+          "enchant": 10,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0167_T03_Boots.png"
+        },
+        {
+          "slot": "망토",
+          "slot_code": "Cape",
+          "name": "두르바티의 망토",
+          "grade": "Unique",
+          "enchant": 10,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Hugo_01_Cape.png"
+        },
+        {
+          "slot": "허리띠",
+          "slot_code": "Belt",
+          "name": "고결의 허리띠",
+          "grade": "Epic",
+          "enchant": 0,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Belt_R_041.png"
+        },
+        {
+          "slot": "목걸이",
+          "slot_code": "Necklace",
+          "name": "아티엘의 목걸이",
+          "grade": "Unique",
+          "enchant": 15,
+          "exceed": 3,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_0043.png"
+        },
+        {
+          "slot": "귀걸이 2",
+          "slot_code": "Earring2",
+          "name": "고뇌하는 바카르마의 귀걸이",
+          "grade": "Unique",
+          "enchant": 12,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_Sun_09.png"
+        },
+        {
+          "slot": "귀걸이 1",
+          "slot_code": "Earring1",
+          "name": "고뇌하는 바카르마의 귀걸이",
+          "grade": "Unique",
+          "enchant": 12,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_Sun_09.png"
+        },
+        {
+          "slot": "반지 2",
+          "slot_code": "Ring2",
+          "name": "고뇌하는 바카르마의 반지",
+          "grade": "Unique",
+          "enchant": 15,
+          "exceed": 3,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_Sun_09.png"
+        },
+        {
+          "slot": "반지 1",
+          "slot_code": "Ring1",
+          "name": "고뇌하는 바카르마의 반지",
+          "grade": "Unique",
+          "enchant": 15,
+          "exceed": 3,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_Sun_09.png"
+        },
+        {
+          "slot": "팔찌 1",
+          "slot_code": "Bracelet1",
+          "name": "루드라의 팔찌",
+          "grade": "Epic",
+          "enchant": 12,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Bracelet_R_026.png"
+        },
+        {
+          "slot": "팔찌 2",
+          "slot_code": "Bracelet2",
+          "name": "루드라의 팔찌",
+          "grade": "Epic",
+          "enchant": 12,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Bracelet_R_026.png"
+        },
+        {
+          "slot": "브로치 1",
+          "slot_code": "Brooch1",
+          "name": "칼드릭스의 브로치",
+          "grade": "Unique",
+          "enchant": 12,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Brooch_A_u_001.png"
+        },
+        {
+          "slot": "브로치 2",
+          "slot_code": "Brooch2",
+          "name": "칼드릭스의 브로치",
+          "grade": "Unique",
+          "enchant": 12,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Brooch_A_u_001.png"
+        },
+        {
+          "slot": "인장 1",
+          "slot_code": "Seal1",
+          "name": "해방자의 인장",
+          "grade": "Legend",
+          "enchant": 10,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Seal_l_001.png"
+        },
+        {
+          "slot": "인장 2",
+          "slot_code": "Seal2",
+          "name": "해방자의 인장",
+          "grade": "Legend",
+          "enchant": 10,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Seal_l_001.png"
+        },
+        {
+          "slot": "룬 2",
+          "slot_code": "Rune2",
+          "name": "격돌의 룬",
+          "grade": "Special",
+          "enchant": 6,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png"
+        },
+        {
+          "slot": "룬 1",
+          "slot_code": "Rune1",
+          "name": "격돌의 룬",
+          "grade": "Special",
+          "enchant": 6,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png"
+        },
+        {
+          "slot": "아뮬렛",
+          "slot_code": "Amulet",
+          "name": "계시의 아뮬렛",
+          "grade": "Epic",
+          "enchant": 0,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Craft_Conversion_Crystal_L_lv6_01.png"
+        },
+        {
+          "slot": "펜던트",
+          "slot_code": "Pendant",
+          "name": "드라코닉 펜던트",
+          "grade": "Unique",
+          "enchant": 3,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Pendant_A_u_001.png"
+        }
+      ],
+      "arcana": [
+        {
+          "slot": "아르카나 1",
+          "slot_code": "Arcana1",
+          "name": "수호의 성배",
+          "grade": "Unique",
+          "enchant": 5,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Grail_u_CureSet1.png"
+        },
+        {
+          "slot": "아르카나 2",
+          "slot_code": "Arcana2",
+          "name": "징벌의 양피지",
+          "grade": "Unique",
+          "enchant": 5,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Parchment_u_PveSet1.png"
+        },
+        {
+          "slot": "아르카나 3",
+          "slot_code": "Arcana3",
+          "name": "수호의 나침반",
+          "grade": "Unique",
+          "enchant": 5,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Compass_u_CureSet1.png"
+        },
+        {
+          "slot": "아르카나 4",
+          "slot_code": "Arcana4",
+          "name": "징벌의 종",
+          "grade": "Unique",
+          "enchant": 5,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Bell_u_PveSet1.png"
+        },
+        {
+          "slot": "아르카나 5",
+          "slot_code": "Arcana5",
+          "name": "징벌의 거울",
+          "grade": "Unique",
+          "enchant": 5,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Mirror_u_PveSet1.png"
+        },
+        {
+          "slot": "아르카나 6",
+          "slot_code": "Arcana6",
+          "name": "징벌의 천칭",
+          "grade": "Unique",
+          "enchant": 5,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Libra_u_PveSet1.png"
+        },
+        {
+          "slot": "아르카나 7",
+          "slot_code": "Arcana7",
+          "name": "수호의 열쇠",
+          "grade": "Unique",
+          "enchant": 0,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Key_u_CureSet1.png"
+        },
+        {
+          "slot": "아르카나 8",
+          "slot_code": "Arcana8",
+          "name": "수호의 모래시계",
+          "grade": "Unique",
+          "enchant": 0,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Hourglass_u_CureSet1.png"
+        },
+        {
+          "slot": "아르카나 9",
+          "slot_code": "Arcana9",
+          "name": "불굴의 주사위",
+          "grade": "Unique",
+          "enchant": 0,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Dice_u_PvpSet1.png"
+        },
+        {
+          "slot": "아르카나 10",
+          "slot_code": "Arcana10",
+          "name": "불굴의 등불",
+          "grade": "Unique",
+          "enchant": 0,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Lantern_u_PvpSet1.png"
+        }
+      ],
+      "image": "assets/almagel.jpg",
+      "image_remote": "https://profileimg.plaync.com/game_profile_images/aion2/images?gameServerKey=2003&charKey=568016503002281008",
+      "atool": {
+        "updated_at": "2026. 12. 23. 14:22:55",
+        "server_rank": 305,
+        "server_rank_percent": 14.54,
+        "pve_score": null,
+        "pve_score_updated_at": null,
+        "in_game_combat_power": 618556,
+        "nc_combat_power": 618556,
+        "lumiel_points": 70,
+        "pvp": {
+          "score": 261,
+          "tier": "브론즈",
+          "overall_percent": 80.1,
+          "overall_rank": 71534,
+          "overall_total": 89274,
+          "job_percent": 80.9,
+          "job_rank": 12661,
+          "job_total": 15648,
+          "server_percent": 80.0,
+          "server_rank": 3554,
+          "server_total": 4443,
+          "axes": {
+            "화력": 21,
+            "적중": 28,
+            "상태이상": 41,
+            "회피·막기": 25,
+            "저항": 24,
+            "생존": 16
+          }
+        },
+        "combat_rank": {
+          "overall_percent": 25.05,
+          "overall_rank": 146857,
+          "overall_total": 586246,
+          "job_percent": 23.84,
+          "job_rank": 27108,
+          "job_total": 113697,
+          "server_percent": 29.29,
+          "server_rank": 6220,
+          "server_total": 21236,
+          "bracket_label": "5,000~5,600",
+          "bracket_percent": 50.98,
+          "bracket_rank": 23102,
+          "bracket_total": 45317
+        },
+        "hexagon": {
+          "공격력": 5863,
+          "피증": 53.2,
+          "무피증": 49.6,
+          "전후피증": 1.1,
+          "전속": 62.7,
+          "강타": 24.8
+        },
+        "best_combat_power": 618556,
+        "pvp_captured_at": "2026-12-23",
+        "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%95%8C%EB%A7%88%EA%B2%94"
+      },
+      "updated_at": "2026-12-23T14:31:46+09:00"
+    },
+    {
+      "id": "burupen",
+      "name": "부루펜",
+      "status": "ok",
+      "server": "트리니엘",
+      "server_id": 2003,
+      "official_url": "https://aion2.plaync.com/ko-kr/characters/2003/giCHouisTg4uAQlW8cFVt7DOVxmCr60jBhs5-hJk8AQ%3D",
+      "atool_url": "https://www.aion2tool.com/char/serverid=2003/%EB%B6%80%EB%A3%A8%ED%8E%9C",
+      "character_id": "giCHouisTg4uAQlW8cFVt7DOVxmCr60jBhs5-hJk8AQ=",
+      "race": "마족",
+      "race_id": 2,
+      "job": "수호성",
+      "job_id": 12,
+      "level": 50,
+      "gender": "여성",
+      "guild": "Dream",
+      "item_level": 5577,
+      "combat_power": 720438,
+      "title": {
+        "name": "무스펠의 성배를 지배한",
+        "grade": "Legend",
+        "owned": 325,
+        "total": 490,
+        "equipped": [
+          {
+            "name": "종족의 굴레를 벗다",
+            "grade": "Unique",
+            "category": "Attack",
+            "stats": [
+              "PVE 피해 증폭 +5.5%",
+              "추가 공격력 +30",
+              "치명타 +80"
+            ]
+          },
+          {
+            "name": "만물을 다스리다",
+            "grade": "Unique",
+            "category": "Defense",
+            "stats": [
+              "추가 방어력 +300",
+              "후방 피해 내성 +5.5%",
+              "보스 피해 내성 +6%"
+            ]
+          },
+          {
+            "name": "아이고, 입을 옷이 없네",
+            "grade": "Unique",
+            "category": "Etc",
+            "stats": [
+              "전투 속도 +5%",
+              "생명력 자연 회복 +40",
+              "재시전 시간 감소 +5%"
+            ]
+          }
+        ]
+      },
+      "wing": {
+        "name": "잠식된 금빛 날개",
+        "grade": "Unique",
+        "enchant": 0,
+        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingC_009.png"
+      },
+      "pet": {
+        "name": "꼬마 공룡 인형",
+        "level": 5,
+        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_BlueDragon_01.png"
+      },
+      "daevanion": [
+        {
+          "name": "네자칸",
+          "open": 114,
+          "total": 152,
+          "percent": 75
+        },
+        {
+          "name": "지켈",
+          "open": 106,
+          "total": 152,
+          "percent": 70
+        },
+        {
+          "name": "바이젤",
+          "open": 107,
+          "total": 152,
+          "percent": 70
+        },
+        {
+          "name": "트리니엘",
+          "open": 104,
+          "total": 152,
+          "percent": 68
+        },
+        {
+          "name": "루미엘",
+          "open": 46,
+          "total": 152,
+          "percent": 30
+        },
+        {
+          "name": "아리엘",
+          "open": 152,
+          "total": 152,
+          "percent": 100
+        },
+        {
+          "name": "아스펠",
+          "open": 42,
+          "total": 152,
+          "percent": 28
+        },
+        {
+          "name": "마르쿠탄",
+          "open": 152,
+          "total": 152,
+          "percent": 100
+        },
+        {
+          "name": "유스티엘",
+          "open": 152,
+          "total": 152,
+          "percent": 100
+        }
+      ],
+      "stats": [
+        {
+          "name": "위력",
+          "type": "STR",
+          "value": 320,
+          "effects": [
+            "공격력 증가 +32%"
+          ]
+        },
+        {
+          "name": "민첩",
+          "type": "DEX",
+          "value": 113,
+          "effects": [
+            "회피 증가 +11.3%",
+            "막기 증가 +11.3%",
+            "치명타 저항 증가 +11.3%"
+          ]
+        },
+        {
+          "name": "지식",
+          "type": "INT",
+          "value": 177,
+          "effects": [
+            "상태이상 적중 +17.7%"
+          ]
+        },
+        {
+          "name": "체력",
+          "type": "CON",
+          "value": 55,
+          "effects": [
+            "생명력 증가 +5.5%"
+          ]
+        },
+        {
+          "name": "정확",
+          "type": "AGI",
+          "value": 207,
+          "effects": [
+            "명중 증가 +20.7%",
+            "치명타 증가 +20.7%"
+          ]
+        },
+        {
+          "name": "의지",
+          "type": "WIS",
+          "value": 141,
+          "effects": [
+            "상태이상 저항 +14.1%"
+          ]
+        }
+      ],
+      "god_stats": [
+        {
+          "name": "정의[네자칸]",
+          "type": "Justice",
+          "value": 45,
+          "effects": [
+            "방어력 증가 +4.5%",
+            "완벽 +4.5%"
+          ]
+        },
+        {
+          "name": "자유[바이젤]",
+          "type": "Freedom",
+          "value": 113,
+          "effects": [
+            "명중 증가 +11.3%",
+            "회피 증가 +11.3%"
+          ]
+        },
+        {
+          "name": "환상[카이시넬]",
+          "type": "Illusion",
+          "value": 111,
+          "effects": [
+            "재시전 시간 -11.1%",
+            "철벽 관통 +11.1%"
+          ]
+        },
+        {
+          "name": "생명[유스티엘]",
+          "type": "Life",
+          "value": 51,
+          "effects": [
+            "생명력 증가 +5.1%",
+            "재생 +5.1%"
+          ]
+        },
+        {
+          "name": "시간[시엘]",
+          "type": "Time",
+          "value": 163,
+          "effects": [
+            "전투 속도 +16.3%",
+            "강타 저항 +16.3%"
+          ]
+        },
+        {
+          "name": "파괴[지켈]",
+          "type": "Destruction",
+          "value": 167,
+          "effects": [
+            "공격력 증가 +16.7%",
+            "완벽 저항 +16.7%"
+          ]
+        },
+        {
+          "name": "죽음[트리니엘]",
+          "type": "Death",
+          "value": 74,
+          "effects": [
+            "치명타 증가 +7.4%",
+            "재생 관통 +7.4%"
+          ]
+        },
+        {
+          "name": "지혜[루미엘]",
+          "type": "Wisdom",
+          "value": 188,
+          "effects": [
+            "정신력 소모량 -18.8%",
+            "강타 +18.8%"
+          ]
+        },
+        {
+          "name": "운명[마르쿠탄]",
+          "type": "Destiny",
+          "value": 106,
+          "effects": [
+            "정신력 증가 +10.6%",
+            "철벽 +10.6%"
+          ]
+        },
+        {
+          "name": "공간[이스라펠]",
+          "type": "Space",
+          "value": 103,
+          "effects": [
+            "이동 속도 +10.3%",
+            "막기 증가 +10.3%"
+          ]
+        },
+        {
+          "name": "아이템레벨",
+          "type": "ItemLevel",
+          "value": 5577,
+          "effects": []
+        }
+      ],
+      "gear": [
+        {
+          "slot": "주무기",
+          "slot_code": "MainHand",
+          "name": "용암 심장의 화염검",
+          "grade": "Epic",
+          "enchant": 20,
+          "exceed": 3,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_SW_SF_01.png"
+        },
+        {
+          "slot": "보조무기",
+          "slot_code": "SubHand",
+          "name": "용암 심장의 결계",
+          "grade": "Epic",
+          "enchant": 20,
+          "exceed": 3,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_SF_01.png"
+        },
+        {
+          "slot": "상의",
+          "slot_code": "Torso",
+          "name": "나트하라의 흉갑",
+          "grade": "Unique",
+          "enchant": 10,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0178_T04_Torso.png"
+        },
+        {
+          "slot": "하의",
+          "slot_code": "Pants",
+          "name": "용암 심장의 각반",
+          "grade": "Epic",
+          "enchant": 12,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Gerod_01_Pants.png"
+        },
+        {
+          "slot": "투구",
+          "slot_code": "Helmet",
+          "name": "용암 심장의 투구",
+          "grade": "Epic",
+          "enchant": 10,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Gerod_01_Helmet.png"
+        },
+        {
+          "slot": "견갑",
+          "slot_code": "Shoulder",
+          "name": "깨어난 알투라돈의 견갑",
+          "grade": "Unique",
+          "enchant": 11,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0169_T03_Shoulder.png"
+        },
+        {
+          "slot": "장갑",
+          "slot_code": "Gloves",
+          "name": "용암 심장의 장갑",
+          "grade": "Epic",
+          "enchant": 10,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Gerod_01_Gloves.png"
+        },
+        {
+          "slot": "장화",
+          "slot_code": "Boots",
+          "name": "용암 심장의 장화",
+          "grade": "Epic",
+          "enchant": 12,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Gerod_01_Boots.png"
+        },
+        {
+          "slot": "망토",
+          "slot_code": "Cape",
+          "name": "깨어난 알투라돈의 망토",
+          "grade": "Unique",
+          "enchant": 11,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0169_T03_Cape.png"
+        },
+        {
+          "slot": "허리띠",
+          "slot_code": "Belt",
+          "name": "고결의 허리띠",
+          "grade": "Epic",
+          "enchant": 0,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Belt_R_041.png"
+        },
+        {
+          "slot": "목걸이",
+          "slot_code": "Necklace",
+          "name": "초월하는 데바의 목걸이",
+          "grade": "Epic",
+          "enchant": 20,
+          "exceed": 3,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_0015.png"
+        },
+        {
+          "slot": "귀걸이 1",
+          "slot_code": "Earring1",
+          "name": "비상하는 데바의 귀걸이",
+          "grade": "Unique",
+          "enchant": 15,
+          "exceed": 5,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_Beads_03.png"
+        },
+        {
+          "slot": "귀걸이 2",
+          "slot_code": "Earring2",
+          "name": "비상하는 데바의 귀걸이",
+          "grade": "Unique",
+          "enchant": 15,
+          "exceed": 5,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_Beads_03.png"
+        },
+        {
+          "slot": "반지 2",
+          "slot_code": "Ring2",
+          "name": "비상하는 데바의 반지",
+          "grade": "Unique",
+          "enchant": 15,
+          "exceed": 5,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_Beads_03.png"
+        },
+        {
+          "slot": "반지 1",
+          "slot_code": "Ring1",
+          "name": "비상하는 데바의 반지",
+          "grade": "Unique",
+          "enchant": 15,
+          "exceed": 5,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_Beads_03.png"
+        },
+        {
+          "slot": "팔찌 1",
+          "slot_code": "Bracelet1",
+          "name": "루드라의 팔찌",
+          "grade": "Epic",
+          "enchant": 12,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Bracelet_R_026.png"
+        },
+        {
+          "slot": "팔찌 2",
+          "slot_code": "Bracelet2",
+          "name": "초월하는 데바의 팔찌",
+          "grade": "Epic",
+          "enchant": 20,
+          "exceed": 3,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Bracelet_R_026.png"
+        },
+        {
+          "slot": "브로치 2",
+          "slot_code": "Brooch2",
+          "name": "칼드릭스의 브로치",
+          "grade": "Unique",
+          "enchant": 15,
+          "exceed": 3,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Brooch_A_u_001.png"
+        },
+        {
+          "slot": "브로치 1",
+          "slot_code": "Brooch1",
+          "name": "칼드릭스의 브로치",
+          "grade": "Unique",
+          "enchant": 15,
+          "exceed": 3,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Brooch_A_u_001.png"
+        },
+        {
+          "slot": "인장 1",
+          "slot_code": "Seal1",
+          "name": "해방자의 인장",
+          "grade": "Legend",
+          "enchant": 11,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Seal_l_001.png"
+        },
+        {
+          "slot": "인장 2",
+          "slot_code": "Seal2",
+          "name": "해방자의 인장",
+          "grade": "Legend",
+          "enchant": 11,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Seal_l_001.png"
+        },
+        {
+          "slot": "룬 1",
+          "slot_code": "Rune1",
+          "name": "격돌의 룬",
+          "grade": "Special",
+          "enchant": 6,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png"
+        },
+        {
+          "slot": "룬 2",
+          "slot_code": "Rune2",
+          "name": "격돌의 룬",
+          "grade": "Special",
+          "enchant": 5,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png"
+        },
+        {
+          "slot": "아뮬렛",
+          "slot_code": "Amulet",
+          "name": "계시의 아뮬렛",
+          "grade": "Epic",
+          "enchant": 0,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Craft_Conversion_Crystal_L_lv6_01.png"
+        },
+        {
+          "slot": "펜던트",
+          "slot_code": "Pendant",
+          "name": "드라코닉 펜던트",
+          "grade": "Unique",
+          "enchant": 3,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Pendant_A_u_001.png"
+        }
+      ],
+      "arcana": [
+        {
+          "slot": "아르카나 1",
+          "slot_code": "Arcana1",
+          "name": "수호의 성배",
+          "grade": "Unique",
+          "enchant": 5,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Grail_u_CureSet1.png"
+        },
+        {
+          "slot": "아르카나 2",
+          "slot_code": "Arcana2",
+          "name": "징벌의 양피지",
+          "grade": "Unique",
+          "enchant": 5,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Parchment_u_PveSet1.png"
+        },
+        {
+          "slot": "아르카나 3",
+          "slot_code": "Arcana3",
+          "name": "수호의 나침반",
+          "grade": "Unique",
+          "enchant": 5,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Compass_u_CureSet1.png"
+        },
+        {
+          "slot": "아르카나 4",
+          "slot_code": "Arcana4",
+          "name": "징벌의 종",
+          "grade": "Unique",
+          "enchant": 5,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Bell_u_PveSet1.png"
+        },
+        {
+          "slot": "아르카나 5",
+          "slot_code": "Arcana5",
+          "name": "징벌의 거울",
+          "grade": "Unique",
+          "enchant": 5,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Mirror_u_PveSet1.png"
+        },
+        {
+          "slot": "아르카나 6",
+          "slot_code": "Arcana6",
+          "name": "징벌의 천칭",
+          "grade": "Unique",
+          "enchant": 5,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Libra_u_PveSet1.png"
+        },
+        {
+          "slot": "아르카나 7",
+          "slot_code": "Arcana7",
+          "name": "수호의 열쇠",
+          "grade": "Unique",
+          "enchant": 0,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Key_u_CureSet1.png"
+        },
+        {
+          "slot": "아르카나 8",
+          "slot_code": "Arcana8",
+          "name": "수호의 모래시계",
+          "grade": "Unique",
+          "enchant": 0,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Hourglass_u_CureSet1.png"
+        },
+        {
+          "slot": "아르카나 9",
+          "slot_code": "Arcana9",
+          "name": "불굴의 주사위",
+          "grade": "Unique",
+          "enchant": 0,
+          "exceed": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Dice_u_PvpSet1.png"
+        }
+      ],
+      "image": "assets/burupen.jpg",
+      "image_remote": "https://profileimg.plaync.com/game_profile_images/aion2/images?gameServerKey=2003&charKey=568016503002387381",
+      "atool": {
+        "updated_at": "2026. 12. 23. 14:22:59",
+        "server_rank": 274,
+        "server_rank_percent": 13.07,
+        "pve_score": null,
+        "pve_score_updated_at": null,
+        "in_game_combat_power": 720438,
+        "nc_combat_power": 720438,
+        "lumiel_points": 67,
+        "pvp": {
+          "score": 306,
+          "tier": "브론즈",
+          "overall_percent": 75.0,
+          "overall_rank": 66956,
+          "overall_total": 89274,
+          "job_percent": 74.2,
+          "job_rank": 6991,
+          "job_total": 9418,
+          "server_percent": 75.4,
+          "server_rank": 3349,
+          "server_total": 4443,
+          "axes": {
+            "화력": 22,
+            "적중": 16,
+            "상태이상": 62,
+            "회피·막기": 52,
+            "저항": 18,
+            "생존": 10
+          }
+        },
+        "combat_rank": {
+          "overall_percent": 19.78,
+          "overall_rank": 115969,
+          "overall_total": 586246,
+          "job_percent": 24.48,
+          "job_rank": 12397,
+          "job_total": 50633,
+          "server_percent": 23.65,
+          "server_rank": 5022,
+          "server_total": 21236,
+          "bracket_label": "5,200~5,800",
+          "bracket_percent": 27.5,
+          "bracket_rank": 11591,
+          "bracket_total": 42147
+        },
+        "hexagon": {
+          "공격력": 7107,
+          "피증": 83.8,
+          "무피증": 52.0,
+          "전후피증": 4.0,
+          "전속": 64.9,
+          "강타": 24.9
+        },
+        "best_combat_power": 720438,
+        "pvp_captured_at": "2026-12-23",
+        "page_url": "https://www.aion2tool.com/char/serverid=2003/%EB%B6%80%EB%A3%A8%ED%8E%9C"
+      },
+      "updated_at": "2026-12-23T14:31:46+09:00"
+    }
+  ]
+}

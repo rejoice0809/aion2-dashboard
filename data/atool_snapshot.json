@@ -1,0 +1,166 @@
+{
+  "captured_at": "2026-12-23",
+  "source": "아툴(aion2tool.com) 캐릭터 페이지 직접 확인",
+  "note": "아툴 PVP 점수·딜 스탯 육각형·전투력 랭킹 퍼센트는 아툴 페이지에서만 계산·표시되어 서버측 API로 갱신되지 않습니다. 2026-12-23 확인값입니다.",
+  "characters": {
+    "해나리": {
+      "best_combat_power": 1023209,
+      "pvp": {
+        "score": 456,
+        "tier": "실버",
+        "overall_percent": 56.5,
+        "overall_rank": 50436,
+        "overall_total": 89271,
+        "job_percent": 57.6,
+        "job_rank": 4640,
+        "job_total": 8059,
+        "server_percent": 58.7,
+        "server_rank": 2610,
+        "server_total": 4443,
+        "axes": { "화력": 43, "적중": 48, "상태이상": 26, "회피·막기": 39, "저항": 54, "생존": 33 }
+      },
+      "combat_rank": {
+        "overall_percent": 8.42, "overall_rank": 49341, "overall_total": 586246,
+        "job_percent": 10.2, "job_rank": 4965, "job_total": 48685,
+        "server_percent": 11.33, "server_rank": 2405, "server_total": 21236,
+        "bracket_label": "6,100~6,700", "bracket_percent": 12.84, "bracket_rank": 5072, "bracket_total": 39489
+      },
+      "hexagon": { "공격력": 9299, "피증": 133.1, "무피증": 66.1, "전후피증": 11.8, "전속": 67.1, "강타": 29.5 }
+    },
+    "정단비": {
+      "best_combat_power": 704062,
+      "pvp": {
+        "score": 300,
+        "tier": "브론즈",
+        "overall_percent": 75.7,
+        "overall_rank": 67625,
+        "overall_total": 89274,
+        "job_percent": 75.1,
+        "job_rank": 8956,
+        "job_total": 11932,
+        "server_percent": 76.1,
+        "server_rank": 3380,
+        "server_total": 4443,
+        "axes": { "화력": 24, "적중": 31, "상태이상": 40, "회피·막기": 17, "저항": 26, "생존": 23 }
+      },
+      "combat_rank": {
+        "overall_percent": 20.67, "overall_rank": 121206, "overall_total": 586246,
+        "job_percent": 22.22, "job_rank": 16095, "job_total": 72447,
+        "server_percent": 24.54, "server_rank": 5212, "server_total": 21236,
+        "bracket_label": "5,300~5,900", "bracket_percent": 47.42, "bracket_rank": 19750, "bracket_total": 41648
+      },
+      "hexagon": { "공격력": 6798, "피증": 70.8, "무피증": 52.0, "전후피증": 7.4, "전속": 64.9, "강타": 26.3 }
+    },
+    "까스활명수": {
+      "best_combat_power": 726640,
+      "pvp": {
+        "score": 304,
+        "tier": "브론즈",
+        "overall_percent": 75.3,
+        "overall_rank": 67198,
+        "overall_total": 89274,
+        "job_percent": 75.0,
+        "job_rank": 6641,
+        "job_total": 8849,
+        "server_percent": 75.6,
+        "server_rank": 3361,
+        "server_total": 4443,
+        "axes": { "화력": 31, "적중": 19, "상태이상": 31, "회피·막기": 27, "저항": 39, "생존": 25 }
+      },
+      "combat_rank": {
+        "overall_percent": 19.49, "overall_rank": 114237, "overall_total": 586246,
+        "job_percent": 20.15, "job_rank": 11270, "job_total": 55918,
+        "server_percent": 23.31, "server_rank": 4950, "server_total": 21236,
+        "bracket_label": "5,300~5,900", "bracket_percent": 35.32, "bracket_rank": 14711, "bracket_total": 41648
+      },
+      "hexagon": { "공격력": 7111, "피증": 89.0, "무피증": 51.0, "전후피증": 2.7, "전속": 62.9, "강타": 27.4 }
+    },
+    "펜잘": {
+      "best_combat_power": 794262,
+      "pvp": {
+        "score": 390,
+        "tier": "브론즈",
+        "overall_percent": 64.3,
+        "overall_rank": 57447,
+        "overall_total": 89274,
+        "job_percent": 64.9,
+        "job_rank": 3572,
+        "job_total": 5501,
+        "server_percent": 65.6,
+        "server_rank": 2916,
+        "server_total": 4443,
+        "axes": { "화력": 37, "적중": 33, "상태이상": 45, "회피·막기": 40, "저항": 28, "생존": 42 }
+      },
+      "combat_rank": {
+        "overall_percent": 16.8, "overall_rank": 98511, "overall_total": 586246,
+        "job_percent": 11.07, "job_rank": 4754, "job_total": 42961,
+        "server_percent": 20.45, "server_rank": 4342, "server_total": 21236,
+        "bracket_label": "5,300~5,900", "bracket_percent": 59.3, "bracket_rank": 24700, "bracket_total": 41648
+      },
+      "hexagon": { "공격력": 6743, "피증": 77.3, "무피증": 49.4, "전후피증": 0.3, "전속": 62.1, "강타": 26.0 }
+    },
+    "알마겔": {
+      "best_combat_power": 618556,
+      "pvp": {
+        "score": 261,
+        "tier": "브론즈",
+        "overall_percent": 80.1,
+        "overall_rank": 71534,
+        "overall_total": 89274,
+        "job_percent": 80.9,
+        "job_rank": 12661,
+        "job_total": 15648,
+        "server_percent": 80.0,
+        "server_rank": 3554,
+        "server_total": 4443,
+        "axes": { "화력": 21, "적중": 28, "상태이상": 41, "회피·막기": 25, "저항": 24, "생존": 16 }
+      },
+      "combat_rank": {
+        "overall_percent": 25.05, "overall_rank": 146857, "overall_total": 586246,
+        "job_percent": 23.84, "job_rank": 27108, "job_total": 113697,
+        "server_percent": 29.29, "server_rank": 6220, "server_total": 21236,
+        "bracket_label": "5,000~5,600", "bracket_percent": 50.98, "bracket_rank": 23102, "bracket_total": 45317
+      },
+      "hexagon": { "공격력": 5863, "피증": 53.2, "무피증": 49.6, "전후피증": 1.1, "전속": 62.7, "강타": 24.8 }
+    },
+    "부루펜": {
+      "best_combat_power": 720438,
+      "pvp": {
+        "score": 306,
+        "tier": "브론즈",
+        "overall_percent": 75.0,
+        "overall_rank": 66956,
+        "overall_total": 89274,
+        "job_percent": 74.2,
+        "job_rank": 6991,
+        "job_total": 9418,
+        "server_percent": 75.4,
+        "server_rank": 3349,
+        "server_total": 4443,
+        "axes": { "화력": 22, "적중": 16, "상태이상": 62, "회피·막기": 52, "저항": 18, "생존": 10 }
+      },
+      "combat_rank": {
+        "overall_percent": 19.78, "overall_rank": 115969, "overall_total": 586246,
+        "job_percent": 24.48, "job_rank": 12397, "job_total": 50633,
+        "server_percent": 23.65, "server_rank": 5022, "server_total": 21236,
+        "bracket_label": "5,200~5,800", "bracket_percent": 27.5, "bracket_rank": 11591, "bracket_total": 42147
+      },
+      "hexagon": { "공격력": 7107, "피증": 83.8, "무피증": 52.0, "전후피증": 4.0, "전속": 64.9, "강타": 24.9 }
+    }
+  },
+  "not_found": {
+    "찡아": {
+      "note": "아이온2 공식 캐릭터 검색에서 '트리니엘' 서버에 '찡아' 정확 일치 캐릭터가 없습니다. (같은 서버에 유사 닉네임 '찡찡아'만 검색됨)",
+      "similar": {
+        "name": "찡찡아",
+        "job": "검성",
+        "race": "마족",
+        "level": 45,
+        "combat_power": 179280,
+        "server": "트리니엘",
+        "official_url": "https://aion2.plaync.com/ko-kr/characters/2003/4TM83IsO3cfwogMtf1vDH1sRJIxjaguEnBzxNUNUCts%3D",
+        "atool_url": "https://www.aion2tool.com/char/serverid=2003/%EC%B0%A1%EC%B0%A1%EC%95%84"
+      }
+    }
+  }
+}
