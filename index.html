@@ -347,6 +347,23 @@
   .pw .pl{font-size:11px;color:var(--muted);font-weight:700}
   .pw .pn{font-size:13px;font-weight:800;color:var(--text)}
   .pw .ps{font-size:11px;color:var(--purple-light);font-weight:700}
+  /* ---------- skills ---------- */
+  .skill-groups{display:flex;flex-direction:column;gap:10px}
+  .skill-group{background:rgba(13,17,23,.5);border:1px solid var(--border-soft);border-radius:12px;padding:10px 12px}
+  .skill-cat{display:flex;align-items:center;gap:8px;margin-bottom:8px;flex-wrap:wrap}
+  .skill-cat-badge{font-size:11px;font-weight:900;letter-spacing:.02em;padding:3px 9px;border-radius:999px;border:1px solid var(--border)}
+  .skill-cat-badge.act{color:#c4b5fd;border-color:rgba(167,139,250,.55);background:rgba(124,58,237,.22)}
+  .skill-cat-badge.pas{color:#86efac;border-color:rgba(74,222,128,.5);background:rgba(22,101,52,.28)}
+  .skill-cat-badge.stg{color:#fde047;border-color:rgba(250,204,21,.55);background:rgba(113,63,18,.32)}
+  .skill-cat small{font-size:11px;color:var(--muted);font-weight:700}
+  .skill-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:6px}
+  .skill-card{display:flex;align-items:center;gap:8px;background:rgba(13,17,23,.65);border:1px solid var(--border-soft);border-radius:10px;padding:6px 8px;min-width:0}
+  .skill-card img{width:38px;height:38px;border-radius:8px;object-fit:cover;background:#05070b;flex:0 0 auto;border:1px solid var(--border-soft)}
+  .skill-card .sk-body{min-width:0;flex:1}
+  .skill-card .sk-name{font-size:12.5px;font-weight:800;color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .skill-card .sk-lv{font-size:11px;font-weight:800;color:var(--purple-light);white-space:nowrap}
+  .skill-card.locked{opacity:.55}
+  .skill-card.locked .sk-lv{color:var(--muted)}
   .m-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;font-size:12px;color:var(--muted);border-top:1px solid var(--border-soft);padding-top:14px}
   /* ---------- hover tooltip ---------- */
   .hover-tip{
@@ -398,6 +415,20 @@
   .ht-effects{margin:0;padding-left:14px;color:var(--text);font-size:11.5px;line-height:1.48}
   .ht-effects li{margin:2px 0}
   .ht-effects.skills li{color:#fde68a}
+  /* 영혼 각인 티어 배지 (아툴 getSoulInscriptionTier 기준 S/A/B) */
+  .tier-badge{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:19px;height:19px;border-radius:50%;flex:0 0 auto;
+    font-size:10.5px;font-weight:900;line-height:1;letter-spacing:0;
+    margin-right:5px;vertical-align:-3px;border:1.5px solid currentColor;
+    background:rgba(13,17,23,.7);box-shadow:0 0 8px color-mix(in srgb,currentColor 32%,transparent);
+  }
+  .tier-badge.t-s{color:#fde047;background:rgba(250,204,21,.17);border-color:rgba(253,224,71,.92);text-shadow:0 0 6px rgba(253,224,71,.5)}
+  .tier-badge.t-a{color:#64b5f6;background:rgba(66,165,245,.16);border-color:rgba(100,181,246,.8)}
+  .tier-badge.t-b{color:#81c784;background:rgba(102,187,106,.14);border-color:rgba(129,199,132,.7)}
+  .tier-badge.t-c{color:#9ca3af;border-color:rgba(156,163,175,.6)}
+  .ht-row .k .tier-name-s,.ip-row .k .tier-name-s{color:#fde047;font-weight:800}
+  .ht-row.added .k .tier-name-s,.ip-row.added .k .tier-name-s{color:#fde047}
   .ht-note{font-size:10.8px;color:var(--muted);line-height:1.5;background:rgba(13,17,23,.55);border:1px dashed var(--border-soft);border-radius:8px;padding:6px 8px}
   .ht-empty{font-size:11px;color:var(--muted);padding:2px 0}
   .ht-progress{height:5px;border-radius:99px;background:rgba(255,255,255,.08);overflow:hidden;margin:5px 0 7px}
@@ -405,8 +436,6 @@
   .ht-god-value{font-size:12px;font-weight:800;color:var(--bright);margin-top:5px}
   .ht-god-value small{font-size:10.5px;color:var(--muted);font-weight:700;margin-left:4px}
   [data-hover-kind]{cursor:help}
-  .pw[data-hover-kind]{transition:border-color .15s ease,background .15s ease}
-  .pw[data-hover-kind]:hover{border-color:rgba(167,139,250,.65);background:rgba(167,139,250,.1)}
   .god-chip[data-hover-kind]{cursor:help;transition:border-color .15s ease,background .15s ease}
   .god-chip[data-hover-kind]:hover{border-color:rgba(167,139,250,.65);background:rgba(167,139,250,.12)}
   .dae-row[data-hover-kind]{padding:3px 4px;margin:0 -4px;border-radius:8px;border:1px solid transparent;transition:border-color .15s ease,background .15s ease;width:calc(100% + 8px)}
@@ -447,6 +476,7 @@
     .rank-grid{grid-template-columns:1fr}
     .dae-grid{grid-template-columns:1fr}
     .petwing{grid-template-columns:1fr}
+    .skill-grid{grid-template-columns:repeat(auto-fill,minmax(128px,1fr))}
     .item-overlay{padding:12px 10px}
     .ip-head{padding:14px 14px 12px;gap:12px}
     .ip-icon{width:54px;height:54px}
@@ -507,7 +537,7 @@
       <b>🔄 실시간 새로고침</b>을 누르면 가장 최근에 갱신된 데이터를 즉시 다시 불러옵니다.
       아툴 PVP 점수·랭킹 퍼센트는 아툴 페이지에서만 계산되는 값으로 2026-12-23 확인 스냅샷입니다.
       장비 상세(마석·영혼 각인/조율·신석·세트)는 공식 장비 상세 API 응답을 캐릭터별 <code>assets/equipment/&lt;id&gt;.json</code>으로 저장해 두고, 상세 모달을 열면 미리 불러와 장비·아르카나에 마우스를 올리면 즉시 표시합니다.
-      날개·데바니온(정의·자유 등 신의 스탯과 보드별 적용 효과)도 마우스를 올려 확인할 수 있습니다.
+      장비·아르카나·데바니온(정의·자유 등 신의 스탯 효과와 보드별 적용 효과)은 마우스를 올려 확인할 수 있습니다. 스킬은 캐릭터 상세 모달의 「스킬」 섹션에서 확인합니다.
     </div>
   </footer>
 </main>
@@ -565,6 +595,45 @@
   function jobColor(job) { return JOB_COLORS[job] || "#a78bfa"; }
   function gradeColor(g) { return GRADE_COLORS[g] || "#a78bfa"; }
   function gradeKo(g) { return GRADE_KO[g] || g || ""; }
+  // 마석·영석 등급색: 어두운 배경에서 선명하게 읽히도록 일반 등급색보다 밝게 쓴다.
+  var STONE_GRADE_COLORS = {
+    Common: "#f0f6fc", Rare: "#6ee787", Legend: "#7dd3fc",
+    Unique: "#fde047", Epic: "#fb923c", Mythic: "#ff7b72", Special: "#5eead4"
+  };
+  function stoneGradeColor(g) { return STONE_GRADE_COLORS[g] || "#f0f6fc"; }
+
+  // 아툴(aion2tool.com)의 영혼 각인 등급 판정(getSoulInscriptionTier)을 그대로 옮긴 것.
+  // 공식 API에는 영혼 각인 옵션의 등급 필드가 없어, 옵션 이름 포함관계로 S/A/B를 분류한다.
+  var SOUL_TIER_SA = ["환상[카이시넬]", "시간[시엘]", "파괴[지켈]", "죽음[트리니엘]", "자유[바이젤]", "지혜[루미엘]"];
+  var SOUL_TIER_AA = ["정의[네자칸]", "공간[이스라펠]"];
+  var SOUL_TIER_S = ["무기 피해 증폭", "전투 속도", "피해 증폭", "치명타 피해 증폭", "위력", "다단 히트 적중", "정확"];
+  var SOUL_TIER_A = ["이동 속도", "공격력", "공격력 증가", "강타", "치명타", "명중"];
+  var SOUL_TIER_B = ["막기", "비행력", "회피", "생명력", "최대 생명력", "피해 내성", "방어력", "치명타 방어력", "후방 공격력", "정신력", "치명타 저항", "강타 저항", "완벽 저항", "상태이상 저항", "상태이상 적중", "철벽 관통", "재생 관통", "재생", "철벽"];
+  function hasAny(list, name) {
+    for (var i = 0; i < list.length; i++) if (name.indexOf(list[i]) >= 0) return true;
+    return false;
+  }
+  function soulInscriptionTier(optionName) {
+    if (!optionName) return "C";
+    var name = String(optionName).trim();
+    if (hasAny(SOUL_TIER_SA, name)) return "S";
+    if (hasAny(SOUL_TIER_AA, name)) return "A";
+    if (hasAny(SOUL_TIER_S, name)) return "S";
+    if (hasAny(SOUL_TIER_B, name)) return "B";
+    for (var i = 0; i < SOUL_TIER_A.length; i++) {
+      var opt = SOUL_TIER_A[i];
+      if (opt === "치명타") {
+        if (name === "치명타" || (name.indexOf("치명타 ") === 0 && name.indexOf("치명타 방어력") < 0 && name.indexOf("치명타 저항") < 0)) return "A";
+      } else if (name.indexOf(opt) >= 0) {
+        return "A";
+      }
+    }
+    return "B";
+  }
+  function tierBadgeHtml(tier) {
+    var t = String(tier || "C").toLowerCase();
+    return '<span class="tier-badge t-' + t + '" aria-label="영혼 각인 등급 ' + esc(tier) + '">' + esc(tier) + '</span>';
+  }
   function serverOf(c) { return c.server || "트리니엘"; }
   function $(id) { return document.getElementById(id); }
 
@@ -902,10 +971,47 @@
         '<section>' +
           '<h4 class="sec-title">날개 · 펫</h4>' +
           '<div class="petwing">' +
-            (c.wing ? '<div class="pw" data-hover-kind="wing">' + (c.wing.icon ? '<img src="' + esc(c.wing.icon) + '" alt="">' : '') + '<div><div class="pl">날개</div><div class="pn">' + esc(c.wing.name) + '</div><div class="ps">' + esc(c.wing.grade) + (c.wing.enchant ? ' · +' + esc(c.wing.enchant) : '') + '</div></div></div>' : '') +
+            (c.wing ? '<div class="pw">' + (c.wing.icon ? '<img src="' + esc(c.wing.icon) + '" alt="">' : '') + '<div><div class="pl">날개</div><div class="pn">' + esc(c.wing.name) + '</div><div class="ps">' + esc(c.wing.grade) + (c.wing.enchant ? ' · +' + esc(c.wing.enchant) : '') + '</div></div></div>' : '') +
             (c.pet ? '<div class="pw">' + (c.pet.icon ? '<img src="' + esc(c.pet.icon) + '" alt="">' : '') + '<div><div class="pl">펫</div><div class="pn">' + esc(c.pet.name) + '</div><div class="ps">Lv.' + esc(c.pet.level) + '</div></div></div>' : '') +
           '</div>' +
         '</section>';
+    }
+
+    var skillsHtml = "";
+    if (c.skills && c.skills.length) {
+      var skillCats = [
+        { key: "Active", label: "액티브", cls: "act" },
+        { key: "Passive", label: "패시브", cls: "pas" },
+        { key: "Stigma", label: "스티그마", cls: "stg" }
+      ];
+      var skillCounts = {};
+      c.skills.forEach(function (s) { var k = s.category || "Active"; skillCounts[k] = (skillCounts[k] || 0) + 1; });
+      var skillSummary = skillCats.filter(function (cat) { return skillCounts[cat.key]; }).map(function (cat) { return cat.label + " " + skillCounts[cat.key]; }).join(" · ");
+      var skillGroups = "";
+      skillCats.forEach(function (cat) {
+        var list = c.skills.filter(function (s) { return (s.category || "Active") === cat.key; });
+        if (!list.length) return;
+        list.sort(function (a, b) {
+          var aa = (a.acquired && a.level > 0) ? 1 : 0, bb = (b.acquired && b.level > 0) ? 1 : 0;
+          if (aa !== bb) return bb - aa;
+          return (b.level || 0) - (a.level || 0);
+        });
+        var owned = list.filter(function (s) { return s.acquired && s.level > 0; }).length;
+        var locked = list.length - owned;
+        skillGroups += '<div class="skill-group"><div class="skill-cat"><span class="skill-cat-badge ' + cat.cls + '">' + cat.label + '</span>' +
+          '<small>' + owned + '개' + (locked ? ' · 미습득 ' + locked : '') + '</small></div><div class="skill-grid">' +
+          list.map(function (s) {
+            var ok = s.acquired && s.level > 0;
+            return '<div class="skill-card' + (ok ? '' : ' locked') + '" data-skill-id="' + esc(s.id) + '">' +
+              (s.icon ? '<img src="' + esc(s.icon) + '" alt="" loading="lazy">' : '') +
+              '<div class="sk-body"><div class="sk-name">' + esc(s.name) + '</div><div class="sk-lv">' + (ok ? 'Lv.' + esc(s.level) : '미습득') + '</div></div></div>';
+          }).join("") +
+          '</div></div>';
+      });
+      if (skillGroups) {
+        skillsHtml = '<section><h4 class="sec-title">스킬 <small>' + esc(skillSummary) + '</small></h4>' +
+          '<div class="skill-groups">' + skillGroups + '</div></section>';
+      }
     }
 
     var gearHtml = "";
@@ -971,7 +1077,7 @@
         '<span>캐릭터 ID ' + esc((c.character_id || "").slice(0, 12)) + '…</span>' +
       '</div>';
 
-    return head + '<div class="m-body">' + kpis + pvpSection + statHtml + petwingHtml + gearHtml + daeHtml + titleHtml + foot + '</div>';
+    return head + '<div class="m-body">' + kpis + pvpSection + statHtml + petwingHtml + skillsHtml + gearHtml + daeHtml + titleHtml + foot + '</div>';
   }
 
   /* ---------------- detail prefetch & hover tooltip ---------------- */
@@ -1064,7 +1170,13 @@
     // 추가 옵션(아르카나 스킬) / 영혼 각인·조율
     var subRows = [];
     (d.subStats || []).forEach(function (st) {
-      subRows.push({ html: esc(st.name) + (st.added ? '<span class="ht-tag">영혼 결속</span>' : ''), val: esc(st.value), added: !!st.added });
+      var tier = soulInscriptionTier(st.name);
+      var nm = esc(st.name) + (st.added ? '<span class="ht-tag">영혼 결속</span>' : '');
+      subRows.push({
+        html: tierBadgeHtml(tier) + '<span class="' + (tier === "S" ? "tier-name-s" : "") + '">' + nm + '</span>',
+        val: esc(st.value),
+        added: !!st.added
+      });
     });
     (d.subSkills || []).forEach(function (sk) {
       subRows.push({ html: esc(sk.name) + (sk.added ? '<span class="ht-tag">영혼 결속</span>' : ''), val: 'Lv.' + esc(sk.level), added: !!sk.added });
@@ -1088,7 +1200,7 @@
     var stones = d.magicStones || [];
     if (mSlots > 0 || stones.length) {
       var chips = stones.map(function (st) {
-        return '<span class="ht-chip" style="--gc:' + gradeColor(st.grade) + '"><b>' + esc(st.name) + '</b> <span class="hv">' + esc(st.value || "") + '</span></span>';
+        return '<span class="ht-chip" style="--gc:' + stoneGradeColor(st.grade) + '"><b>' + esc(st.name) + '</b> <span class="hv">' + esc(st.value || "") + '</span></span>';
       }).join("");
       h += '<div class="ht-section"><h6>' + (d.type === "Accessory" ? "영석 각인" : "마석 각인") +
         ' <small>' + esc(stones.length) + ' / ' + esc(mSlots) + ' 슬롯</small></h6>' +
@@ -1100,7 +1212,7 @@
     var gods = d.godStones || [];
     if (gSlots > 0 || gods.length) {
       var gHtml = gods.map(function (gs) {
-        return '<div class="ht-stone" style="--gc:' + gradeColor(gs.grade) + '"><span class="sn">' + esc(gs.name) +
+        return '<div class="ht-stone" style="--gc:' + stoneGradeColor(gs.grade) + '"><span class="sn">' + esc(gs.name) +
           '<span class="sg">' + esc(gradeKo(gs.grade)) + '</span></span>' +
           (gs.desc ? '<div class="desc">' + esc(gs.desc) + '</div>' : '') + '</div>';
       }).join("");
@@ -1120,45 +1232,6 @@
     }
 
     return h;
-  }
-
-  function hoverWingHtml(c) {
-    var w = c.wing;
-    if (!w) return "";
-    var gc = gradeColor(w.grade);
-    var h = '<div class="ht-head" style="--gc:' + gc + '">' +
-      (w.icon ? '<img class="ht-icon" src="' + esc(w.icon) + '" alt="">' : '') +
-      '<div class="ht-title"><div class="ht-name">' + esc(w.name) + '</div><div class="ht-badges">' +
-        '<span class="ht-badge grade">' + esc(gradeKo(w.grade) || "날개") + '</span>' +
-        (w.enchant ? '<span class="ht-badge enchant">강화 +' + esc(w.enchant) + '</span>' : '') +
-        '<span class="ht-badge">날개</span></div></div></div>';
-
-    h += '<div class="ht-section"><h6>공식 API 제공 정보 <small>petwing.wing</small></h6><div class="ht-rows">';
-    if (w.id !== undefined && w.id !== null) h += htRow('날개 ID', esc(w.id));
-    h += htRow('이름', esc(w.name || '—'));
-    h += htRow('등급', esc(w.grade ? gradeKo(w.grade) : '—'));
-    h += htRow('강화 단계', w.enchant ? '+' + esc(w.enchant) : '—');
-    h += '</div></div>';
-
-    if (w.skin) {
-      var sk = w.skin;
-      h += '<div class="ht-section"><h6>장착 외형(스킨) <small>petwing.wingSkin</small></h6>' +
-        '<div class="ht-stone" style="--gc:' + gradeColor(sk.grade) + '"><span class="sn">' + esc(sk.name || '—') +
-        '<span class="sg">' + esc(gradeKo(sk.grade)) + '</span></span><div class="desc">' +
-        (sk.enchant ? '강화 +' + esc(sk.enchant) + ' · ' : '') +
-        (sk.id !== undefined && sk.id !== null ? '스킨 ID ' + esc(sk.id) : '') + '</div></div></div>';
-    }
-
-    h += '<div class="ht-section"><h6>날개 옵션 · 효과</h6><div class="ht-note">' +
-      '공식 캐릭터 정보 API(<code>petwing</code>)는 날개 이름·등급·강화 단계·외형 정보만 제공합니다. 날개 옵션/효과 목록은 API 응답에 포함되지 않습니다.' +
-      '</div></div>';
-    return h;
-  }
-
-  function findBoardByGod(c, godName) {
-    var m = /\[([^\]]+)\]/.exec(godName || "");
-    if (!m) return null;
-    return (c.daevanion || []).find(function (b) { return b.name === m[1]; }) || null;
   }
 
   function daevanionBodyHtml(b) {
@@ -1192,21 +1265,16 @@
   function hoverGodStatHtml(c, gi) {
     var g = (c.god_stats || [])[gi];
     if (!g) return "";
-    var b = findBoardByGod(c, g.name);
-    var gc = "#a78bfa";
-    var h = '<div class="ht-head" style="--gc:' + gc + '">' +
-      (b && b.icon ? '<img class="ht-icon" src="' + esc(b.icon) + '" alt="">' : '') +
+    // 신의 스탯 칩 툴팁에는 신의 스탯 효과만 보여 준다.
+    // 연동 데바니온 보드의 진행도·스탯 효과·스킬 효과는 보드 행(data-hover-kind="daevanion") 툴팁에서만 표시한다.
+    var h = '<div class="ht-head" style="--gc:#a78bfa">' +
       '<div class="ht-title"><div class="ht-name">' + esc(g.name) + '</div><div class="ht-badges">' +
         '<span class="ht-badge grade">신의 스탯</span>' +
         '<span class="ht-badge">' + esc(g.type || "") + '</span>' +
-        '<span class="ht-badge">값 ' + num(g.value) + '</span></div>' +
-        '<div class="ht-sub">' + (b ? esc(b.name) + ' 데바니온 보드 연동' : '연결된 데바니온 보드 정보 없음') + '</div></div></div>';
+        '<span class="ht-badge">값 ' + num(g.value) + '</span></div></div></div>';
     h += '<div class="ht-section"><h6>신의 스탯 효과 <small>' + esc((g.effects || []).length) + '개</small></h6>' +
       ((g.effects || []).length ? '<ul class="ht-effects">' + g.effects.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join("") + '</ul>'
         : '<div class="ht-empty">효과 정보가 없습니다.</div>') + '</div>';
-    if (b) {
-      h += '<div class="ht-section"><h6>' + esc(b.name) + ' 보드 <small>열림 ' + esc(b.open) + ' / ' + esc(b.total) + '</small></h6>' + daevanionBodyHtml(b) + '</div>';
-    }
     return h;
   }
 
@@ -1215,7 +1283,6 @@
     if (!c || !el) return "";
     var kind = el.getAttribute("data-hover-kind");
     if (kind === "gear" || kind === "arcana") return hoverItemHtml(c, kind, el.getAttribute("data-item-slot"));
-    if (kind === "wing") return hoverWingHtml(c);
     if (kind === "daevanion") return hoverDaevanionHtml(c, parseInt(el.getAttribute("data-dae-index"), 10));
     if (kind === "godstat") return hoverGodStatHtml(c, parseInt(el.getAttribute("data-god-index"), 10));
     return "";
@@ -1350,13 +1417,18 @@
 
     // 영혼 각인(조율 대상 옵션) — 공식 페이지와 같이 추가(영혼 결속) 옵션은 뒤로
     var soul = [];
-    (d.subStats || []).forEach(function (s) { soul.push({ n: s.name, v: s.value, added: !!s.added }); });
-    (d.subSkills || []).forEach(function (s) { soul.push({ n: s.name, v: "Lv." + s.level, added: !!s.added }); });
+    (d.subStats || []).forEach(function (s) {
+      soul.push({ n: s.name, v: s.value, added: !!s.added, tier: soulInscriptionTier(s.name) });
+    });
+    (d.subSkills || []).forEach(function (s) { soul.push({ n: s.name, v: "Lv." + s.level, added: !!s.added, tier: null }); });
     soul.sort(function (a, b) { return Number(a.added) - Number(b.added); });
     if (soul.length || d.soulBindRate !== undefined && d.soulBindRate !== null) {
       var rate = d.soulBindRate !== undefined && d.soulBindRate !== null ? '각인율 ' + esc(d.soulBindRate) + '%' : '';
       var soulRows = soul.map(function (s) {
-        return '<div class="ip-row' + (s.added ? ' added' : '') + '"><span class="k">' + esc(s.n) + (s.added ? '<span class="ip-tag">영혼 결속</span>' : '') + '</span><span class="v">' + esc(s.v) + '</span></div>';
+        var nameHtml = s.tier
+          ? tierBadgeHtml(s.tier) + '<span class="' + (s.tier === "S" ? "tier-name-s" : "") + '">' + esc(s.n) + '</span>'
+          : esc(s.n);
+        return '<div class="ip-row' + (s.added ? ' added' : '') + '"><span class="k">' + nameHtml + (s.added ? '<span class="ip-tag">영혼 결속</span>' : '') + '</span><span class="v">' + esc(s.v) + '</span></div>';
       }).join("");
       h += '<section class="ip-sec"><h5>영혼 각인 · 조율 <small>' + rate +
         (d.subStatCount ? ' · 옵션 ' + esc(d.subStatCount) + '개' : '') +
@@ -1377,7 +1449,7 @@
       for (var mi = 0; mi < mCount; mi++) {
         var st = mBy[mi];
         if (st) {
-          mRows.push('<div class="ip-stone" style="--gc:' + gradeColor(st.grade) + '"><span class="no">' + (mi + 1) + '</span><span class="sn">' + esc(st.name) + '<span class="sg">' + esc(gradeKo(st.grade)) + '</span></span><span class="sv">' + esc(st.value || "") + '</span></div>');
+          mRows.push('<div class="ip-stone" style="--gc:' + stoneGradeColor(st.grade) + '"><span class="no">' + (mi + 1) + '</span><span class="sn">' + esc(st.name) + '<span class="sg">' + esc(gradeKo(st.grade)) + '</span></span><span class="sv">' + esc(st.value || "") + '</span></div>');
         } else {
           mRows.push('<div class="ip-stone empty"><span class="no">' + (mi + 1) + '</span>빈 슬롯</div>');
         }
@@ -1396,7 +1468,7 @@
       for (var gi = 0; gi < gCount; gi++) {
         var gs = gBy[gi];
         if (gs) {
-          gRows.push('<div class="ip-stone" style="--gc:' + gradeColor(gs.grade) + ';flex-direction:column;align-items:stretch;gap:2px"><div style="display:flex;align-items:center;gap:8px"><span class="no">' + (gi + 1) + '</span><span class="sn" style="flex:1">' + esc(gs.name) + '<span class="sg">' + esc(gradeKo(gs.grade)) + '</span></span></div>' + (gs.desc ? '<div class="desc">' + esc(gs.desc) + '</div>' : '') + '</div>');
+          gRows.push('<div class="ip-stone" style="--gc:' + stoneGradeColor(gs.grade) + ';flex-direction:column;align-items:stretch;gap:2px"><div style="display:flex;align-items:center;gap:8px"><span class="no">' + (gi + 1) + '</span><span class="sn" style="flex:1">' + esc(gs.name) + '<span class="sg">' + esc(gradeKo(gs.grade)) + '</span></span></div>' + (gs.desc ? '<div class="desc">' + esc(gs.desc) + '</div>' : '') + '</div>');
         } else {
           gRows.push('<div class="ip-stone empty"><span class="no">' + (gi + 1) + '</span>빈 슬롯</div>');
         }

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "schema": 5,
+    "schema": 6,
     "title": "트리니엘 · 아리엘 · 내 캐릭터 정보",
     "server": "트리니엘 · 아리엘",
     "servers": [
@@ -18,8 +18,8 @@
       }
     ],
     "baseline_date": "2026-12-23",
-    "updated_at": "2026-12-23T18:40:47+09:00",
-    "updated_at_kst": "2026-12-23 18:40 KST",
+    "updated_at": "2026-12-23T19:05:24+09:00",
+    "updated_at_kst": "2026-12-23 19:05 KST",
     "registered": 12,
     "requested": 12,
     "source_primary": "AION2 공식 캐릭터 정보실 API (api-search.plaync.com · aion2.plaync.com)",
@@ -29,7 +29,8 @@
       "공식 API는 브라우저 교차 출처(Origin 헤더) 요청을 403으로 거부하므로, GitHub Actions가 서버측에서 주기 조회해 이 JSON을 갱신합니다.",
       "아툴 PVP 점수·딜 스탯 육각형·전투력 랭킹 퍼센트는 아툴 페이지에서 직접 확인한 2026-12-23 스냅샷(data/atool_snapshot.json)입니다.",
       "장비별 상세(기본 옵션·영혼 각인/조율·마석·신석·세트 효과)는 공식 /api/character/equipment/item 응답을 추려 assets/equipment/<id>.json 에 캐릭터별로 저장하며, 페이지에서 장비·아르카나에 마우스를 올리거나 클릭할 때 표시합니다.",
-      "데바니온 보드별 적용 스탯·스킬 효과는 공식 /api/character/daevanion/detail 응답을 추려 data/characters.json 의 daevanion 에 저장합니다. 날개는 공식 /api/character/equipment 의 petwing(wing·wingSkin) 정보만 제공됩니다."
+      "데바니온 보드별 적용 스탯·스킬 효과는 공식 /api/character/daevanion/detail 응답을 추려 data/characters.json 의 daevanion 에 저장합니다. 날개는 공식 /api/character/equipment 의 petwing(wing·wingSkin) 정보만 제공됩니다.",
+      "스킬(액티브·패시브·스티그마)은 공식 /api/character/equipment 응답의 skill.skillList(Dp 카테고리는 Stigma로 정규화)에서 수집해 data/characters.json 의 skills 에 저장합니다. 공식 응답에는 스킬 설명이 없어 이름·레벨·분류·아이콘만 표시합니다."
     ]
   },
   "characters": [
@@ -50,7 +51,7 @@
       "gender": "여성",
       "guild": "Dream",
       "item_level": 6832,
-      "combat_power": 1147792,
+      "combat_power": 1147802,
       "title": {
         "name": "비탄의 설원을 지배한",
         "grade": "Legend",
@@ -394,6 +395,358 @@
             "완벽 +8%"
           ],
           "skillEffects": []
+        }
+      ],
+      "skills": [
+        {
+          "id": 11020000,
+          "name": "예리한 일격",
+          "category": "Active",
+          "level": 16,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_002.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11010000,
+          "name": "절단의 맹타",
+          "category": "Active",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_001.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11190000,
+          "name": "도약 찍기",
+          "category": "Active",
+          "level": 15,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_019.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11290000,
+          "name": "유린의 검",
+          "category": "Active",
+          "level": 12,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_028.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11170000,
+          "name": "내려찍기",
+          "category": "Active",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_017.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11280000,
+          "name": "검기 난무",
+          "category": "Active",
+          "level": 16,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_034.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11200000,
+          "name": "발목 베기",
+          "category": "Active",
+          "level": 12,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_020.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11050000,
+          "name": "분쇄 파동",
+          "category": "Active",
+          "level": 16,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_005.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11360000,
+          "name": "돌진 일격",
+          "category": "Active",
+          "level": 12,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_036.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11300000,
+          "name": "공중 결박",
+          "category": "Active",
+          "level": 12,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_015.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11100000,
+          "name": "파멸의 맹타",
+          "category": "Active",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_010.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11260000,
+          "name": "충격 해제",
+          "category": "Active",
+          "level": 16,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_002.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 11710000,
+          "name": "생존 자세",
+          "category": "Passive",
+          "level": 16,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_001.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 11720000,
+          "name": "보호의 갑옷",
+          "category": "Passive",
+          "level": 13,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_002.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 11730000,
+          "name": "피의 흡수",
+          "category": "Passive",
+          "level": 15,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_003.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 11740000,
+          "name": "약점 파악",
+          "category": "Passive",
+          "level": 16,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_004.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 11750000,
+          "name": "공격 준비",
+          "category": "Passive",
+          "level": 23,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_005.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 11760000,
+          "name": "충격 적중",
+          "category": "Passive",
+          "level": 24,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_006.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 11770000,
+          "name": "파괴 충동",
+          "category": "Passive",
+          "level": 14,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_007.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 11780000,
+          "name": "노련한 반격",
+          "category": "Passive",
+          "level": 36,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_008.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 11790000,
+          "name": "생존 의지",
+          "category": "Passive",
+          "level": 16,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_009.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 11800000,
+          "name": "살기 파열",
+          "category": "Passive",
+          "level": 31,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_010.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 11240000,
+          "name": "분노의 파동",
+          "category": "Stigma",
+          "level": 5,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_007.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 11400000,
+          "name": "돌격 자세",
+          "category": "Stigma",
+          "level": 25,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_024.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11250000,
+          "name": "지켈의 축복",
+          "category": "Stigma",
+          "level": 25,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_040.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11110000,
+          "name": "집중 막기",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_011.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11130000,
+          "name": "균형의 갑옷",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_013.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11080000,
+          "name": "칼날 날리기",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_008.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 11380000,
+          "name": "근성",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_038.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11340000,
+          "name": "흡혈의 검",
+          "category": "Stigma",
+          "level": 25,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_034.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11390000,
+          "name": "격노 폭발",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_039.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11410000,
+          "name": "파동의 갑주",
+          "category": "Stigma",
+          "level": 25,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_041.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11430000,
+          "name": "강제 결박",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_043.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11700000,
+          "name": "강습 일격",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_003.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11450000,
+          "name": "분쇄 돌진",
+          "category": "Stigma",
+          "level": 0,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_045.png",
+          "acquired": false,
+          "equip": false
         }
       ],
       "stats": [
@@ -921,7 +1274,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%A7%95%EC%95%84"
       },
-      "updated_at": "2026-12-23T18:40:47+09:00"
+      "updated_at": "2026-12-23T19:05:24+09:00"
     },
     {
       "id": "haenari",
@@ -1279,6 +1632,358 @@
             "완벽 +8%"
           ],
           "skillEffects": []
+        }
+      ],
+      "skills": [
+        {
+          "id": 13010000,
+          "name": "빠른 베기",
+          "category": "Active",
+          "level": 16,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_001.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 13100000,
+          "name": "맹수의 포효",
+          "category": "Active",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_009.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 13070000,
+          "name": "암습",
+          "category": "Active",
+          "level": 13,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_007.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 13060000,
+          "name": "기습",
+          "category": "Active",
+          "level": 16,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_006.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 13350000,
+          "name": "심장 찌르기",
+          "category": "Active",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_035.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 13340000,
+          "name": "폭풍 난무",
+          "category": "Active",
+          "level": 16,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_034.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 13210000,
+          "name": "회오리 베기",
+          "category": "Active",
+          "level": 12,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_019.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 13050000,
+          "name": "섬광 베기",
+          "category": "Active",
+          "level": 12,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_005.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 13360000,
+          "name": "침투",
+          "category": "Active",
+          "level": 12,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_036.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 13220000,
+          "name": "그림자 낙하",
+          "category": "Active",
+          "level": 12,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_020.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 13130000,
+          "name": "문양 폭발",
+          "category": "Active",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_013.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 13260000,
+          "name": "충격 해제",
+          "category": "Active",
+          "level": 14,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_002.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 13710000,
+          "name": "육감 극대화",
+          "category": "Passive",
+          "level": 15,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_Passive_001.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 13720000,
+          "name": "빈틈 노리기",
+          "category": "Passive",
+          "level": 24,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_Passive_002.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 13730000,
+          "name": "독 바르기",
+          "category": "Passive",
+          "level": 13,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_Passive_003.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 13740000,
+          "name": "배후 강타",
+          "category": "Passive",
+          "level": 36,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_Passive_004.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 13750000,
+          "name": "강습 자세",
+          "category": "Passive",
+          "level": 33,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_Passive_006.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 13760000,
+          "name": "충격 적중",
+          "category": "Passive",
+          "level": 24,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_Passive_011.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 13770000,
+          "name": "기습 자세",
+          "category": "Passive",
+          "level": 16,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_Passive_007.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 13780000,
+          "name": "방어 균열",
+          "category": "Passive",
+          "level": 15,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_Passive_008.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 13790000,
+          "name": "회생의 계약",
+          "category": "Passive",
+          "level": 16,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_Passive_009.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 13800000,
+          "name": "각오",
+          "category": "Passive",
+          "level": 14,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_Passive_010.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 13270000,
+          "name": "맹수의 송곳니",
+          "category": "Stigma",
+          "level": 25,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_025.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 13390000,
+          "name": "신속의 계약",
+          "category": "Stigma",
+          "level": 25,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_037.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 13250000,
+          "name": "연막탄",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_023.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 13080000,
+          "name": "회피 자세",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_024.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 13280000,
+          "name": "나선 베기",
+          "category": "Stigma",
+          "level": 0,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_022.png",
+          "acquired": false,
+          "equip": false
+        },
+        {
+          "id": 13180000,
+          "name": "그림자 보행",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_016.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 13020000,
+          "name": "암검 투척",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_031.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 13300000,
+          "name": "트리니엘의 비수",
+          "category": "Stigma",
+          "level": 25,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_028.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 13230000,
+          "name": "공중 포박",
+          "category": "Stigma",
+          "level": 0,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_026.png",
+          "acquired": false,
+          "equip": false
+        },
+        {
+          "id": 13310000,
+          "name": "환영 분신",
+          "category": "Stigma",
+          "level": 25,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_029.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 13370000,
+          "name": "회피의 계약",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_039.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 13700000,
+          "name": "강습 습격",
+          "category": "Stigma",
+          "level": 0,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_003.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 13140000,
+          "name": "암영보",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_014.png",
+          "acquired": true,
+          "equip": false
         }
       ],
       "stats": [
@@ -1806,7 +2511,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%ED%95%B4%EB%82%98%EB%A6%AC"
       },
-      "updated_at": "2026-12-23T18:40:47+09:00"
+      "updated_at": "2026-12-23T19:05:24+09:00"
     },
     {
       "id": "jeongdanbi",
@@ -2151,6 +2856,358 @@
             "완벽 +8%"
           ],
           "skillEffects": []
+        }
+      ],
+      "skills": [
+        {
+          "id": 11020000,
+          "name": "예리한 일격",
+          "category": "Active",
+          "level": 16,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_002.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11010000,
+          "name": "절단의 맹타",
+          "category": "Active",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_001.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11190000,
+          "name": "도약 찍기",
+          "category": "Active",
+          "level": 16,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_019.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11290000,
+          "name": "유린의 검",
+          "category": "Active",
+          "level": 13,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_028.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11170000,
+          "name": "내려찍기",
+          "category": "Active",
+          "level": 22,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_017.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11280000,
+          "name": "검기 난무",
+          "category": "Active",
+          "level": 16,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_034.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11200000,
+          "name": "발목 베기",
+          "category": "Active",
+          "level": 12,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_020.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11050000,
+          "name": "분쇄 파동",
+          "category": "Active",
+          "level": 16,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_005.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11360000,
+          "name": "돌진 일격",
+          "category": "Active",
+          "level": 12,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_036.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11300000,
+          "name": "공중 결박",
+          "category": "Active",
+          "level": 5,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_015.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11100000,
+          "name": "파멸의 맹타",
+          "category": "Active",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_010.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11260000,
+          "name": "충격 해제",
+          "category": "Active",
+          "level": 14,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_002.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 11710000,
+          "name": "생존 자세",
+          "category": "Passive",
+          "level": 17,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_001.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 11720000,
+          "name": "보호의 갑옷",
+          "category": "Passive",
+          "level": 3,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_002.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 11730000,
+          "name": "피의 흡수",
+          "category": "Passive",
+          "level": 15,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_003.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 11740000,
+          "name": "약점 파악",
+          "category": "Passive",
+          "level": 15,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_004.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 11750000,
+          "name": "공격 준비",
+          "category": "Passive",
+          "level": 24,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_005.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 11760000,
+          "name": "충격 적중",
+          "category": "Passive",
+          "level": 26,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_006.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 11770000,
+          "name": "파괴 충동",
+          "category": "Passive",
+          "level": 9,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_007.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 11780000,
+          "name": "노련한 반격",
+          "category": "Passive",
+          "level": 35,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_008.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 11790000,
+          "name": "생존 의지",
+          "category": "Passive",
+          "level": 14,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_009.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 11800000,
+          "name": "살기 파열",
+          "category": "Passive",
+          "level": 21,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_010.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 11240000,
+          "name": "분노의 파동",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_007.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11400000,
+          "name": "돌격 자세",
+          "category": "Stigma",
+          "level": 25,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_024.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11250000,
+          "name": "지켈의 축복",
+          "category": "Stigma",
+          "level": 25,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_040.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11110000,
+          "name": "집중 막기",
+          "category": "Stigma",
+          "level": 25,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_011.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11130000,
+          "name": "균형의 갑옷",
+          "category": "Stigma",
+          "level": 0,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_013.png",
+          "acquired": false,
+          "equip": false
+        },
+        {
+          "id": 11080000,
+          "name": "칼날 날리기",
+          "category": "Stigma",
+          "level": 0,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_008.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 11380000,
+          "name": "근성",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_038.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11340000,
+          "name": "흡혈의 검",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_034.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11390000,
+          "name": "격노 폭발",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_039.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11410000,
+          "name": "파동의 갑주",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_041.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11430000,
+          "name": "강제 결박",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_043.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 11700000,
+          "name": "강습 일격",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_003.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 11450000,
+          "name": "분쇄 돌진",
+          "category": "Stigma",
+          "level": 0,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_045.png",
+          "acquired": false,
+          "equip": false
         }
       ],
       "stats": [
@@ -2678,7 +3735,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%A0%95%EB%8B%A8%EB%B9%84"
       },
-      "updated_at": "2026-12-23T18:40:47+09:00"
+      "updated_at": "2026-12-23T19:05:24+09:00"
     },
     {
       "id": "kkaseu",
@@ -3037,6 +4094,358 @@
             "완벽 +8%"
           ],
           "skillEffects": []
+        }
+      ],
+      "skills": [
+        {
+          "id": 15210000,
+          "name": "불꽃 화살",
+          "category": "Active",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_020.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 15090000,
+          "name": "얼음 사슬",
+          "category": "Active",
+          "level": 12,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_009.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 15040000,
+          "name": "불꽃 작살",
+          "category": "Active",
+          "level": 16,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_004.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 15280000,
+          "name": "혹한의 바람",
+          "category": "Active",
+          "level": 22,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_025.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 15050000,
+          "name": "불꽃 폭발",
+          "category": "Active",
+          "level": 21,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_005.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 15010000,
+          "name": "화염 난사",
+          "category": "Active",
+          "level": 16,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_001.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 15150000,
+          "name": "빙결",
+          "category": "Active",
+          "level": 16,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_015.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 15110000,
+          "name": "겨울의 속박",
+          "category": "Active",
+          "level": 16,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_011.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 15220000,
+          "name": "빙결 폭발",
+          "category": "Active",
+          "level": 12,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_022.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 15310000,
+          "name": "집중의 기원",
+          "category": "Active",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_028.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 15060000,
+          "name": "지옥의 화염",
+          "category": "Active",
+          "level": 21,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_006.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 15240000,
+          "name": "충격 해제",
+          "category": "Active",
+          "level": 12,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_002.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 15710000,
+          "name": "불의 표식",
+          "category": "Passive",
+          "level": 17,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_002.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 15720000,
+          "name": "대지의 로브",
+          "category": "Passive",
+          "level": 15,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_006.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 15730000,
+          "name": "냉기 소환",
+          "category": "Passive",
+          "level": 14,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_003.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 15740000,
+          "name": "불꽃의 로브",
+          "category": "Passive",
+          "level": 31,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_004.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 15760000,
+          "name": "정기 흡수",
+          "category": "Passive",
+          "level": 16,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_001.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 15770000,
+          "name": "저항의 은혜",
+          "category": "Passive",
+          "level": 7,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_038.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 15750000,
+          "name": "냉기의 로브",
+          "category": "Passive",
+          "level": 17,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_005.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 15780000,
+          "name": "강화의 은혜",
+          "category": "Passive",
+          "level": 17,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_007.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 15790000,
+          "name": "회생의 계약",
+          "category": "Passive",
+          "level": 15,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_Passive_009.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 15800000,
+          "name": "생기 증발",
+          "category": "Passive",
+          "level": 15,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_008.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 15360000,
+          "name": "신성 폭발",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_036.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 15160000,
+          "name": "강철 보호막",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_016.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 15400000,
+          "name": "원소 강화",
+          "category": "Stigma",
+          "level": 25,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_040.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 15140000,
+          "name": "저주: 나무",
+          "category": "Stigma",
+          "level": 0,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_014.png",
+          "acquired": false,
+          "equip": false
+        },
+        {
+          "id": 15230000,
+          "name": "빙설의 갑주",
+          "category": "Stigma",
+          "level": 25,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_021.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 15130000,
+          "name": "영혼 동결",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_013.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 15200000,
+          "name": "냉기 폭풍",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_019.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 15390000,
+          "name": "불의 장벽",
+          "category": "Stigma",
+          "level": 25,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_039.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 15300000,
+          "name": "루미엘의 공간",
+          "category": "Stigma",
+          "level": 10,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_027.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 15320000,
+          "name": "지연 폭발",
+          "category": "Stigma",
+          "level": 25,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_032.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 15120000,
+          "name": "빙하 강타",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_012.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 15700000,
+          "name": "강습 폭격",
+          "category": "Stigma",
+          "level": 0,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_003.png",
+          "acquired": false,
+          "equip": false
+        },
+        {
+          "id": 15410000,
+          "name": "동면",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_041.png",
+          "acquired": true,
+          "equip": true
         }
       ],
       "stats": [
@@ -3564,7 +4973,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EA%B9%8C%EC%8A%A4%ED%99%9C%EB%AA%85%EC%88%98"
       },
-      "updated_at": "2026-12-23T18:40:47+09:00"
+      "updated_at": "2026-12-23T19:05:24+09:00"
     },
     {
       "id": "penzal",
@@ -3906,6 +5315,358 @@
             "완벽 +8%"
           ],
           "skillEffects": []
+        }
+      ],
+      "skills": [
+        {
+          "id": 16010000,
+          "name": "냉기 충격",
+          "category": "Active",
+          "level": 16,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_001.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 16040000,
+          "name": "화염 전소",
+          "category": "Active",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_004.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 16100000,
+          "name": "소환: 불의 정령",
+          "category": "Active",
+          "level": 18,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_010.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 16110000,
+          "name": "소환: 물의 정령",
+          "category": "Active",
+          "level": 14,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_011.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 16140000,
+          "name": "협공: 저주",
+          "category": "Active",
+          "level": 14,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_014.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 16340000,
+          "name": "연속 난사",
+          "category": "Active",
+          "level": 14,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_034.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 16130000,
+          "name": "소환: 땅의 정령",
+          "category": "Active",
+          "level": 3,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_013.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 16330000,
+          "name": "공간 지배",
+          "category": "Active",
+          "level": 17,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_033.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 16120000,
+          "name": "소환: 바람의 정령",
+          "category": "Active",
+          "level": 14,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_012.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 16070000,
+          "name": "영혼의 절규",
+          "category": "Active",
+          "level": 12,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_007.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 16300000,
+          "name": "원소 융합",
+          "category": "Active",
+          "level": 22,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_030.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 16200000,
+          "name": "충격 해제",
+          "category": "Active",
+          "level": 12,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_002.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 16710000,
+          "name": "정령 타격",
+          "category": "Passive",
+          "level": 30,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_004.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 16720000,
+          "name": "정령 보호",
+          "category": "Passive",
+          "level": 15,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_002.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 16730000,
+          "name": "정령 강림",
+          "category": "Passive",
+          "level": 18,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_003.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 16740000,
+          "name": "침식",
+          "category": "Passive",
+          "level": 17,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_012.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 16750000,
+          "name": "정령 회생",
+          "category": "Passive",
+          "level": 15,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_011.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 16760000,
+          "name": "정신 집중",
+          "category": "Passive",
+          "level": 29,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_006.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 16800000,
+          "name": "연속 역류",
+          "category": "Passive",
+          "level": 14,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_013.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 16770000,
+          "name": "정령 교감",
+          "category": "Passive",
+          "level": 8,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_007.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 16790000,
+          "name": "회생의 계약",
+          "category": "Passive",
+          "level": 15,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_Passive_009.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 16780000,
+          "name": "원소 결집",
+          "category": "Passive",
+          "level": 22,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_008.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 16240000,
+          "name": "협공: 파멸의 공세",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_024.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 16190000,
+          "name": "강화: 정령의 가호",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_019.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 16370000,
+          "name": "불길의 축복",
+          "category": "Stigma",
+          "level": 25,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_037.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 16250000,
+          "name": "소환: 고대의 정령",
+          "category": "Stigma",
+          "level": 25,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_025.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 16150000,
+          "name": "협공: 부식",
+          "category": "Stigma",
+          "level": 25,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_015.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 16360000,
+          "name": "카이시넬의 권능",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_036.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 16060000,
+          "name": "흡인",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_006.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 16080000,
+          "name": "공포의 절규",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_008.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 16220000,
+          "name": "저주의 구름",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_022.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 16230000,
+          "name": "마법 강탈",
+          "category": "Stigma",
+          "level": 0,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_023.png",
+          "acquired": false,
+          "equip": false
+        },
+        {
+          "id": 16260000,
+          "name": "마법 차단",
+          "category": "Stigma",
+          "level": 0,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_026.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 16700000,
+          "name": "강습 공포",
+          "category": "Stigma",
+          "level": 0,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_003.png",
+          "acquired": false,
+          "equip": false
+        },
+        {
+          "id": 16170000,
+          "name": "명령: 대역",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_017.png",
+          "acquired": true,
+          "equip": true
         }
       ],
       "stats": [
@@ -4433,7 +6194,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%ED%8E%9C%EC%9E%98"
       },
-      "updated_at": "2026-12-23T18:40:47+09:00"
+      "updated_at": "2026-12-23T19:05:24+09:00"
     },
     {
       "id": "almagel",
@@ -4784,6 +6545,358 @@
             "완벽 +8%"
           ],
           "skillEffects": []
+        }
+      ],
+      "skills": [
+        {
+          "id": 14020000,
+          "name": "저격",
+          "category": "Active",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_RA_SKILL_001.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 14340000,
+          "name": "속사",
+          "category": "Active",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_RA_SKILL_034.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 14130000,
+          "name": "올가미 화살",
+          "category": "Active",
+          "level": 12,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_RA_SKILL_013.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 14090000,
+          "name": "표적 화살",
+          "category": "Active",
+          "level": 16,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_RA_SKILL_031.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 14050000,
+          "name": "송곳 화살",
+          "category": "Active",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_RA_SKILL_005.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 14330000,
+          "name": "화살 난사",
+          "category": "Active",
+          "level": 14,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_RA_SKILL_033.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 14110000,
+          "name": "광풍 화살",
+          "category": "Active",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_RA_SKILL_011.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 14170000,
+          "name": "폭발의 덫",
+          "category": "Active",
+          "level": 5,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_RA_SKILL_017.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 14080000,
+          "name": "파열 화살",
+          "category": "Active",
+          "level": 16,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_RA_SKILL_008.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 14070000,
+          "name": "제압 화살",
+          "category": "Active",
+          "level": 16,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_RA_SKILL_007.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 14010000,
+          "name": "조준 화살",
+          "category": "Active",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_RA_SKILL_002.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 14260000,
+          "name": "충격 해제",
+          "category": "Active",
+          "level": 14,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_002.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 14710000,
+          "name": "경계의 눈",
+          "category": "Passive",
+          "level": 17,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_RA_SKILL_Passive_004.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 14720000,
+          "name": "집중 포화",
+          "category": "Passive",
+          "level": 14,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_RA_SKILL_Passive_003.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 14730000,
+          "name": "바람의 활력",
+          "category": "Passive",
+          "level": 15,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_RA_SKILL_Passive_006.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 14740000,
+          "name": "집중의 눈",
+          "category": "Passive",
+          "level": 34,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_RA_SKILL_Passive_001.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 14750000,
+          "name": "사냥꾼의 결의",
+          "category": "Passive",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_RA_SKILL_Passive_011.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 14760000,
+          "name": "저항의 결의",
+          "category": "Passive",
+          "level": 8,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_RA_SKILL_Passive_012.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 14770000,
+          "name": "속박의 눈",
+          "category": "Passive",
+          "level": 2,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_RA_SKILL_Passive_008.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 14780000,
+          "name": "근접 사격",
+          "category": "Passive",
+          "level": 14,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_RA_SKILL_Passive_013.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 14790000,
+          "name": "회생의 계약",
+          "category": "Passive",
+          "level": 13,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_Passive_009.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 14800000,
+          "name": "사냥꾼의 혼",
+          "category": "Passive",
+          "level": 19,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_RA_SKILL_Passive_007.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 14270000,
+          "name": "화살 폭풍",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_RA_SKILL_026.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 14310000,
+          "name": "바이젤의 권능",
+          "category": "Stigma",
+          "level": 25,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_RA_SKILL_022.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 14220000,
+          "name": "축복의 활",
+          "category": "Stigma",
+          "level": 25,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_RA_SKILL_030.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 14120000,
+          "name": "기습 차기",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_RA_SKILL_012.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 14180000,
+          "name": "결박의 덫",
+          "category": "Stigma",
+          "level": 0,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_RA_SKILL_018.png",
+          "acquired": false,
+          "equip": false
+        },
+        {
+          "id": 14150000,
+          "name": "환영 화살",
+          "category": "Stigma",
+          "level": 0,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_RA_SKILL_015.png",
+          "acquired": false,
+          "equip": false
+        },
+        {
+          "id": 14190000,
+          "name": "은신",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_RA_SKILL_019.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 14160000,
+          "name": "봉인 화살",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_RA_SKILL_016.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 14350000,
+          "name": "대자연의 숨결",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_RA_SKILL_035.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 14060000,
+          "name": "그리폰 화살",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_RA_SKILL_006.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 14360000,
+          "name": "폭발 화살",
+          "category": "Stigma",
+          "level": 25,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_RA_SKILL_023.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 14700000,
+          "name": "강습 강타",
+          "category": "Stigma",
+          "level": 0,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_003.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 14380000,
+          "name": "지원 사격",
+          "category": "Stigma",
+          "level": 25,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_RA_SKILL_038.png",
+          "acquired": true,
+          "equip": true
         }
       ],
       "stats": [
@@ -5311,7 +7424,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%95%8C%EB%A7%88%EA%B2%94"
       },
-      "updated_at": "2026-12-23T18:40:47+09:00"
+      "updated_at": "2026-12-23T19:05:24+09:00"
     },
     {
       "id": "burupen",
@@ -5654,6 +7767,358 @@
             "완벽 +8%"
           ],
           "skillEffects": []
+        }
+      ],
+      "skills": [
+        {
+          "id": 12010000,
+          "name": "맹렬한 일격",
+          "category": "Active",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_001.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 12040000,
+          "name": "연속 난타",
+          "category": "Active",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_006.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 12130000,
+          "name": "포획",
+          "category": "Active",
+          "level": 13,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_013.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 12100000,
+          "name": "방패 강타",
+          "category": "Active",
+          "level": 12,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_010.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 12240000,
+          "name": "심판",
+          "category": "Active",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_004.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 12340000,
+          "name": "섬광 난무",
+          "category": "Active",
+          "level": 9,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_027.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 12270000,
+          "name": "쇠약의 맹타",
+          "category": "Active",
+          "level": 13,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_025.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 12350000,
+          "name": "비호의 일격",
+          "category": "Active",
+          "level": 14,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_035.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 12430000,
+          "name": "방패 돌격",
+          "category": "Active",
+          "level": 6,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_015.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 12300000,
+          "name": "섬멸",
+          "category": "Active",
+          "level": 14,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_028.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 12090000,
+          "name": "징벌",
+          "category": "Active",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_009.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 12260000,
+          "name": "충격 해제",
+          "category": "Active",
+          "level": 12,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_002.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 12710000,
+          "name": "체력 강화",
+          "category": "Passive",
+          "level": 15,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_Passive_001.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 12720000,
+          "name": "비호의 방패",
+          "category": "Passive",
+          "level": 11,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_Passive_002.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 12730000,
+          "name": "단죄의 가호",
+          "category": "Passive",
+          "level": 16,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_Passive_003.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 12740000,
+          "name": "철벽 방어",
+          "category": "Passive",
+          "level": 16,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_Passive_004.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 12750000,
+          "name": "수호의 인장",
+          "category": "Passive",
+          "level": 10,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_Passive_005.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 12760000,
+          "name": "충격 적중",
+          "category": "Passive",
+          "level": 30,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_006.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 12770000,
+          "name": "모욕의 포효",
+          "category": "Passive",
+          "level": 24,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_Passive_007.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 12780000,
+          "name": "격앙",
+          "category": "Passive",
+          "level": 31,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_Passive_008.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 12790000,
+          "name": "생존 의지",
+          "category": "Passive",
+          "level": 7,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_009.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 12800000,
+          "name": "고통 차단",
+          "category": "Passive",
+          "level": 17,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_Passive_010.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 12310000,
+          "name": "주신의 징벌",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_029.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 12320000,
+          "name": "네자칸의 방패",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_030.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 12110000,
+          "name": "보호의 방패",
+          "category": "Stigma",
+          "level": 25,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_011.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 12120000,
+          "name": "도발",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_012.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 12200000,
+          "name": "균형의 갑옷",
+          "category": "Stigma",
+          "level": 0,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_013.png",
+          "acquired": false,
+          "equip": false
+        },
+        {
+          "id": 12190000,
+          "name": "이중 갑옷",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_018.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 12070000,
+          "name": "파멸의 방패",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_007.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 12230000,
+          "name": "고결의 갑주",
+          "category": "Stigma",
+          "level": 25,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_022.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 12410000,
+          "name": "처형의 검",
+          "category": "Stigma",
+          "level": 0,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_041.png",
+          "acquired": false,
+          "equip": false
+        },
+        {
+          "id": 12250000,
+          "name": "전우 보호",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_024.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 12220000,
+          "name": "나포",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_021.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 12700000,
+          "name": "강습 맹격",
+          "category": "Stigma",
+          "level": 0,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_003.png",
+          "acquired": false,
+          "equip": false
+        },
+        {
+          "id": 12450000,
+          "name": "전장의 깃발",
+          "category": "Stigma",
+          "level": 25,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_045.png",
+          "acquired": true,
+          "equip": true
         }
       ],
       "stats": [
@@ -6172,7 +8637,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EB%B6%80%EB%A3%A8%ED%8E%9C"
       },
-      "updated_at": "2026-12-23T18:40:47+09:00"
+      "updated_at": "2026-12-23T19:05:24+09:00"
     },
     {
       "id": "jangjjingjjing",
@@ -6521,6 +8986,358 @@
             "완벽 +8%"
           ],
           "skillEffects": []
+        }
+      ],
+      "skills": [
+        {
+          "id": 16010000,
+          "name": "냉기 충격",
+          "category": "Active",
+          "level": 16,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_001.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 16040000,
+          "name": "화염 전소",
+          "category": "Active",
+          "level": 16,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_004.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 16100000,
+          "name": "소환: 불의 정령",
+          "category": "Active",
+          "level": 16,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_010.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 16110000,
+          "name": "소환: 물의 정령",
+          "category": "Active",
+          "level": 16,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_011.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 16140000,
+          "name": "협공: 저주",
+          "category": "Active",
+          "level": 19,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_014.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 16340000,
+          "name": "연속 난사",
+          "category": "Active",
+          "level": 12,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_034.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 16130000,
+          "name": "소환: 땅의 정령",
+          "category": "Active",
+          "level": 12,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_013.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 16330000,
+          "name": "공간 지배",
+          "category": "Active",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_033.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 16120000,
+          "name": "소환: 바람의 정령",
+          "category": "Active",
+          "level": 12,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_012.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 16070000,
+          "name": "영혼의 절규",
+          "category": "Active",
+          "level": 11,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_007.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 16300000,
+          "name": "원소 융합",
+          "category": "Active",
+          "level": 22,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_030.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 16200000,
+          "name": "충격 해제",
+          "category": "Active",
+          "level": 16,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_002.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 16710000,
+          "name": "정령 타격",
+          "category": "Passive",
+          "level": 32,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_004.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 16720000,
+          "name": "정령 보호",
+          "category": "Passive",
+          "level": 14,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_002.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 16730000,
+          "name": "정령 강림",
+          "category": "Passive",
+          "level": 25,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_003.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 16740000,
+          "name": "침식",
+          "category": "Passive",
+          "level": 15,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_012.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 16750000,
+          "name": "정령 회생",
+          "category": "Passive",
+          "level": 16,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_011.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 16760000,
+          "name": "정신 집중",
+          "category": "Passive",
+          "level": 31,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_006.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 16800000,
+          "name": "연속 역류",
+          "category": "Passive",
+          "level": 15,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_013.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 16770000,
+          "name": "정령 교감",
+          "category": "Passive",
+          "level": 11,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_007.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 16790000,
+          "name": "회생의 계약",
+          "category": "Passive",
+          "level": 12,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_Passive_009.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 16780000,
+          "name": "원소 결집",
+          "category": "Passive",
+          "level": 23,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_008.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 16240000,
+          "name": "협공: 파멸의 공세",
+          "category": "Stigma",
+          "level": 25,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_024.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 16190000,
+          "name": "강화: 정령의 가호",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_019.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 16370000,
+          "name": "불길의 축복",
+          "category": "Stigma",
+          "level": 25,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_037.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 16250000,
+          "name": "소환: 고대의 정령",
+          "category": "Stigma",
+          "level": 25,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_025.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 16150000,
+          "name": "협공: 부식",
+          "category": "Stigma",
+          "level": 25,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_015.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 16360000,
+          "name": "카이시넬의 권능",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_036.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 16060000,
+          "name": "흡인",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_006.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 16080000,
+          "name": "공포의 절규",
+          "category": "Stigma",
+          "level": 0,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_008.png",
+          "acquired": false,
+          "equip": false
+        },
+        {
+          "id": 16220000,
+          "name": "저주의 구름",
+          "category": "Stigma",
+          "level": 5,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_022.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 16230000,
+          "name": "마법 강탈",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_023.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 16260000,
+          "name": "마법 차단",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_026.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 16700000,
+          "name": "강습 공포",
+          "category": "Stigma",
+          "level": 0,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_003.png",
+          "acquired": false,
+          "equip": false
+        },
+        {
+          "id": 16170000,
+          "name": "명령: 대역",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_017.png",
+          "acquired": true,
+          "equip": true
         }
       ],
       "stats": [
@@ -7048,7 +9865,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%9E%A5%EC%B0%A1%EC%B0%A1"
       },
-      "updated_at": "2026-12-23T18:40:47+09:00"
+      "updated_at": "2026-12-23T19:05:24+09:00"
     },
     {
       "id": "naksen",
@@ -7402,6 +10219,358 @@
             "완벽 +8%"
           ],
           "skillEffects": []
+        }
+      ],
+      "skills": [
+        {
+          "id": 18010000,
+          "name": "격파쇄",
+          "category": "Active",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_001.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 18040000,
+          "name": "백열격",
+          "category": "Active",
+          "level": 16,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_004.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 18090000,
+          "name": "돌진 격파",
+          "category": "Active",
+          "level": 12,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_009.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 18060000,
+          "name": "타격쇄",
+          "category": "Active",
+          "level": 12,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_006.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 18100000,
+          "name": "암격쇄",
+          "category": "Active",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_010.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 18300000,
+          "name": "질풍 난무",
+          "category": "Active",
+          "level": 7,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_030.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 18150000,
+          "name": "열파격",
+          "category": "Active",
+          "level": 8,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_015.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 18120000,
+          "name": "쾌유의 주문",
+          "category": "Active",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_013.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 18210000,
+          "name": "진동쇄",
+          "category": "Active",
+          "level": 12,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_021.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 18080000,
+          "name": "파동격",
+          "category": "Active",
+          "level": 13,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_008.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 18290000,
+          "name": "회전격",
+          "category": "Active",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_029.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 18200000,
+          "name": "충격 해제",
+          "category": "Active",
+          "level": 16,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_002.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 18710000,
+          "name": "생명의 축복",
+          "category": "Passive",
+          "level": 16,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_Passive_012.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 18720000,
+          "name": "십자 방어",
+          "category": "Passive",
+          "level": 14,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_Passive_002.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 18730000,
+          "name": "보호진",
+          "category": "Passive",
+          "level": 16,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_Passive_001.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 18740000,
+          "name": "고취의 주문",
+          "category": "Passive",
+          "level": 21,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_Passive_011.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 18750000,
+          "name": "공격 준비",
+          "category": "Passive",
+          "level": 29,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_005.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 18760000,
+          "name": "충격 적중",
+          "category": "Passive",
+          "level": 28,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_006.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 18770000,
+          "name": "격노의 주문",
+          "category": "Passive",
+          "level": 9,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_Passive_007.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 18780000,
+          "name": "대지의 약속",
+          "category": "Passive",
+          "level": 16,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_Passive_010.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 18790000,
+          "name": "생존 의지",
+          "category": "Passive",
+          "level": 15,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_009.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 18800000,
+          "name": "바람의 약속",
+          "category": "Passive",
+          "level": 35,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_Passive_008.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 18220000,
+          "name": "멸화",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_022.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 18190000,
+          "name": "불패의 진언",
+          "category": "Stigma",
+          "level": 25,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_019.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 18140000,
+          "name": "집중 방어",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_014.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 18160000,
+          "name": "폭풍의 주문",
+          "category": "Stigma",
+          "level": 25,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_026.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 18130000,
+          "name": "분쇄격",
+          "category": "Stigma",
+          "level": 0,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_043.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 18330000,
+          "name": "마르쿠탄의 분노",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_033.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 18240000,
+          "name": "차단의 권능",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_024.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 18230000,
+          "name": "결박의 낙인",
+          "category": "Stigma",
+          "level": 5,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_023.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 18170000,
+          "name": "쾌유의 손길",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_017.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 18250000,
+          "name": "질풍의 권능",
+          "category": "Stigma",
+          "level": 25,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_025.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 18420000,
+          "name": "수호의 축복",
+          "category": "Stigma",
+          "level": 25,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_042.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 18700000,
+          "name": "강습 충격",
+          "category": "Stigma",
+          "level": 0,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_003.png",
+          "acquired": false,
+          "equip": false
+        },
+        {
+          "id": 18440000,
+          "name": "결계의 주문",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_044.png",
+          "acquired": true,
+          "equip": true
         }
       ],
       "stats": [
@@ -7929,7 +11098,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EB%82%99%EC%84%BC"
       },
-      "updated_at": "2026-12-23T18:40:47+09:00"
+      "updated_at": "2026-12-23T19:05:24+09:00"
     },
     {
       "id": "amssirung",
@@ -8281,6 +11450,358 @@
             "완벽 +8%"
           ],
           "skillEffects": []
+        }
+      ],
+      "skills": [
+        {
+          "id": 17010000,
+          "name": "대지의 응보",
+          "category": "Active",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_001.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 17040000,
+          "name": "심판의 번개",
+          "category": "Active",
+          "level": 14,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_004.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 17080000,
+          "name": "약화의 낙인",
+          "category": "Active",
+          "level": 12,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_008.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 17150000,
+          "name": "신성한 기운",
+          "category": "Active",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_015.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 17070000,
+          "name": "고통의 연쇄",
+          "category": "Active",
+          "level": 13,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_007.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 17370000,
+          "name": "벼락 난사",
+          "category": "Active",
+          "level": 15,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_037.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 17090000,
+          "name": "재생의 빛",
+          "category": "Active",
+          "level": 16,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_009.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 17350000,
+          "name": "단죄",
+          "category": "Active",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_035.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 17100000,
+          "name": "치유의 빛",
+          "category": "Active",
+          "level": 14,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_010.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 17120000,
+          "name": "쾌유의 광휘",
+          "category": "Active",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_012.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 17060000,
+          "name": "벽력",
+          "category": "Active",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_006.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 17240000,
+          "name": "충격 해제",
+          "category": "Active",
+          "level": 14,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_002.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 17710000,
+          "name": "따뜻한 가호",
+          "category": "Passive",
+          "level": 15,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_Passive_001.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 17720000,
+          "name": "주신의 가호",
+          "category": "Passive",
+          "level": 2,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_Passive_002.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 17730000,
+          "name": "주신의 은총",
+          "category": "Passive",
+          "level": 30,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_Passive_012.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 17740000,
+          "name": "치유력 강화",
+          "category": "Passive",
+          "level": 18,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_Passive_003.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 17750000,
+          "name": "불사의 장막",
+          "category": "Passive",
+          "level": 14,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_Passive_011.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 17760000,
+          "name": "회복 차단",
+          "category": "Passive",
+          "level": 3,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_Passive_005.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 17770000,
+          "name": "집중의 기도",
+          "category": "Passive",
+          "level": 3,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_Passive_006.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 17780000,
+          "name": "대지의 은총",
+          "category": "Passive",
+          "level": 31,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_Passive_008.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 17790000,
+          "name": "생존 의지",
+          "category": "Passive",
+          "level": 11,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_009.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 17800000,
+          "name": "찬란한 가호",
+          "category": "Passive",
+          "level": 27,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_Passive_007.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 17280000,
+          "name": "권능 폭발",
+          "category": "Stigma",
+          "level": 0,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_027.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 17290000,
+          "name": "면죄",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_028.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 17160000,
+          "name": "생명의 권능",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_047.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 17430000,
+          "name": "증폭의 기도",
+          "category": "Stigma",
+          "level": 25,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_044.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 17390000,
+          "name": "소환 부활",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_039.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 17400000,
+          "name": "대지의 징벌",
+          "category": "Stigma",
+          "level": 25,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_040.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 17270000,
+          "name": "구원",
+          "category": "Stigma",
+          "level": 25,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_026.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 17190000,
+          "name": "속박",
+          "category": "Stigma",
+          "level": 0,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_019.png",
+          "acquired": false,
+          "equip": false
+        },
+        {
+          "id": 17410000,
+          "name": "보호의 빛",
+          "category": "Stigma",
+          "level": 25,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_041.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 17420000,
+          "name": "유스티엘의 권능",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_042.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 17300000,
+          "name": "파멸의 목소리",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_029.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 17700000,
+          "name": "강습 낙인",
+          "category": "Stigma",
+          "level": 0,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_003.png",
+          "acquired": false,
+          "equip": false
+        },
+        {
+          "id": 17440000,
+          "name": "고결한 기운",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_046.png",
+          "acquired": true,
+          "equip": true
         }
       ],
       "stats": [
@@ -8799,7 +12320,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%95%94%EC%94%A8%EB%A3%BD"
       },
-      "updated_at": "2026-12-23T18:40:47+09:00"
+      "updated_at": "2026-12-23T19:05:24+09:00"
     },
     {
       "id": "cheolhak",
@@ -9154,6 +12675,358 @@
             "완벽 +8%"
           ],
           "skillEffects": []
+        }
+      ],
+      "skills": [
+        {
+          "id": 11020000,
+          "name": "예리한 일격",
+          "category": "Active",
+          "level": 16,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_002.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11010000,
+          "name": "절단의 맹타",
+          "category": "Active",
+          "level": 21,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_001.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11190000,
+          "name": "도약 찍기",
+          "category": "Active",
+          "level": 17,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_019.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11290000,
+          "name": "유린의 검",
+          "category": "Active",
+          "level": 13,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_028.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11170000,
+          "name": "내려찍기",
+          "category": "Active",
+          "level": 23,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_017.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11280000,
+          "name": "검기 난무",
+          "category": "Active",
+          "level": 12,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_034.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11200000,
+          "name": "발목 베기",
+          "category": "Active",
+          "level": 13,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_020.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11050000,
+          "name": "분쇄 파동",
+          "category": "Active",
+          "level": 17,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_005.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11360000,
+          "name": "돌진 일격",
+          "category": "Active",
+          "level": 15,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_036.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11300000,
+          "name": "공중 결박",
+          "category": "Active",
+          "level": 8,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_015.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11100000,
+          "name": "파멸의 맹타",
+          "category": "Active",
+          "level": 22,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_010.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11260000,
+          "name": "충격 해제",
+          "category": "Active",
+          "level": 17,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_002.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 11710000,
+          "name": "생존 자세",
+          "category": "Passive",
+          "level": 16,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_001.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 11720000,
+          "name": "보호의 갑옷",
+          "category": "Passive",
+          "level": 13,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_002.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 11730000,
+          "name": "피의 흡수",
+          "category": "Passive",
+          "level": 15,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_003.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 11740000,
+          "name": "약점 파악",
+          "category": "Passive",
+          "level": 19,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_004.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 11750000,
+          "name": "공격 준비",
+          "category": "Passive",
+          "level": 27,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_005.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 11760000,
+          "name": "충격 적중",
+          "category": "Passive",
+          "level": 21,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_006.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 11770000,
+          "name": "파괴 충동",
+          "category": "Passive",
+          "level": 12,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_007.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 11780000,
+          "name": "노련한 반격",
+          "category": "Passive",
+          "level": 30,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_008.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 11790000,
+          "name": "생존 의지",
+          "category": "Passive",
+          "level": 10,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_009.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 11800000,
+          "name": "살기 파열",
+          "category": "Passive",
+          "level": 29,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_010.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 11240000,
+          "name": "분노의 파동",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_007.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 11400000,
+          "name": "돌격 자세",
+          "category": "Stigma",
+          "level": 25,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_024.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11250000,
+          "name": "지켈의 축복",
+          "category": "Stigma",
+          "level": 25,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_040.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11110000,
+          "name": "집중 막기",
+          "category": "Stigma",
+          "level": 25,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_011.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11130000,
+          "name": "균형의 갑옷",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_013.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 11080000,
+          "name": "칼날 날리기",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_008.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 11380000,
+          "name": "근성",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_038.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 11340000,
+          "name": "흡혈의 검",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_034.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11390000,
+          "name": "격노 폭발",
+          "category": "Stigma",
+          "level": 23,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_039.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11410000,
+          "name": "파동의 갑주",
+          "category": "Stigma",
+          "level": 25,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_041.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 11430000,
+          "name": "강제 결박",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_043.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 11700000,
+          "name": "강습 일격",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_003.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 11450000,
+          "name": "분쇄 돌진",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_045.png",
+          "acquired": true,
+          "equip": false
         }
       ],
       "stats": [
@@ -9681,7 +13554,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=1006/%EC%B2%A0%ED%95%99"
       },
-      "updated_at": "2026-12-23T18:40:47+09:00"
+      "updated_at": "2026-12-23T19:05:24+09:00"
     },
     {
       "id": "kkokkoming",
@@ -10046,6 +13919,358 @@
             "완벽 +8%"
           ],
           "skillEffects": []
+        }
+      ],
+      "skills": [
+        {
+          "id": 17010000,
+          "name": "대지의 응보",
+          "category": "Active",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_001.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 17040000,
+          "name": "심판의 번개",
+          "category": "Active",
+          "level": 17,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_004.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 17080000,
+          "name": "약화의 낙인",
+          "category": "Active",
+          "level": 14,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_008.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 17150000,
+          "name": "신성한 기운",
+          "category": "Active",
+          "level": 19,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_015.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 17070000,
+          "name": "고통의 연쇄",
+          "category": "Active",
+          "level": 14,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_007.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 17370000,
+          "name": "벼락 난사",
+          "category": "Active",
+          "level": 9,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_037.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 17090000,
+          "name": "재생의 빛",
+          "category": "Active",
+          "level": 15,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_009.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 17350000,
+          "name": "단죄",
+          "category": "Active",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_035.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 17100000,
+          "name": "치유의 빛",
+          "category": "Active",
+          "level": 17,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_010.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 17120000,
+          "name": "쾌유의 광휘",
+          "category": "Active",
+          "level": 19,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_012.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 17060000,
+          "name": "벽력",
+          "category": "Active",
+          "level": 19,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_006.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 17240000,
+          "name": "충격 해제",
+          "category": "Active",
+          "level": 14,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_002.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 17710000,
+          "name": "따뜻한 가호",
+          "category": "Passive",
+          "level": 17,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_Passive_001.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 17720000,
+          "name": "주신의 가호",
+          "category": "Passive",
+          "level": 17,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_Passive_002.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 17730000,
+          "name": "주신의 은총",
+          "category": "Passive",
+          "level": 29,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_Passive_012.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 17740000,
+          "name": "치유력 강화",
+          "category": "Passive",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_Passive_003.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 17750000,
+          "name": "불사의 장막",
+          "category": "Passive",
+          "level": 18,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_Passive_011.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 17760000,
+          "name": "회복 차단",
+          "category": "Passive",
+          "level": 9,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_Passive_005.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 17770000,
+          "name": "집중의 기도",
+          "category": "Passive",
+          "level": 17,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_Passive_006.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 17780000,
+          "name": "대지의 은총",
+          "category": "Passive",
+          "level": 31,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_Passive_008.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 17790000,
+          "name": "생존 의지",
+          "category": "Passive",
+          "level": 12,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_009.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 17800000,
+          "name": "찬란한 가호",
+          "category": "Passive",
+          "level": 18,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_Passive_007.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 17280000,
+          "name": "권능 폭발",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_027.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 17290000,
+          "name": "면죄",
+          "category": "Stigma",
+          "level": 23,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_028.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 17160000,
+          "name": "생명의 권능",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_047.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 17430000,
+          "name": "증폭의 기도",
+          "category": "Stigma",
+          "level": 25,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_044.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 17390000,
+          "name": "소환 부활",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_039.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 17400000,
+          "name": "대지의 징벌",
+          "category": "Stigma",
+          "level": 25,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_040.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 17270000,
+          "name": "구원",
+          "category": "Stigma",
+          "level": 25,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_026.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 17190000,
+          "name": "속박",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_019.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 17410000,
+          "name": "보호의 빛",
+          "category": "Stigma",
+          "level": 25,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_041.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 17420000,
+          "name": "유스티엘의 권능",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_042.png",
+          "acquired": true,
+          "equip": true
+        },
+        {
+          "id": 17300000,
+          "name": "파멸의 목소리",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_029.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 17700000,
+          "name": "강습 낙인",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_003.png",
+          "acquired": true,
+          "equip": false
+        },
+        {
+          "id": 17440000,
+          "name": "고결한 기운",
+          "category": "Stigma",
+          "level": 20,
+          "need_level": 1,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_046.png",
+          "acquired": true,
+          "equip": true
         }
       ],
       "stats": [
@@ -10573,7 +14798,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=1006/%EA%BC%AC%EA%BC%AC%EB%B0%8D"
       },
-      "updated_at": "2026-12-23T18:40:47+09:00"
+      "updated_at": "2026-12-23T19:05:24+09:00"
     }
   ]
 }

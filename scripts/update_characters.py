@@ -335,6 +335,36 @@ def trim_item_detail(d: dict, equip_row: dict) -> dict:
     return detail
 
 
+SKILL_CATEGORY_LABELS = {"Active": "액티브", "Passive": "패시브", "Stigma": "스티그마"}
+
+
+def normalize_skills(equip: dict):
+    """공식 /api/character/equipment 응답의 skill.skillList 를 화면용으로 정리한다.
+
+    카테고리는 Active / Passive / Dp 이며, 공식 페이지 표기대로 Dp 를 Stigma(스티그마)로 정규화한다.
+    공식 응답에는 스킬 설명이 없어 id·이름·분류·레벨·필요 레벨·아이콘·습득/장착 여부만 저장한다.
+    """
+    raw = ((equip.get("skill") or {}).get("skillList") or [])
+    out = []
+    for s in raw:
+        cat = s.get("category") or ""
+        if cat == "Dp":
+            cat = "Stigma"
+        if cat not in SKILL_CATEGORY_LABELS:
+            cat = "Active"
+        out.append({
+            "id": s.get("id"),
+            "name": s.get("name"),
+            "category": cat,
+            "level": s.get("skillLevel") or 0,
+            "need_level": s.get("needLevel") or 0,
+            "icon": s.get("icon"),
+            "acquired": bool(s.get("acquired")),
+            "equip": bool(s.get("equip") == 1),
+        })
+    return out
+
+
 def fetch_daevanion_detail(cid: str, server_id: int, board_id):
     """데바니온 보드 1개의 공식 상세(/api/character/daevanion/detail)를 조회한다.
 
@@ -523,6 +553,9 @@ def build_character(cfg, prev, snapshot, now=None):
     character_id = hit["characterId"]
     cid = urllib.parse.unquote(character_id)
     info, equip = fetch_official(character_id, server_id)
+    skills = normalize_skills(equip)
+    if not skills and prev and prev.get("skills"):
+        skills = prev["skills"]
     profile = info.get("profile") or {}
     stat_list = (info.get("stat") or {}).get("statList") or []
     title_info = info.get("title") or {}
@@ -701,6 +734,7 @@ def build_character(cfg, prev, snapshot, now=None):
             if pet
             else None,
             "daevanion": daevanion_details,
+            "skills": skills,
             "stats": main_stats,
             "god_stats": god_stats,
             "gear": gear,
@@ -772,7 +806,7 @@ def main():
     servers_title = " · ".join(s["name"] for s in SERVERS)
     doc = {
         "meta": {
-            "schema": 5,
+            "schema": 6,
             "title": f"{servers_title} · 내 캐릭터 정보",
             "server": servers_title,
             "servers": server_summary,
@@ -789,6 +823,7 @@ def main():
                 "아툴 PVP 점수·딜 스탯 육각형·전투력 랭킹 퍼센트는 아툴 페이지에서 직접 확인한 2026-12-23 스냅샷(data/atool_snapshot.json)입니다.",
                 "장비별 상세(기본 옵션·영혼 각인/조율·마석·신석·세트 효과)는 공식 /api/character/equipment/item 응답을 추려 assets/equipment/<id>.json 에 캐릭터별로 저장하며, 페이지에서 장비·아르카나에 마우스를 올리거나 클릭할 때 표시합니다.",
                 "데바니온 보드별 적용 스탯·스킬 효과는 공식 /api/character/daevanion/detail 응답을 추려 data/characters.json 의 daevanion 에 저장합니다. 날개는 공식 /api/character/equipment 의 petwing(wing·wingSkin) 정보만 제공됩니다.",
+                "스킬(액티브·패시브·스티그마)은 공식 /api/character/equipment 응답의 skill.skillList(Dp 카테고리는 Stigma로 정규화)에서 수집해 data/characters.json 의 skills 에 저장합니다. 공식 응답에는 스킬 설명이 없어 이름·레벨·분류·아이콘만 표시합니다.",
             ],
         },
         "characters": characters,
