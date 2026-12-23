@@ -22,14 +22,21 @@
     f.style.width = w + "px";
     f.style.height = "1200px";
     document.getElementById("wrap").appendChild(f);
-    f.addEventListener("load", function () {
+    var tries = 0;
+    function fit() {
       try {
         var d = f.contentDocument;
-        var H = Math.max(d.documentElement.scrollHeight, d.body.scrollHeight);
-        f.style.height = H + "px";
-        document.title = "preview harness w=" + w + " h=" + H;
+        if (d && d.documentElement) {
+          var H = Math.max(d.documentElement.scrollHeight, d.body ? d.body.scrollHeight : 0);
+          if (H > 0) {
+            f.style.height = H + "px";
+            document.title = "preview harness w=" + w + " h=" + H;
+          }
+        }
       } catch (e) {}
-    });
+      if (++tries < 30) setTimeout(fit, 500);
+    }
+    f.addEventListener("load", function () { tries = 0; setTimeout(fit, 300); });
   })();
 </script>
 </body>
