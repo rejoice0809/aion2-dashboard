@@ -1273,9 +1273,7 @@
 
   function scheduleHideHoverTip() {
     clearTimeout(STATE.hoverHideTimer);
-    STATE.hoverHideTimer = setTimeout(function () {
-      if (!STATE.hoverInTip) hideHoverTip();
-    }, 220);
+    STATE.hoverHideTimer = setTimeout(hideHoverTip, 220);
   }
 
   function showHoverTip(el, x, y) {
@@ -1503,11 +1501,6 @@
     if (e.pointerType && e.pointerType !== "mouse") return;
     if (window.matchMedia && !window.matchMedia("(hover: hover)").matches) return;
     if (!e.target || !e.target.closest) return;
-    if (STATE.hoverEl && pointInHoverTip(e.clientX, e.clientY)) {
-      STATE.hoverInTip = true;
-      clearTimeout(STATE.hoverHideTimer);
-      return;
-    }
     var el = e.target.closest("[data-hover-kind]");
     if (!el || !STATE.modalId || $("item-overlay").classList.contains("open")) return;
     clearTimeout(STATE.hoverHideTimer);
@@ -1538,18 +1531,7 @@
     if (!STATE.hoverEl || (e.pointerType && e.pointerType !== "mouse")) return;
     var tip = $("hover-tip");
     if (!tip || !tip.classList.contains("show")) return;
-    if (pointInHoverTip(e.clientX, e.clientY)) {
-      STATE.hoverInTip = true;
-      clearTimeout(STATE.hoverHideTimer);
-      return;
-    }
     var el = e.target && e.target.closest ? e.target.closest("[data-hover-kind]") : null;
-    if (STATE.hoverInTip) {
-      STATE.hoverInTip = false;
-      if (el && STATE.modalId) showHoverTip(el, e.clientX, e.clientY);
-      else hideHoverTip();
-      return;
-    }
     if (el === STATE.hoverEl) {
       STATE.hoverX = e.clientX;
       STATE.hoverY = e.clientY;
@@ -1561,8 +1543,9 @@
     if (!STATE.hoverEl) return;
     var tip = $("hover-tip");
     if (!tip || !tip.classList.contains("show")) return;
-    if (!pointInHoverTip(e.clientX, e.clientY)) return;
-    // pointer-events:none 툴팁이 클릭/호버를 가로채지 않도록, 툴팁 영역 위 휠만 직접 스크롤한다.
+    var el = e.target && e.target.closest ? e.target.closest("[data-hover-kind]") : null;
+    if (!pointInHoverTip(e.clientX, e.clientY) && el !== STATE.hoverEl) return;
+    // pointer-events:none 툴팁이 클릭/호버를 가로채지 않도록, 툴팁/호버 대상 위 휠로 툴팁 내용을 스크롤한다.
     tip.scrollTop += e.deltaY;
     e.preventDefault();
   }, { passive: false });
