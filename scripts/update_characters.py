@@ -267,13 +267,16 @@ def build_character(cfg, prev, snapshot):
 
     main_stats, god_stats = [], []
     for s in stat_list:
+        st = s.get("type")
+        if st == "ItemLevel":
+            continue
         row = {
             "name": s.get("name"),
-            "type": s.get("type"),
+            "type": st,
             "value": s.get("value"),
             "effects": s.get("statSecondList") or [],
         }
-        (main_stats if s.get("type") in ("STR", "DEX", "INT", "CON", "AGI", "WIS") else god_stats).append(row)
+        (main_stats if st in ("STR", "DEX", "INT", "CON", "AGI", "WIS") else god_stats).append(row)
 
     gear, arcana = [], []
     for e in ((equip.get("equipment") or {}).get("equipmentList") or []):

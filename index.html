@@ -362,7 +362,7 @@
     </div>
     <div style="margin-top:8px">
       아이온2 공식 API는 다른 도메인 브라우저에서의 직접 호출(CORS)을 허용하지 않아,
-      GitHub Actions가 <b>30분마다</b> 서버측에서 최신 정보를 조회해 <code>data/characters.json</code>을 자동 갱신합니다.
+      GitHub Actions(<code>.github/workflows/update-characters.yml</code>, 30분 주기)가 서버측에서 최신 정보를 조회해 <code>data/characters.json</code>을 자동 갱신합니다.
       <b>🔄 실시간 새로고침</b>을 누르면 가장 최근에 갱신된 데이터를 즉시 다시 불러옵니다.
       아툴 PVP 점수·랭킹 퍼센트는 아툴 페이지에서만 계산되는 값으로 2026-12-23 확인 스냅샷입니다.
     </div>

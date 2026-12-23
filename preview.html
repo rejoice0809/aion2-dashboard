@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>preview harness (temporary)</title>
+<style>
+  html,body{margin:0;padding:0;background:#20242c}
+  #wrap{padding:0}
+  iframe{border:0;display:block;background:#0d1117;margin:0 auto}
+</style>
+</head>
+<body>
+<div id="wrap"></div>
+<script>
+  (function () {
+    var q = new URLSearchParams(location.search);
+    var w = parseInt(q.get("w") || "390", 10);
+    var f = document.createElement("iframe");
+    f.id = "preview-frame";
+    f.src = "/index.html?preview=" + w;
+    f.style.width = w + "px";
+    f.style.height = "1200px";
+    document.getElementById("wrap").appendChild(f);
+    f.addEventListener("load", function () {
+      try {
+        var d = f.contentDocument;
+        var H = Math.max(d.documentElement.scrollHeight, d.body.scrollHeight);
+        f.style.height = H + "px";
+        document.title = "preview harness w=" + w + " h=" + H;
+      } catch (e) {}
+    });
+  })();
+</script>
+</body>
+</html>
