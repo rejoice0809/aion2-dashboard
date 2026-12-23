@@ -48,7 +48,7 @@ UA = (
 
 # 화면 표시 순서 = 이 순서
 CHARACTERS = [
-    {"id": "jjinga", "name": "찡아"},
+    {"id": "jinga", "name": "징아"},
     {"id": "haenari", "name": "해나리"},
     {"id": "jeongdanbi", "name": "정단비"},
     {"id": "kkaseu", "name": "까스활명수"},

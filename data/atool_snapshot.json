@@ -148,19 +148,5 @@
       "hexagon": { "공격력": 7107, "피증": 83.8, "무피증": 52.0, "전후피증": 4.0, "전속": 64.9, "강타": 24.9 }
     }
   },
-  "not_found": {
-    "찡아": {
-      "note": "아이온2 공식 캐릭터 검색에서 '트리니엘' 서버에 '찡아' 정확 일치 캐릭터가 없습니다. (같은 서버에 유사 닉네임 '찡찡아'만 검색됨)",
-      "similar": {
-        "name": "찡찡아",
-        "job": "검성",
-        "race": "마족",
-        "level": 45,
-        "combat_power": 179280,
-        "server": "트리니엘",
-        "official_url": "https://aion2.plaync.com/ko-kr/characters/2003/4TM83IsO3cfwogMtf1vDH1sRJIxjaguEnBzxNUNUCts%3D",
-        "atool_url": "https://www.aion2tool.com/char/serverid=2003/%EC%B0%A1%EC%B0%A1%EC%95%84"
-      }
-    }
-  }
+  "not_found": {}
 }
