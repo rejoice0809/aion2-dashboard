@@ -348,6 +348,69 @@
   .pw .pn{font-size:13px;font-weight:800;color:var(--text)}
   .pw .ps{font-size:11px;color:var(--purple-light);font-weight:700}
   .m-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;font-size:12px;color:var(--muted);border-top:1px solid var(--border-soft);padding-top:14px}
+  /* ---------- hover tooltip ---------- */
+  .hover-tip{
+    position:fixed;left:0;top:0;z-index:85;display:none;pointer-events:auto;
+    width:min(390px,calc(100vw - 24px));max-height:min(72vh,600px);overflow-y:auto;overscroll-behavior:contain;
+    background:linear-gradient(180deg,rgba(23,29,41,.98),rgba(12,16,23,.98));
+    border:1px solid color-mix(in srgb,var(--gc,#a78bfa) 55%,rgba(255,255,255,.14));border-radius:14px;
+    padding:11px 13px 12px;color:var(--text);font-size:12px;line-height:1.45;
+    box-shadow:0 24px 70px rgba(0,0,0,.78),0 0 0 1px rgba(255,255,255,.035) inset;
+    backdrop-filter:blur(14px);font-variant-numeric:tabular-nums;
+  }
+  .hover-tip.show{display:block}
+  .hover-tip::-webkit-scrollbar{width:7px}
+  .hover-tip::-webkit-scrollbar-thumb{background:rgba(167,139,250,.35);border-radius:99px}
+  .ht-head{display:flex;gap:10px;align-items:flex-start;padding-bottom:8px;border-bottom:1px solid var(--border-soft)}
+  .ht-icon{width:44px;height:44px;border-radius:10px;object-fit:cover;background:#05070b;flex:0 0 auto;
+    border:1.5px solid color-mix(in srgb,var(--gc,#a78bfa) 70%,transparent);box-shadow:0 0 14px color-mix(in srgb,var(--gc,#a78bfa) 24%,transparent)}
+  .ht-title{min-width:0;flex:1}
+  .ht-name{margin:0;font-size:14.5px;font-weight:900;line-height:1.3;letter-spacing:-.01em;color:var(--gc,#fff);word-break:keep-all}
+  .ht-badges{display:flex;gap:5px;flex-wrap:wrap;margin-top:4px}
+  .ht-badge{font-size:10.5px;font-weight:800;padding:2px 6px;border-radius:999px;border:1px solid var(--border-soft);background:rgba(13,17,23,.65);color:var(--text);white-space:nowrap}
+  .ht-badge.grade{color:var(--gc,#fff);border-color:color-mix(in srgb,var(--gc,#a78bfa) 60%,transparent);background:color-mix(in srgb,var(--gc,#a78bfa) 14%,rgba(13,17,23,.65))}
+  .ht-badge.enchant{color:#fde68a;border-color:rgba(251,191,36,.45);background:rgba(120,53,15,.3)}
+  .ht-sub{font-size:11px;color:var(--muted);font-weight:700;margin-top:3px}
+  .ht-section{margin-top:9px}
+  .ht-section h6{margin:0 0 5px;font-size:11px;font-weight:800;color:var(--purple-light);letter-spacing:.02em;display:flex;align-items:center;justify-content:space-between;gap:6px}
+  .ht-section h6 small{font-size:10.5px;font-weight:700;color:var(--muted);letter-spacing:0}
+  .ht-rows{display:flex;flex-direction:column;gap:3px}
+  .ht-row{display:flex;justify-content:space-between;gap:10px;font-size:11.8px;line-height:1.42;color:var(--text)}
+  .ht-row .k{color:var(--muted);font-weight:600;min-width:0}
+  .ht-row .v{font-weight:800;color:var(--bright);text-align:right;white-space:nowrap}
+  .ht-row .v em{font-style:normal;color:#c4b5fd;font-weight:700;font-size:10.5px;margin-left:2px}
+  .ht-row.surpass .k,.ht-row.surpass .v{color:#c4b5fd}
+  .ht-row.added .k{color:#c084fc}
+  .ht-tag{display:inline-block;font-size:9.5px;font-weight:800;color:#c084fc;border:1px solid rgba(192,132,252,.45);background:rgba(88,28,135,.28);border-radius:5px;padding:0 4px;margin-left:4px;vertical-align:1px}
+  .ht-tag.surpass{color:#c4b5fd;border-color:rgba(196,181,253,.45);background:rgba(59,130,246,.16)}
+  .ht-chips{display:flex;flex-wrap:wrap;gap:4px}
+  .ht-chip{font-size:10.5px;font-weight:700;border:1px solid var(--border-soft);border-radius:0;padding:2px 6px;background:rgba(13,17,23,.58);color:var(--text);white-space:nowrap}
+  .ht-chip b{font-weight:800;color:var(--gc,#c4b5fd)}
+  .ht-chip .hv{color:var(--bright)}
+  .ht-stone{margin-top:5px;padding:6px 7px;border:1px solid var(--border-soft);border-radius:8px;background:rgba(13,17,23,.58)}
+  .ht-stone:first-child{margin-top:0}
+  .ht-stone .sn{font-weight:800;font-size:11.5px;color:var(--gc,#e6edf3)}
+  .ht-stone .sg{font-size:9.5px;font-weight:800;border:1px solid currentColor;border-radius:5px;padding:0 4px;margin-left:4px;opacity:.9}
+  .ht-stone .desc{font-size:10.8px;color:var(--muted);line-height:1.5;white-space:pre-line;margin-top:2px}
+  .ht-bonus{font-size:10.8px;line-height:1.45;color:var(--muted);padding:2px 0}
+  .ht-bonus.on{color:var(--text)}
+  .ht-bonus b{color:var(--purple-light);font-weight:800;margin-right:4px}
+  .ht-effects{margin:0;padding-left:14px;color:var(--text);font-size:11.5px;line-height:1.48}
+  .ht-effects li{margin:2px 0}
+  .ht-effects.skills li{color:#fde68a}
+  .ht-note{font-size:10.8px;color:var(--muted);line-height:1.5;background:rgba(13,17,23,.55);border:1px dashed var(--border-soft);border-radius:8px;padding:6px 8px}
+  .ht-empty{font-size:11px;color:var(--muted);padding:2px 0}
+  .ht-progress{height:5px;border-radius:99px;background:rgba(255,255,255,.08);overflow:hidden;margin:5px 0 7px}
+  .ht-progress i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#60a5fa,var(--accent))}
+  .ht-god-value{font-size:12px;font-weight:800;color:var(--bright);margin-top:5px}
+  .ht-god-value small{font-size:10.5px;color:var(--muted);font-weight:700;margin-left:4px}
+  [data-hover-kind]{cursor:help}
+  .pw[data-hover-kind]{transition:border-color .15s ease,background .15s ease}
+  .pw[data-hover-kind]:hover{border-color:rgba(167,139,250,.65);background:rgba(167,139,250,.1)}
+  .god-chip[data-hover-kind]{cursor:help;transition:border-color .15s ease,background .15s ease}
+  .god-chip[data-hover-kind]:hover{border-color:rgba(167,139,250,.65);background:rgba(167,139,250,.12)}
+  .dae-row[data-hover-kind]{padding:3px 4px;margin:0 -4px;border-radius:8px;border:1px solid transparent;transition:border-color .15s ease,background .15s ease;width:calc(100% + 8px)}
+  .dae-row[data-hover-kind]:hover{border-color:rgba(167,139,250,.55);background:rgba(167,139,250,.09)}
   /* ---------- toast ---------- */
   .toast{
     position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);z-index:90;
@@ -443,7 +506,8 @@
       GitHub Actions(<code>.github/workflows/update-characters.yml</code>, 30분 주기)가 서버측에서 최신 정보를 조회해 <code>data/characters.json</code>을 자동 갱신합니다.
       <b>🔄 실시간 새로고침</b>을 누르면 가장 최근에 갱신된 데이터를 즉시 다시 불러옵니다.
       아툴 PVP 점수·랭킹 퍼센트는 아툴 페이지에서만 계산되는 값으로 2026-12-23 확인 스냅샷입니다.
-      장비 상세(마석·영혼 각인/조율·신석·세트)는 공식 장비 상세 API 응답을 캐릭터별 <code>assets/equipment/&lt;id&gt;.json</code>으로 저장해 두고, 상세 모달에서 부위를 누를 때 불러옵니다.
+      장비 상세(마석·영혼 각인/조율·신석·세트)는 공식 장비 상세 API 응답을 캐릭터별 <code>assets/equipment/&lt;id&gt;.json</code>으로 저장해 두고, 상세 모달을 열면 미리 불러와 장비·아르카나에 마우스를 올리면 즉시 표시합니다.
+      날개·데바니온(정의·자유 등 신의 스탯과 보드별 적용 효과)도 마우스를 올려 확인할 수 있습니다.
     </div>
   </footer>
 </main>
@@ -454,13 +518,18 @@
 <div class="item-overlay" id="item-overlay" aria-hidden="true">
   <div class="item-panel" role="dialog" aria-modal="true" aria-labelledby="item-title" id="item-panel"></div>
 </div>
+<div class="hover-tip" id="hover-tip" role="tooltip" aria-hidden="true"></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
 (function () {
   "use strict";
 
-  var STATE = { data: null, server: "all", job: "all", sort: "default", modalId: null, itemCharId: null, itemSlot: null, detailCache: {} };
+  var STATE = {
+    data: null, server: "all", job: "all", sort: "default", modalId: null,
+    itemCharId: null, itemSlot: null, detailCache: {}, detailPromises: {},
+    hoverEl: null, hoverX: 0, hoverY: 0, hoverHideTimer: null, hoverInTip: false
+  };
 
   var GRADE_COLORS = {
     Common: "#e6e6e6", Rare: "#52b35c", Legend: "#3d94d8",
@@ -821,7 +890,9 @@
             }).join("") +
           '</div>' +
           ((c.god_stats || []).length ?
-            '<div class="god-stats" style="margin-top:8px">' + c.god_stats.map(function (s) { return '<span class="god-chip">' + esc(s.name) + '<b>' + num(s.value) + '</b></span>'; }).join("") + '</div>' : '') +
+            '<div class="god-stats" style="margin-top:8px">' + c.god_stats.map(function (s, si) {
+              return '<span class="god-chip" data-hover-kind="godstat" data-god-index="' + si + '">' + esc(s.name) + '<b>' + num(s.value) + '</b></span>';
+            }).join("") + '</div>' : '') +
         '</section>';
     }
 
@@ -831,7 +902,7 @@
         '<section>' +
           '<h4 class="sec-title">날개 · 펫</h4>' +
           '<div class="petwing">' +
-            (c.wing ? '<div class="pw">' + (c.wing.icon ? '<img src="' + esc(c.wing.icon) + '" alt="">' : '') + '<div><div class="pl">날개</div><div class="pn">' + esc(c.wing.name) + '</div><div class="ps">' + esc(c.wing.grade) + (c.wing.enchant ? ' · +' + esc(c.wing.enchant) : '') + '</div></div></div>' : '') +
+            (c.wing ? '<div class="pw" data-hover-kind="wing">' + (c.wing.icon ? '<img src="' + esc(c.wing.icon) + '" alt="">' : '') + '<div><div class="pl">날개</div><div class="pn">' + esc(c.wing.name) + '</div><div class="ps">' + esc(c.wing.grade) + (c.wing.enchant ? ' · +' + esc(c.wing.enchant) : '') + '</div></div></div>' : '') +
             (c.pet ? '<div class="pw">' + (c.pet.icon ? '<img src="' + esc(c.pet.icon) + '" alt="">' : '') + '<div><div class="pl">펫</div><div class="pn">' + esc(c.pet.name) + '</div><div class="ps">Lv.' + esc(c.pet.level) + '</div></div></div>' : '') +
           '</div>' +
         '</section>';
@@ -849,16 +920,16 @@
               var inner = (g.icon ? '<img src="' + esc(g.icon) + '" alt="" loading="lazy">' : '') +
                 '<div class="gi"><div class="gs">' + esc(g.slot) + ' · ' + esc(g.grade) + '</div><div class="gn" title="' + esc(g.name) + '">' + esc(g.name) + '</div></div>' +
                 '<div class="gl">' + esc(lab) + '</div>';
-              if (!hasDetail) return '<div class="gear-item">' + inner + '</div>';
-              return '<button class="gear-item" type="button" data-item-slot="' + esc(g.slot_code) + '" aria-label="' + esc(g.slot + ' ' + g.name + ' 상세 보기') + '">' + inner + '<span class="gchev" aria-hidden="true">›</span></button>';
+              if (!hasDetail) return '<div class="gear-item" data-hover-kind="gear" data-item-slot="' + esc(g.slot_code) + '">' + inner + '</div>';
+              return '<button class="gear-item" type="button" data-hover-kind="gear" data-item-slot="' + esc(g.slot_code) + '" aria-label="' + esc(g.slot + ' ' + g.name + ' 상세 보기') + '">' + inner + '<span class="gchev" aria-hidden="true">›</span></button>';
             }).join("") +
           '</div>' +
           ((c.arcana || []).length ?
             '<h4 class="sec-title" style="margin-top:14px">아르카나 <small>' + c.arcana.length + '개' + (hasDetail ? ' · 눌러서 상세' : '') + '</small></h4>' +
             '<div class="arcana-row">' + c.arcana.map(function (a) {
               var achip = (a.icon ? '<img src="' + esc(a.icon) + '" alt="" loading="lazy">' : '') + esc(a.name) + (a.enchant ? ' +' + esc(a.enchant) : '');
-              if (!hasDetail) return '<span class="arcana-chip">' + achip + '</span>';
-              return '<button class="arcana-chip" type="button" data-item-slot="' + esc(a.slot_code) + '" aria-label="' + esc(a.slot + ' ' + a.name + ' 상세 보기') + '">' + achip + '</button>';
+              if (!hasDetail) return '<span class="arcana-chip" data-hover-kind="arcana" data-item-slot="' + esc(a.slot_code) + '">' + achip + '</span>';
+              return '<button class="arcana-chip" type="button" data-hover-kind="arcana" data-item-slot="' + esc(a.slot_code) + '" aria-label="' + esc(a.slot + ' ' + a.name + ' 상세 보기') + '">' + achip + '</button>';
             }).join("") + '</div>' : '') +
         '</section>';
     }
@@ -869,9 +940,9 @@
         '<section>' +
           '<h4 class="sec-title">데바니온 <small>보드별 개방 노드</small></h4>' +
           '<div class="dae-grid">' +
-            c.daevanion.map(function (b) {
+            c.daevanion.map(function (b, bi) {
               var pct = b.total ? Math.round((b.open / b.total) * 100) : 0;
-              return '<div class="dae-row"><span class="dn">' + esc(b.name) + '</span><div class="track"><div class="fill" style="width:' + pct + '%"></div></div><span class="dv">' + esc(b.open) + '/' + esc(b.total) + '</span></div>';
+              return '<div class="dae-row" data-hover-kind="daevanion" data-dae-index="' + bi + '"><span class="dn">' + esc(b.name) + '</span><div class="track"><div class="fill" style="width:' + pct + '%"></div></div><span class="dv">' + esc(b.open) + '/' + esc(b.total) + '</span></div>';
             }).join("") +
           '</div>' +
         '</section>';
@@ -901,6 +972,321 @@
       '</div>';
 
     return head + '<div class="m-body">' + kpis + pvpSection + statHtml + petwingHtml + gearHtml + daeHtml + titleHtml + foot + '</div>';
+  }
+
+  /* ---------------- detail prefetch & hover tooltip ---------------- */
+  function currentChar() {
+    if (!STATE.data || !STATE.modalId) return null;
+    return (STATE.data.characters || []).find(function (x) { return x.id === STATE.modalId; }) || null;
+  }
+
+  function detailUrl(c) {
+    return c.equipment_detail || ("assets/equipment/" + c.id + ".json");
+  }
+
+  function loadDetail(c) {
+    if (STATE.detailCache[c.id]) return Promise.resolve(STATE.detailCache[c.id]);
+    if (STATE.detailPromises[c.id]) return STATE.detailPromises[c.id];
+    var p = fetch(detailUrl(c), { cache: "no-store" }).then(function (r) {
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      return r.json();
+    }).then(function (doc) {
+      STATE.detailCache[c.id] = doc;
+      delete STATE.detailPromises[c.id];
+      return doc;
+    }).catch(function (err) {
+      delete STATE.detailPromises[c.id];
+      throw err;
+    });
+    STATE.detailPromises[c.id] = p;
+    return p;
+  }
+
+  function prefetchDetail(c) {
+    if (!c) return;
+    // 상세 모달을 여는 순간 백그라운드로 미리 받아 두어 hover 시 즉시 표시한다.
+    loadDetail(c).catch(function () {});
+  }
+
+  function htRow(k, v, cls) {
+    return '<div class="ht-row' + (cls ? ' ' + cls : '') + '"><span class="k">' + k + '</span><span class="v">' + v + '</span></div>';
+  }
+
+  function htMainValue(s) {
+    if (s.exceed) return esc(s.extra || "");
+    var val = (s.minValue !== undefined && s.minValue !== null && s.minValue !== "") ? (esc(s.minValue) + " ~ " + esc(s.value)) : esc(s.value);
+    if (s.extra) val += '<em>(+' + esc(s.extra) + ')</em>';
+    return val;
+  }
+
+  function htItemHeader(c, d, slotRow, gc) {
+    var slotLabel = slotRow.slot || (d && d.category) || "";
+    var gradeTxt = (d && (d.gradeName || gradeKo(d.grade))) || gradeKo(slotRow.grade) || slotRow.grade || "";
+    var icon = (d && d.icon) || slotRow.icon || "";
+    var name = (d && d.name) || slotRow.name || "";
+    var b = "";
+    if (gradeTxt) b += '<span class="ht-badge grade">' + esc(gradeTxt) + '</span>';
+    if (slotLabel) b += '<span class="ht-badge">' + esc(slotLabel) + '</span>';
+    if (d && d.category && d.category !== slotLabel) b += '<span class="ht-badge">' + esc(d.category) + '</span>';
+    var ench = d ? d.enchant : slotRow.enchant;
+    var exc = d ? d.exceed : slotRow.exceed;
+    if (ench) b += '<span class="ht-badge enchant">강화 +' + esc(ench) + '</span>';
+    if (exc) b += '<span class="ht-badge enchant">돌파 ' + esc(exc) + '단계</span>';
+    if (d && d.level) b += '<span class="ht-badge">템렙 ' + esc(d.level) + (d.levelValue ? ' (+' + esc(d.levelValue) + ')' : '') + '</span>';
+    return '<div class="ht-head" style="--gc:' + gc + '">' +
+      (icon ? '<img class="ht-icon" src="' + esc(icon) + '" alt="">' : '') +
+      '<div class="ht-title"><div class="ht-name">' + esc(name) + '</div><div class="ht-badges">' + b + '</div></div></div>';
+  }
+
+  function hoverItemHtml(c, kind, slotCode) {
+    var slotRow = (c.gear || []).concat(c.arcana || []).filter(function (g) { return g.slot_code === slotCode; })[0] || {};
+    var doc = STATE.detailCache[c.id];
+    var d = doc && doc.slots ? doc.slots[slotCode] : null;
+    var gc = gradeColor((d && d.grade) || slotRow.grade);
+    if (!d) {
+      var loading = !!STATE.detailPromises[c.id];
+      return htItemHeader(c, null, slotRow, gc) +
+        '<div class="ht-section"><div class="ht-empty">' + (loading ? "장비 상세를 불러오는 중…" : "장비 상세 정보를 불러오지 못했습니다.") + '</div></div>';
+    }
+
+    var h = htItemHeader(c, d, slotRow, gc);
+
+    // 기본 옵션 + 돌파 옵션
+    var mainRows = [];
+    (d.mainStats || []).forEach(function (st) { mainRows.push(htRow(esc(st.name), htMainValue(st))); });
+    (d.surpassStats || []).forEach(function (st) {
+      mainRows.push(htRow(esc(st.name) + '<span class="ht-tag surpass">돌파</span>', esc(st.value), 'surpass'));
+    });
+    if (mainRows.length) {
+      h += '<div class="ht-section"><h6>기본 옵션 <small>주 옵션' + ((d.surpassStats || []).length ? ' · 돌파 효과 포함' : '') + '</small></h6><div class="ht-rows">' + mainRows.join("") + '</div></div>';
+    }
+
+    // 추가 옵션(아르카나 스킬) / 영혼 각인·조율
+    var subRows = [];
+    (d.subStats || []).forEach(function (st) {
+      subRows.push({ html: esc(st.name) + (st.added ? '<span class="ht-tag">영혼 결속</span>' : ''), val: esc(st.value), added: !!st.added });
+    });
+    (d.subSkills || []).forEach(function (sk) {
+      subRows.push({ html: esc(sk.name) + ' Lv.' + esc(sk.level) + (sk.added ? '<span class="ht-tag">영혼 결속</span>' : ''), val: 'Lv.' + esc(sk.level), added: !!sk.added });
+    });
+    subRows.sort(function (a, b) { return Number(a.added) - Number(b.added); });
+    if (kind === "arcana") {
+      if (subRows.length) {
+        h += '<div class="ht-section"><h6>추가 옵션 <small>아르카나 스킬 ' + esc((d.subSkills || []).length) + '개</small></h6><div class="ht-rows">' +
+          subRows.map(function (r) { return htRow(r.html, r.val, r.added ? 'added' : ''); }).join("") + '</div></div>';
+      }
+    } else if (subRows.length || (d.soulBindRate !== undefined && d.soulBindRate !== null)) {
+      var rateTxt = (d.soulBindRate !== undefined && d.soulBindRate !== null) ? '각인율 ' + esc(d.soulBindRate) + '%' : '';
+      var optTxt = d.subStatCount ? ' · 옵션 ' + esc(d.subStatCount) + '개' : '';
+      h += '<div class="ht-section"><h6>영혼 각인 · 조율 <small>' + rateTxt + optTxt + '</small></h6>' +
+        (subRows.length ? '<div class="ht-rows">' + subRows.map(function (r) { return htRow(r.html, r.val, r.added ? 'added' : ''); }).join("") + '</div>'
+          : '<div class="ht-empty">각인된 옵션이 없습니다.</div>') + '</div>';
+    }
+
+    // 마석/영석 각인
+    var mSlots = d.magicSlots || 0;
+    var stones = d.magicStones || [];
+    if (mSlots > 0 || stones.length) {
+      var chips = stones.map(function (st) {
+        return '<span class="ht-chip" style="--gc:' + gradeColor(st.grade) + '"><b>' + esc(st.name) + '</b> <span class="hv">' + esc(st.value || "") + '</span></span>';
+      }).join("");
+      h += '<div class="ht-section"><h6>' + (d.type === "Accessory" ? "영석 각인" : "마석 각인") +
+        ' <small>' + esc(stones.length) + ' / ' + esc(mSlots) + ' 슬롯</small></h6>' +
+        (chips ? '<div class="ht-chips">' + chips + '</div>' : '<div class="ht-empty">장착 없음</div>') + '</div>';
+    }
+
+    // 신석 각인 (무기)
+    var gSlots = d.godSlots || 0;
+    var gods = d.godStones || [];
+    if (gSlots > 0 || gods.length) {
+      var gHtml = gods.map(function (gs) {
+        return '<div class="ht-stone" style="--gc:' + gradeColor(gs.grade) + '"><span class="sn">' + esc(gs.name) +
+          '<span class="sg">' + esc(gradeKo(gs.grade)) + '</span></span>' +
+          (gs.desc ? '<div class="desc">' + esc(gs.desc) + '</div>' : '') + '</div>';
+      }).join("");
+      h += '<div class="ht-section"><h6>신석 각인 <small>' + esc(gods.length) + ' / ' + esc(gSlots) + ' 슬롯</small></h6>' +
+        (gHtml || '<div class="ht-empty">장착 없음</div>') + '</div>';
+    }
+
+    // 세트 효과 요약
+    if (d.set && (((d.set.bonuses || []).length) || ((d.set.items || []).length))) {
+      var eqc = d.set.equippedCount || 0;
+      var bonuses = (d.set.bonuses || []).map(function (b) {
+        var on = eqc >= (b.degree || 0);
+        return '<div class="ht-bonus' + (on ? ' on' : '') + '"><b>' + esc(b.degree) + '세트</b>' + esc((b.descriptions || []).join(" ")) + '</div>';
+      }).join("");
+      h += '<div class="ht-section"><h6>세트 효과 <small>' + esc(d.set.name || "") + ' · ' + esc(eqc) + ' / ' + esc((d.set.items || []).length) + ' 착용</small></h6>' +
+        (bonuses || '<div class="ht-empty">세트 효과 정보가 없습니다.</div>') + '</div>';
+    }
+
+    return h;
+  }
+
+  function hoverWingHtml(c) {
+    var w = c.wing;
+    if (!w) return "";
+    var gc = gradeColor(w.grade);
+    var h = '<div class="ht-head" style="--gc:' + gc + '">' +
+      (w.icon ? '<img class="ht-icon" src="' + esc(w.icon) + '" alt="">' : '') +
+      '<div class="ht-title"><div class="ht-name">' + esc(w.name) + '</div><div class="ht-badges">' +
+        '<span class="ht-badge grade">' + esc(gradeKo(w.grade) || "날개") + '</span>' +
+        (w.enchant ? '<span class="ht-badge enchant">강화 +' + esc(w.enchant) + '</span>' : '') +
+        '<span class="ht-badge">날개</span></div></div></div>';
+
+    h += '<div class="ht-section"><h6>공식 API 제공 정보 <small>petwing.wing</small></h6><div class="ht-rows">';
+    if (w.id !== undefined && w.id !== null) h += htRow('날개 ID', esc(w.id));
+    h += htRow('이름', esc(w.name || '—'));
+    h += htRow('등급', esc(w.grade ? gradeKo(w.grade) : '—'));
+    h += htRow('강화 단계', w.enchant ? '+' + esc(w.enchant) : '—');
+    h += '</div></div>';
+
+    if (w.skin) {
+      var sk = w.skin;
+      h += '<div class="ht-section"><h6>장착 외형(스킨) <small>petwing.wingSkin</small></h6>' +
+        '<div class="ht-stone" style="--gc:' + gradeColor(sk.grade) + '"><span class="sn">' + esc(sk.name || '—') +
+        '<span class="sg">' + esc(gradeKo(sk.grade)) + '</span></span><div class="desc">' +
+        (sk.enchant ? '강화 +' + esc(sk.enchant) + ' · ' : '') +
+        (sk.id !== undefined && sk.id !== null ? '스킨 ID ' + esc(sk.id) : '') + '</div></div></div>';
+    }
+
+    h += '<div class="ht-section"><h6>날개 옵션 · 효과</h6><div class="ht-note">' +
+      '공식 캐릭터 정보 API(<code>petwing</code>)는 날개 이름·등급·강화 단계·외형 정보만 제공합니다. 날개 옵션/효과 목록은 API 응답에 포함되지 않습니다.' +
+      '</div></div>';
+    return h;
+  }
+
+  function findBoardByGod(c, godName) {
+    var m = /\[([^\]]+)\]/.exec(godName || "");
+    if (!m) return null;
+    return (c.daevanion || []).find(function (b) { return b.name === m[1]; }) || null;
+  }
+
+  function daevanionBodyHtml(b) {
+    if (!b) return '<div class="ht-empty">데바니온 보드 상세 정보가 없습니다.</div>';
+    var pct = b.total ? Math.round((b.open / b.total) * 100) : 0;
+    var stats = b.statEffects || [];
+    var skills = b.skillEffects || [];
+    var h = '<div class="ht-progress"><i style="width:' + pct + '%"></i></div>' +
+      '<div class="ht-badges"><span class="ht-badge">진행도 ' + esc(b.open) + ' / ' + esc(b.total) + '</span>' +
+      '<span class="ht-badge">' + pct + '%</span>' +
+      (b.id !== undefined && b.id !== null ? '<span class="ht-badge">보드 ID ' + esc(b.id) + '</span>' : '') + '</div>';
+    h += '<div class="ht-section"><h6>적용 중인 스탯 효과 <small>' + esc(stats.length) + '개</small></h6>' +
+      (stats.length ? '<ul class="ht-effects">' + stats.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join("") + '</ul>'
+        : '<div class="ht-empty">적용 중인 스탯 효과가 없습니다.</div>') + '</div>';
+    h += '<div class="ht-section"><h6>적용 중인 스킬 효과 <small>' + esc(skills.length) + '개</small></h6>' +
+      (skills.length ? '<ul class="ht-effects skills">' + skills.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join("") + '</ul>'
+        : '<div class="ht-empty">적용 중인 스킬 효과가 없습니다.</div>') + '</div>';
+    return h;
+  }
+
+  function hoverDaevanionHtml(c, bi) {
+    var b = (c.daevanion || [])[bi];
+    if (!b) return "";
+    return '<div class="ht-head" style="--gc:#a78bfa">' +
+      (b.icon ? '<img class="ht-icon" src="' + esc(b.icon) + '" alt="">' : '') +
+      '<div class="ht-title"><div class="ht-name">' + esc(b.name) + ' 보드</div>' +
+      '<div class="ht-sub">데바니온 · 열린 노드 ' + esc(b.open) + ' / ' + esc(b.total) + '</div></div></div>' +
+      daevanionBodyHtml(b);
+  }
+
+  function hoverGodStatHtml(c, gi) {
+    var g = (c.god_stats || [])[gi];
+    if (!g) return "";
+    var b = findBoardByGod(c, g.name);
+    var gc = "#a78bfa";
+    var h = '<div class="ht-head" style="--gc:' + gc + '">' +
+      (b && b.icon ? '<img class="ht-icon" src="' + esc(b.icon) + '" alt="">' : '') +
+      '<div class="ht-title"><div class="ht-name">' + esc(g.name) + '</div><div class="ht-badges">' +
+        '<span class="ht-badge grade">신의 스탯</span>' +
+        '<span class="ht-badge">' + esc(g.type || "") + '</span>' +
+        '<span class="ht-badge">값 ' + num(g.value) + '</span></div>' +
+        '<div class="ht-sub">' + (b ? esc(b.name) + ' 데바니온 보드 연동' : '연결된 데바니온 보드 정보 없음') + '</div></div></div>';
+    h += '<div class="ht-section"><h6>신의 스탯 효과 <small>' + esc((g.effects || []).length) + '개</small></h6>' +
+      ((g.effects || []).length ? '<ul class="ht-effects">' + g.effects.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join("") + '</ul>'
+        : '<div class="ht-empty">효과 정보가 없습니다.</div>') + '</div>';
+    if (b) {
+      h += '<div class="ht-section"><h6>' + esc(b.name) + ' 보드 <small>열림 ' + esc(b.open) + ' / ' + esc(b.total) + '</small></h6>' + daevanionBodyHtml(b) + '</div>';
+    }
+    return h;
+  }
+
+  function hoverTipHtml(el) {
+    var c = currentChar();
+    if (!c || !el) return "";
+    var kind = el.getAttribute("data-hover-kind");
+    if (kind === "gear" || kind === "arcana") return hoverItemHtml(c, kind, el.getAttribute("data-item-slot"));
+    if (kind === "wing") return hoverWingHtml(c);
+    if (kind === "daevanion") return hoverDaevanionHtml(c, parseInt(el.getAttribute("data-dae-index"), 10));
+    if (kind === "godstat") return hoverGodStatHtml(c, parseInt(el.getAttribute("data-god-index"), 10));
+    return "";
+  }
+
+  function placeHoverTip(x, y) {
+    var tip = $("hover-tip");
+    if (!tip) return;
+    var vw = window.innerWidth, vh = window.innerHeight, pad = 12, gap = 16;
+    tip.classList.add("show");
+    tip.style.visibility = "hidden";
+    tip.style.left = "0px";
+    tip.style.top = "0px";
+    var w = tip.offsetWidth, h = tip.offsetHeight;
+    var left = x + gap;
+    if (left + w > vw - pad) left = x - w - gap;
+    if (left < pad) left = Math.max(pad, vw - w - pad);
+    var top = y + gap;
+    if (top + h > vh - pad) top = y - h - gap;
+    if (top < pad) top = pad;
+    tip.style.left = Math.round(left) + "px";
+    tip.style.top = Math.round(top) + "px";
+    tip.style.visibility = "";
+  }
+
+  function renderHoverTip() {
+    var el = STATE.hoverEl;
+    var tip = $("hover-tip");
+    if (!el || !tip) return;
+    var html = hoverTipHtml(el);
+    if (!html) { hideHoverTip(); return; }
+    tip.innerHTML = html;
+    tip.setAttribute("aria-hidden", "false");
+    placeHoverTip(STATE.hoverX, STATE.hoverY);
+  }
+
+  function hideHoverTip() {
+    clearTimeout(STATE.hoverHideTimer);
+    STATE.hoverEl = null;
+    STATE.hoverInTip = false;
+    var tip = $("hover-tip");
+    if (tip) {
+      tip.classList.remove("show");
+      tip.setAttribute("aria-hidden", "true");
+      tip.innerHTML = "";
+    }
+  }
+
+  function scheduleHideHoverTip() {
+    clearTimeout(STATE.hoverHideTimer);
+    STATE.hoverHideTimer = setTimeout(function () {
+      if (!STATE.hoverInTip) hideHoverTip();
+    }, 220);
+  }
+
+  function showHoverTip(el, x, y) {
+    if (!currentChar()) return;
+    clearTimeout(STATE.hoverHideTimer);
+    STATE.hoverEl = el;
+    STATE.hoverX = x;
+    STATE.hoverY = y;
+    STATE.hoverInTip = false;
+    renderHoverTip();
+    var c = currentChar();
+    if (!STATE.detailCache[c.id]) {
+      loadDetail(c).then(function () {
+        if (STATE.hoverEl === el) renderHoverTip();
+      }).catch(function () {
+        if (STATE.hoverEl === el) renderHoverTip();
+      });
+    }
   }
 
   /* ---------------- item detail overlay ---------------- */
@@ -1046,6 +1432,7 @@
   function openItemDetail(charId, slotCode) {
     var c = (STATE.data.characters || []).find(function (x) { return x.id === charId; });
     if (!c) return;
+    hideHoverTip();
     STATE.itemCharId = charId;
     STATE.itemSlot = slotCode;
     var overlay = $("item-overlay"), panel = $("item-panel");
@@ -1054,16 +1441,7 @@
     panel.innerHTML = '<button class="ip-close" type="button" id="item-close" aria-label="닫기">✕</button><div class="ip-loading">장비 상세를 불러오는 중…</div>';
     var cb = $("item-close");
     if (cb) cb.addEventListener("click", closeItemDetail);
-    var url = c.equipment_detail || ("assets/equipment/" + c.id + ".json");
-    var p = STATE.detailCache[c.id]
-      ? Promise.resolve(STATE.detailCache[c.id])
-      : fetch(url, { cache: "no-store" }).then(function (r) {
-          if (!r.ok) throw new Error("HTTP " + r.status);
-          return r.json();
-        }).then(function (doc) {
-          STATE.detailCache[c.id] = doc;
-          return doc;
-        });
+    var p = loadDetail(c);
     p.then(function (doc) {
       if (STATE.itemCharId !== charId || STATE.itemSlot !== slotCode) return;
       var d = (doc.slots || {})[slotCode];
@@ -1077,6 +1455,7 @@
     }).catch(function (err) {
       if (STATE.itemCharId !== charId || STATE.itemSlot !== slotCode) return;
       delete STATE.detailCache[c.id];
+      delete STATE.detailPromises[c.id];
       panel.innerHTML = '<button class="ip-close" type="button" id="item-close" aria-label="닫기">✕</button><div class="ip-loading">장비 상세를 불러오지 못했습니다.<br><span style="font-size:11.5px">' + esc(err && err.message ? err.message : "") + '</span><br><br><button class="btn ghost" type="button" id="item-retry">다시 시도</button></div>';
       var b2 = $("item-close"); if (b2) b2.addEventListener("click", closeItemDetail);
       var rt = $("item-retry");
@@ -1087,7 +1466,9 @@
   function openModal(id) {
     var c = (STATE.data.characters || []).find(function (x) { return x.id === id; });
     if (!c) return;
+    hideHoverTip();
     closeItemDetail();
+    prefetchDetail(c);
     STATE.modalId = id;
     var modal = $("modal");
     modal.innerHTML = modalHtml(c);
@@ -1101,6 +1482,7 @@
     });
   }
   function closeModal() {
+    hideHoverTip();
     closeItemDetail();
     STATE.modalId = null;
     $("modal-backdrop").classList.remove("open");
@@ -1110,6 +1492,61 @@
   }
 
   /* ---------------- events ---------------- */
+  document.addEventListener("pointerover", function (e) {
+    if (e.pointerType && e.pointerType !== "mouse") return;
+    if (window.matchMedia && !window.matchMedia("(hover: hover)").matches) return;
+    if (!e.target || !e.target.closest) return;
+    var tipEl = e.target.closest("#hover-tip");
+    if (tipEl) {
+      STATE.hoverInTip = true;
+      clearTimeout(STATE.hoverHideTimer);
+      return;
+    }
+    var el = e.target.closest("[data-hover-kind]");
+    if (!el || !STATE.modalId || $("item-overlay").classList.contains("open")) return;
+    clearTimeout(STATE.hoverHideTimer);
+    if (STATE.hoverEl === el && $("hover-tip").classList.contains("show")) {
+      STATE.hoverX = e.clientX;
+      STATE.hoverY = e.clientY;
+      return;
+    }
+    showHoverTip(el, e.clientX, e.clientY);
+  });
+
+  document.addEventListener("pointerout", function (e) {
+    if (e.pointerType && e.pointerType !== "mouse") return;
+    if (!e.target || !e.target.closest) return;
+    var from = e.target.closest("[data-hover-kind]");
+    var fromTip = e.target.closest("#hover-tip");
+    if (!from && !fromTip) return;
+    var to = e.relatedTarget;
+    if (to && to.closest) {
+      if (to.closest("#hover-tip")) return;
+      if (from && to.closest("[data-hover-kind]") === from) return;
+    }
+    if (fromTip) STATE.hoverInTip = false;
+    scheduleHideHoverTip();
+  });
+
+  document.addEventListener("pointermove", function (e) {
+    if (!STATE.hoverEl || (e.pointerType && e.pointerType !== "mouse")) return;
+    var tip = $("hover-tip");
+    if (!tip || !tip.classList.contains("show")) return;
+    var el = e.target && e.target.closest ? e.target.closest("[data-hover-kind]") : null;
+    if (el === STATE.hoverEl) {
+      STATE.hoverX = e.clientX;
+      STATE.hoverY = e.clientY;
+      placeHoverTip(STATE.hoverX, STATE.hoverY);
+    }
+  });
+
+  window.addEventListener("scroll", function (e) {
+    if (e.target && e.target.id === "hover-tip") return;
+    hideHoverTip();
+  }, true);
+  window.addEventListener("resize", hideHoverTip);
+  window.addEventListener("blur", hideHoverTip);
+
   document.addEventListener("click", function (e) {
     var t = e.target;
     var schip = t.closest ? t.closest('.chip[data-server]') : null;

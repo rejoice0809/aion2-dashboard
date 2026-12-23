@@ -47,6 +47,7 @@ SEARCH_URL = "https://api-search.plaync.com/aion2/search/v2/character"
 INFO_URL = "https://aion2.plaync.com/api/character/info"
 EQUIP_URL = "https://aion2.plaync.com/api/character/equipment"
 ITEM_URL = "https://aion2.plaync.com/api/character/equipment/item"
+DAEVANION_URL = "https://aion2.plaync.com/api/character/daevanion/detail"
 # 장비별 상세(마석·영혼 각인·신석·세트 등)는 캐릭터별 파일로 분리한다.
 # 워크플로가 `git add data/characters.json assets` 로 커밋하므로 assets/equipment/ 에 둔다.
 DETAIL_DIR = ASSETS_DIR / "equipment"
@@ -334,6 +335,89 @@ def trim_item_detail(d: dict, equip_row: dict) -> dict:
     return detail
 
 
+def fetch_daevanion_detail(cid: str, server_id: int, board_id):
+    """데바니온 보드 1개의 공식 상세(/api/character/daevanion/detail)를 조회한다.
+
+    보드 목록 API(/api/character/info)는 보드 이름·개방 노드 수만 주고,
+    실제 적용 중인 스탯/스킬 효과는 이 상세 API의 openStatEffectList·openSkillEffectList가 준다.
+    """
+    params = {
+        "lang": "ko",
+        "serverId": server_id,
+        "characterId": cid,
+        "boardId": board_id,
+    }
+    last_exc = None
+    for attempt in range(3):
+        try:
+            return get_json(DAEVANION_URL, params, timeout=30)
+        except Exception as exc:  # noqa: BLE001
+            last_exc = exc
+            time.sleep(0.7 * (attempt + 1))
+    raise last_exc
+
+
+def trim_daevanion_detail(raw: dict, board: dict) -> dict:
+    """화면 툴팁에 필요한 보드 진행도와 적용 중인 효과만 남긴다."""
+    def effect_descs(key):
+        out = []
+        seen = set()
+        for row in raw.get(key) or []:
+            desc = (row.get("desc") or "").strip()
+            if desc and desc not in seen:
+                seen.add(desc)
+                out.append(desc)
+        return out
+
+    nodes = raw.get("nodeList") or []
+    open_nodes = sum(1 for n in nodes if n.get("open"))
+    return {
+        "id": board.get("id"),
+        "name": board.get("name"),
+        "icon": board.get("icon"),
+        "boardOpen": board.get("open"),
+        "open": open_nodes if nodes else board.get("openNodeCount"),
+        "total": board.get("totalNodeCount"),
+        "percent": board.get("openPercent"),
+        "statEffects": effect_descs("openStatEffectList"),
+        "skillEffects": effect_descs("openSkillEffectList"),
+    }
+
+
+def collect_daevanion_details(board_list, cid: str, server_id: int, prev_boards):
+    """보드별 상세를 병렬 조회한다. 실패한 보드는 이전 상세/기본 진행도 정보를 유지."""
+    prev_by_id = {b.get("id"): b for b in (prev_boards or []) if isinstance(b, dict)}
+    boards, errors = [], []
+
+    def one(board):
+        board_id = board.get("id")
+        prev = prev_by_id.get(board_id) or {}
+        base = {
+            "id": board_id,
+            "name": board.get("name"),
+            "icon": board.get("icon"),
+            "boardOpen": board.get("open"),
+            "open": board.get("openNodeCount"),
+            "total": board.get("totalNodeCount"),
+            "percent": board.get("openPercent"),
+            "statEffects": prev.get("statEffects") or [],
+            "skillEffects": prev.get("skillEffects") or [],
+        }
+        try:
+            time.sleep(0.03)
+            raw = fetch_daevanion_detail(cid, server_id, board_id)
+            return trim_daevanion_detail(raw, board), None
+        except Exception as exc:  # noqa: BLE001
+            return base, (board.get("name"), str(exc))
+
+    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
+        for detail, exc in pool.map(one, board_list):
+            boards.append(detail)
+            if exc:
+                errors.append(exc)
+    return boards, errors
+
+
 def collect_equipment_details(equipment_list, cid: str, server_id: int, prev_slots: dict):
     """착용 장비 전체의 개별 상세를 4개씩 병렬 조회한다. 실패한 부위는 이전 상세를 유지."""
     slots, errors = {}, []
@@ -347,7 +431,7 @@ def collect_equipment_details(equipment_list, cid: str, server_id: int, prev_slo
         except Exception as exc:  # noqa: BLE001
             return slot_code, None, exc
 
-    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
         for slot_code, detail, exc in pool.map(one, equipment_list):
             if detail is not None:
                 slots[slot_code] = detail
@@ -509,9 +593,16 @@ def build_character(cfg, prev, snapshot, now=None):
     if detail_errors:
         print(f"  [detail] {name}: {len(detail_errors)}건 조회 실패 {detail_errors[:3]}", file=sys.stderr)
 
+    daevanion_details, daevanion_errors = collect_daevanion_details(
+        daevanion, cid, server_id, (prev or {}).get("daevanion") or []
+    )
+    if daevanion_errors:
+        print(f"  [daevanion] {name}: {len(daevanion_errors)}건 조회 실패 {daevanion_errors[:3]}", file=sys.stderr)
+
     petwing = equip.get("petwing") or {}
     pet = petwing.get("pet") or {}
     wing = petwing.get("wing") or {}
+    wing_skin = petwing.get("wingSkin") or {}
 
     title = {
         "name": profile.get("titleName"),
@@ -585,10 +676,20 @@ def build_character(cfg, prev, snapshot, now=None):
             "combat_power": profile.get("combatPower"),
             "title": title,
             "wing": {
+                "id": wing.get("id"),
                 "name": wing.get("name"),
                 "grade": wing.get("grade"),
                 "enchant": wing.get("enchantLevel"),
                 "icon": wing.get("icon"),
+                "skin": {
+                    "id": wing_skin.get("id"),
+                    "name": wing_skin.get("name"),
+                    "grade": wing_skin.get("grade"),
+                    "enchant": wing_skin.get("enchantLevel"),
+                    "icon": wing_skin.get("icon"),
+                }
+                if wing_skin
+                else None,
             }
             if wing
             else None,
@@ -599,15 +700,7 @@ def build_character(cfg, prev, snapshot, now=None):
             }
             if pet
             else None,
-            "daevanion": [
-                {
-                    "name": b.get("name"),
-                    "open": b.get("openNodeCount"),
-                    "total": b.get("totalNodeCount"),
-                    "percent": b.get("openPercent"),
-                }
-                for b in daevanion
-            ],
+            "daevanion": daevanion_details,
             "stats": main_stats,
             "god_stats": god_stats,
             "gear": gear,
@@ -679,7 +772,7 @@ def main():
     servers_title = " · ".join(s["name"] for s in SERVERS)
     doc = {
         "meta": {
-            "schema": 4,
+            "schema": 5,
             "title": f"{servers_title} · 내 캐릭터 정보",
             "server": servers_title,
             "servers": server_summary,
@@ -694,7 +787,8 @@ def main():
             "notes": [
                 "공식 API는 브라우저 교차 출처(Origin 헤더) 요청을 403으로 거부하므로, GitHub Actions가 서버측에서 주기 조회해 이 JSON을 갱신합니다.",
                 "아툴 PVP 점수·딜 스탯 육각형·전투력 랭킹 퍼센트는 아툴 페이지에서 직접 확인한 2026-12-23 스냅샷(data/atool_snapshot.json)입니다.",
-                "장비별 상세(기본 옵션·영혼 각인/조율·마석·신석·세트 효과)는 공식 /api/character/equipment/item 응답을 추려 assets/equipment/<id>.json 에 캐릭터별로 저장하며, 페이지에서 장비를 클릭할 때 불러옵니다.",
+                "장비별 상세(기본 옵션·영혼 각인/조율·마석·신석·세트 효과)는 공식 /api/character/equipment/item 응답을 추려 assets/equipment/<id>.json 에 캐릭터별로 저장하며, 페이지에서 장비·아르카나에 마우스를 올리거나 클릭할 때 표시합니다.",
+                "데바니온 보드별 적용 스탯·스킬 효과는 공식 /api/character/daevanion/detail 응답을 추려 data/characters.json 의 daevanion 에 저장합니다. 날개는 공식 /api/character/equipment 의 petwing(wing·wingSkin) 정보만 제공됩니다.",
             ],
         },
         "characters": characters,
