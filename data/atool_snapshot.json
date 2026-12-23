@@ -1,7 +1,7 @@
 {
   "captured_at": "2026-12-23",
   "source": "아툴(aion2tool.com) 캐릭터 페이지 직접 확인",
-  "note": "아툴 PVP 점수·딜 스탯 육각형·전투력 랭킹 퍼센트는 아툴 페이지에서만 계산·표시되어 서버측 API로 갱신되지 않습니다. 2026-12-23 확인값입니다.",
+  "note": "아툴 PVP 점수·딜 스탯 육각형·전투력 랭킹 퍼센트는 아툴 페이지에서만 계산·표시되어 서버측 API로 갱신되지 않습니다. 2026-12-23 확인값입니다. 신규 캐릭터는 '서버:닉네임' 키로 구분합니다(기존 트리니엘 7명은 닉네임 키 호환 유지).",
   "characters": {
     "징아": {
       "best_combat_power": 1147792,
@@ -17,15 +17,38 @@
         "server_percent": 49.7,
         "server_rank": 2208,
         "server_total": 4443,
-        "axes": { "화력": 59, "적중": 59, "상태이상": 30, "회피·막기": 55, "저항": 63, "생존": 43 }
+        "axes": {
+          "화력": 59,
+          "적중": 59,
+          "상태이상": 30,
+          "회피·막기": 55,
+          "저항": 63,
+          "생존": 43
+        }
       },
       "combat_rank": {
-        "overall_percent": 5.13, "overall_rank": 30069, "overall_total": 586269,
-        "job_percent": 5.67, "job_rank": 4107, "job_total": 72449,
-        "server_percent": 7.41, "server_rank": 1575, "server_total": 21241,
-        "bracket_label": "6,500~7,100", "bracket_percent": 29.26, "bracket_rank": 12796, "bracket_total": 43730
+        "overall_percent": 5.13,
+        "overall_rank": 30069,
+        "overall_total": 586269,
+        "job_percent": 5.67,
+        "job_rank": 4107,
+        "job_total": 72449,
+        "server_percent": 7.41,
+        "server_rank": 1575,
+        "server_total": 21241,
+        "bracket_label": "6,500~7,100",
+        "bracket_percent": 29.26,
+        "bracket_rank": 12796,
+        "bracket_total": 43730
       },
-      "hexagon": { "공격력": 10301, "피증": 135.7, "무피증": 72.2, "전후피증": 7.1, "전속": 75.7, "강타": 39.0 }
+      "hexagon": {
+        "공격력": 10301,
+        "피증": 135.7,
+        "무피증": 72.2,
+        "전후피증": 7.1,
+        "전속": 75.7,
+        "강타": 39.0
+      }
     },
     "해나리": {
       "best_combat_power": 1023209,
@@ -41,15 +64,38 @@
         "server_percent": 58.7,
         "server_rank": 2610,
         "server_total": 4443,
-        "axes": { "화력": 43, "적중": 48, "상태이상": 26, "회피·막기": 39, "저항": 54, "생존": 33 }
+        "axes": {
+          "화력": 43,
+          "적중": 48,
+          "상태이상": 26,
+          "회피·막기": 39,
+          "저항": 54,
+          "생존": 33
+        }
       },
       "combat_rank": {
-        "overall_percent": 8.42, "overall_rank": 49341, "overall_total": 586246,
-        "job_percent": 10.2, "job_rank": 4965, "job_total": 48685,
-        "server_percent": 11.33, "server_rank": 2405, "server_total": 21236,
-        "bracket_label": "6,100~6,700", "bracket_percent": 12.84, "bracket_rank": 5072, "bracket_total": 39489
+        "overall_percent": 8.42,
+        "overall_rank": 49341,
+        "overall_total": 586246,
+        "job_percent": 10.2,
+        "job_rank": 4965,
+        "job_total": 48685,
+        "server_percent": 11.33,
+        "server_rank": 2405,
+        "server_total": 21236,
+        "bracket_label": "6,100~6,700",
+        "bracket_percent": 12.84,
+        "bracket_rank": 5072,
+        "bracket_total": 39489
       },
-      "hexagon": { "공격력": 9299, "피증": 133.1, "무피증": 66.1, "전후피증": 11.8, "전속": 67.1, "강타": 29.5 }
+      "hexagon": {
+        "공격력": 9299,
+        "피증": 133.1,
+        "무피증": 66.1,
+        "전후피증": 11.8,
+        "전속": 67.1,
+        "강타": 29.5
+      }
     },
     "정단비": {
       "best_combat_power": 704062,
@@ -65,15 +111,38 @@
         "server_percent": 76.1,
         "server_rank": 3380,
         "server_total": 4443,
-        "axes": { "화력": 24, "적중": 31, "상태이상": 40, "회피·막기": 17, "저항": 26, "생존": 23 }
+        "axes": {
+          "화력": 24,
+          "적중": 31,
+          "상태이상": 40,
+          "회피·막기": 17,
+          "저항": 26,
+          "생존": 23
+        }
       },
       "combat_rank": {
-        "overall_percent": 20.67, "overall_rank": 121206, "overall_total": 586246,
-        "job_percent": 22.22, "job_rank": 16095, "job_total": 72447,
-        "server_percent": 24.54, "server_rank": 5212, "server_total": 21236,
-        "bracket_label": "5,300~5,900", "bracket_percent": 47.42, "bracket_rank": 19750, "bracket_total": 41648
+        "overall_percent": 20.67,
+        "overall_rank": 121206,
+        "overall_total": 586246,
+        "job_percent": 22.22,
+        "job_rank": 16095,
+        "job_total": 72447,
+        "server_percent": 24.54,
+        "server_rank": 5212,
+        "server_total": 21236,
+        "bracket_label": "5,300~5,900",
+        "bracket_percent": 47.42,
+        "bracket_rank": 19750,
+        "bracket_total": 41648
       },
-      "hexagon": { "공격력": 6798, "피증": 70.8, "무피증": 52.0, "전후피증": 7.4, "전속": 64.9, "강타": 26.3 }
+      "hexagon": {
+        "공격력": 6798,
+        "피증": 70.8,
+        "무피증": 52.0,
+        "전후피증": 7.4,
+        "전속": 64.9,
+        "강타": 26.3
+      }
     },
     "까스활명수": {
       "best_combat_power": 726640,
@@ -89,15 +158,38 @@
         "server_percent": 75.6,
         "server_rank": 3361,
         "server_total": 4443,
-        "axes": { "화력": 31, "적중": 19, "상태이상": 31, "회피·막기": 27, "저항": 39, "생존": 25 }
+        "axes": {
+          "화력": 31,
+          "적중": 19,
+          "상태이상": 31,
+          "회피·막기": 27,
+          "저항": 39,
+          "생존": 25
+        }
       },
       "combat_rank": {
-        "overall_percent": 19.49, "overall_rank": 114237, "overall_total": 586246,
-        "job_percent": 20.15, "job_rank": 11270, "job_total": 55918,
-        "server_percent": 23.31, "server_rank": 4950, "server_total": 21236,
-        "bracket_label": "5,300~5,900", "bracket_percent": 35.32, "bracket_rank": 14711, "bracket_total": 41648
+        "overall_percent": 19.49,
+        "overall_rank": 114237,
+        "overall_total": 586246,
+        "job_percent": 20.15,
+        "job_rank": 11270,
+        "job_total": 55918,
+        "server_percent": 23.31,
+        "server_rank": 4950,
+        "server_total": 21236,
+        "bracket_label": "5,300~5,900",
+        "bracket_percent": 35.32,
+        "bracket_rank": 14711,
+        "bracket_total": 41648
       },
-      "hexagon": { "공격력": 7111, "피증": 89.0, "무피증": 51.0, "전후피증": 2.7, "전속": 62.9, "강타": 27.4 }
+      "hexagon": {
+        "공격력": 7111,
+        "피증": 89.0,
+        "무피증": 51.0,
+        "전후피증": 2.7,
+        "전속": 62.9,
+        "강타": 27.4
+      }
     },
     "펜잘": {
       "best_combat_power": 794262,
@@ -113,15 +205,38 @@
         "server_percent": 65.6,
         "server_rank": 2916,
         "server_total": 4443,
-        "axes": { "화력": 37, "적중": 33, "상태이상": 45, "회피·막기": 40, "저항": 28, "생존": 42 }
+        "axes": {
+          "화력": 37,
+          "적중": 33,
+          "상태이상": 45,
+          "회피·막기": 40,
+          "저항": 28,
+          "생존": 42
+        }
       },
       "combat_rank": {
-        "overall_percent": 16.8, "overall_rank": 98511, "overall_total": 586246,
-        "job_percent": 11.07, "job_rank": 4754, "job_total": 42961,
-        "server_percent": 20.45, "server_rank": 4342, "server_total": 21236,
-        "bracket_label": "5,300~5,900", "bracket_percent": 59.3, "bracket_rank": 24700, "bracket_total": 41648
+        "overall_percent": 16.8,
+        "overall_rank": 98511,
+        "overall_total": 586246,
+        "job_percent": 11.07,
+        "job_rank": 4754,
+        "job_total": 42961,
+        "server_percent": 20.45,
+        "server_rank": 4342,
+        "server_total": 21236,
+        "bracket_label": "5,300~5,900",
+        "bracket_percent": 59.3,
+        "bracket_rank": 24700,
+        "bracket_total": 41648
       },
-      "hexagon": { "공격력": 6743, "피증": 77.3, "무피증": 49.4, "전후피증": 0.3, "전속": 62.1, "강타": 26.0 }
+      "hexagon": {
+        "공격력": 6743,
+        "피증": 77.3,
+        "무피증": 49.4,
+        "전후피증": 0.3,
+        "전속": 62.1,
+        "강타": 26.0
+      }
     },
     "알마겔": {
       "best_combat_power": 618556,
@@ -137,15 +252,38 @@
         "server_percent": 80.0,
         "server_rank": 3554,
         "server_total": 4443,
-        "axes": { "화력": 21, "적중": 28, "상태이상": 41, "회피·막기": 25, "저항": 24, "생존": 16 }
+        "axes": {
+          "화력": 21,
+          "적중": 28,
+          "상태이상": 41,
+          "회피·막기": 25,
+          "저항": 24,
+          "생존": 16
+        }
       },
       "combat_rank": {
-        "overall_percent": 25.05, "overall_rank": 146857, "overall_total": 586246,
-        "job_percent": 23.84, "job_rank": 27108, "job_total": 113697,
-        "server_percent": 29.29, "server_rank": 6220, "server_total": 21236,
-        "bracket_label": "5,000~5,600", "bracket_percent": 50.98, "bracket_rank": 23102, "bracket_total": 45317
+        "overall_percent": 25.05,
+        "overall_rank": 146857,
+        "overall_total": 586246,
+        "job_percent": 23.84,
+        "job_rank": 27108,
+        "job_total": 113697,
+        "server_percent": 29.29,
+        "server_rank": 6220,
+        "server_total": 21236,
+        "bracket_label": "5,000~5,600",
+        "bracket_percent": 50.98,
+        "bracket_rank": 23102,
+        "bracket_total": 45317
       },
-      "hexagon": { "공격력": 5863, "피증": 53.2, "무피증": 49.6, "전후피증": 1.1, "전속": 62.7, "강타": 24.8 }
+      "hexagon": {
+        "공격력": 5863,
+        "피증": 53.2,
+        "무피증": 49.6,
+        "전후피증": 1.1,
+        "전속": 62.7,
+        "강타": 24.8
+      }
     },
     "부루펜": {
       "best_combat_power": 720438,
@@ -161,15 +299,273 @@
         "server_percent": 75.4,
         "server_rank": 3349,
         "server_total": 4443,
-        "axes": { "화력": 22, "적중": 16, "상태이상": 62, "회피·막기": 52, "저항": 18, "생존": 10 }
+        "axes": {
+          "화력": 22,
+          "적중": 16,
+          "상태이상": 62,
+          "회피·막기": 52,
+          "저항": 18,
+          "생존": 10
+        }
       },
       "combat_rank": {
-        "overall_percent": 19.78, "overall_rank": 115969, "overall_total": 586246,
-        "job_percent": 24.48, "job_rank": 12397, "job_total": 50633,
-        "server_percent": 23.65, "server_rank": 5022, "server_total": 21236,
-        "bracket_label": "5,200~5,800", "bracket_percent": 27.5, "bracket_rank": 11591, "bracket_total": 42147
+        "overall_percent": 19.78,
+        "overall_rank": 115969,
+        "overall_total": 586246,
+        "job_percent": 24.48,
+        "job_rank": 12397,
+        "job_total": 50633,
+        "server_percent": 23.65,
+        "server_rank": 5022,
+        "server_total": 21236,
+        "bracket_label": "5,200~5,800",
+        "bracket_percent": 27.5,
+        "bracket_rank": 11591,
+        "bracket_total": 42147
       },
-      "hexagon": { "공격력": 7107, "피증": 83.8, "무피증": 52.0, "전후피증": 4.0, "전속": 64.9, "강타": 24.9 }
+      "hexagon": {
+        "공격력": 7107,
+        "피증": 83.8,
+        "무피증": 52.0,
+        "전후피증": 4.0,
+        "전속": 64.9,
+        "강타": 24.9
+      }
+    },
+    "트리니엘:장찡찡": {
+      "best_combat_power": 1107028,
+      "pvp": {
+        "score": 615,
+        "tier": "실버",
+        "overall_percent": 38.7,
+        "overall_rank": 34545,
+        "overall_total": 89342,
+        "job_percent": 36.1,
+        "job_rank": 1985,
+        "job_total": 5504,
+        "server_percent": 42.8,
+        "server_rank": 1905,
+        "server_total": 4447,
+        "axes": {
+          "화력": 70,
+          "적중": 70,
+          "상태이상": 47,
+          "회피·막기": 52,
+          "저항": 63,
+          "생존": 53
+        }
+      },
+      "combat_rank": {
+        "overall_percent": 6.12,
+        "overall_rank": 35874,
+        "overall_total": 586278,
+        "job_percent": 3.81,
+        "job_rank": 1635,
+        "job_total": 42963,
+        "server_percent": 8.79,
+        "server_rank": 1868,
+        "server_total": 21241,
+        "bracket_label": "6,300~6,900",
+        "bracket_percent": 12.97,
+        "bracket_rank": 5332,
+        "bracket_total": 41087
+      },
+      "hexagon": {
+        "공격력": 9596,
+        "피증": 148.3,
+        "무피증": 67.5,
+        "전후피증": 10.0,
+        "전속": 71.5,
+        "강타": 38.5
+      }
+    },
+    "트리니엘:낙센": {
+      "best_combat_power": 934822,
+      "pvp": {
+        "score": 535,
+        "tier": "실버",
+        "overall_percent": 47.8,
+        "overall_rank": 42718,
+        "overall_total": 89342,
+        "job_percent": 46.7,
+        "job_rank": 5187,
+        "job_total": 11100,
+        "server_percent": 50.9,
+        "server_rank": 2263,
+        "server_total": 4447,
+        "axes": {
+          "화력": 51,
+          "적중": 47,
+          "상태이상": 72,
+          "회피·막기": 21,
+          "저항": 51,
+          "생존": 45
+        }
+      },
+      "combat_rank": {
+        "overall_percent": 11.1,
+        "overall_rank": 65077,
+        "overall_total": 586278,
+        "job_percent": 9.84,
+        "job_rank": 7518,
+        "job_total": 76430,
+        "server_percent": 14.31,
+        "server_rank": 3040,
+        "server_total": 21241,
+        "bracket_label": "6,100~6,700",
+        "bracket_percent": 44.2,
+        "bracket_rank": 17462,
+        "bracket_total": 39504
+      },
+      "hexagon": {
+        "공격력": 9253,
+        "피증": 112.3,
+        "무피증": 62.0,
+        "전후피증": 1.0,
+        "전속": 66.6,
+        "강타": 31.3
+      }
+    },
+    "트리니엘:암씨룽": {
+      "best_combat_power": 801930,
+      "pvp": {
+        "score": 379,
+        "tier": "브론즈",
+        "overall_percent": 65.7,
+        "overall_rank": 58707,
+        "overall_total": 89342,
+        "job_percent": 65.9,
+        "job_rank": 10530,
+        "job_total": 15984,
+        "server_percent": 67.2,
+        "server_rank": 2989,
+        "server_total": 4447,
+        "axes": {
+          "화력": 42,
+          "적중": 32,
+          "상태이상": 67,
+          "회피·막기": 14,
+          "저항": 31,
+          "생존": 18
+        }
+      },
+      "combat_rank": {
+        "overall_percent": 16.5,
+        "overall_rank": 96764,
+        "overall_total": 586278,
+        "job_percent": 15.64,
+        "job_rank": 16481,
+        "job_total": 105407,
+        "server_percent": 20.1,
+        "server_rank": 4269,
+        "server_total": 21241,
+        "bracket_label": "5,700~6,300",
+        "bracket_percent": 52.8,
+        "bracket_rank": 20719,
+        "bracket_total": 39241
+      },
+      "hexagon": {
+        "공격력": 7543,
+        "피증": 103.1,
+        "무피증": 51.0,
+        "전후피증": 0.6,
+        "전속": 65.3,
+        "강타": 28.7
+      }
+    },
+    "아리엘:철학": {
+      "best_combat_power": 1062878,
+      "pvp": {
+        "score": 498,
+        "tier": "실버",
+        "overall_percent": 51.8,
+        "overall_rank": 46243,
+        "overall_total": 89342,
+        "job_percent": 52.9,
+        "job_rank": 6314,
+        "job_total": 11938,
+        "server_percent": 47.5,
+        "server_rank": 1769,
+        "server_total": 3724,
+        "axes": {
+          "화력": 51,
+          "적중": 48,
+          "상태이상": 53,
+          "회피·막기": 36,
+          "저항": 53,
+          "생존": 50
+        }
+      },
+      "combat_rank": {
+        "overall_percent": 7.25,
+        "overall_rank": 42487,
+        "overall_total": 586278,
+        "job_percent": 8.0,
+        "job_rank": 5799,
+        "job_total": 72449,
+        "server_percent": 6.87,
+        "server_rank": 1617,
+        "server_total": 23547,
+        "bracket_label": "6,400~7,000",
+        "bracket_percent": 40.13,
+        "bracket_rank": 17094,
+        "bracket_total": 42598
+      },
+      "hexagon": {
+        "공격력": 9225,
+        "피증": 141.4,
+        "무피증": 70.0,
+        "전후피증": 9.7,
+        "전속": 72.9,
+        "강타": 38.3
+      }
+    },
+    "아리엘:꼬꼬밍": {
+      "best_combat_power": 948852,
+      "pvp": {
+        "score": 487,
+        "tier": "실버",
+        "overall_percent": 53.1,
+        "overall_rank": 47443,
+        "overall_total": 89342,
+        "job_percent": 53.0,
+        "job_rank": 8474,
+        "job_total": 15984,
+        "server_percent": 49.2,
+        "server_rank": 1833,
+        "server_total": 3724,
+        "axes": {
+          "화력": 41,
+          "적중": 44,
+          "상태이상": 68,
+          "회피·막기": 28,
+          "저항": 36,
+          "생존": 53
+        }
+      },
+      "combat_rank": {
+        "overall_percent": 10.65,
+        "overall_rank": 62410,
+        "overall_total": 586278,
+        "job_percent": 10.03,
+        "job_rank": 10570,
+        "job_total": 105407,
+        "server_percent": 10.14,
+        "server_rank": 2387,
+        "server_total": 23547,
+        "bracket_label": "6,300~6,900",
+        "bracket_percent": 68.9,
+        "bracket_rank": 28308,
+        "bracket_total": 41087
+      },
+      "hexagon": {
+        "공격력": 8781,
+        "피증": 115.3,
+        "무피증": 61.0,
+        "전후피증": 12.4,
+        "전속": 66.4,
+        "강타": 30.3
+      }
     }
   },
   "not_found": {}

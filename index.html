@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>트리니엘 · 내 캐릭터 정보 | 아이온2 대시보드</title>
-<meta name="description" content="아이온2 트리니엘 서버 7캐릭 내 캐릭터 정보 — 아이템 레벨, 전투력, 아툴 PVP 점수, 장비·날개·펫·칭호를 한 화면에.">
+<title>트리니엘 · 아리엘 · 내 캐릭터 정보 | 아이온2 대시보드</title>
+<meta name="description" content="아이온2 트리니엘·아리엘 서버 12캐릭 내 캐릭터 정보 — 아이템 레벨, 전투력, 아툴 PVP 점수, 장비·날개·펫·칭호를 한 화면에.">
 <link rel="icon" type="image/svg+xml" href="https://rejoice.kr/favicon.svg">
 <style>
   :root{
@@ -104,6 +104,10 @@
   .chip.active{background:linear-gradient(135deg,rgba(167,139,250,.28),rgba(236,72,153,.22));border-color:var(--accent);color:var(--bright);box-shadow:0 0 0 1px rgba(167,139,250,.25) inset}
   .chip .count{font-size:11px;color:var(--muted);font-weight:700}
   .chip.active .count{color:var(--purple-light)}
+  .filter-stack{display:flex;flex-direction:column;gap:10px;min-width:0;flex:1}
+  .server-chips .chip{font-weight:800;padding:8px 15px}
+  .server-chips .chip.active{background:linear-gradient(135deg,rgba(96,165,250,.28),rgba(167,139,250,.24));border-color:var(--blue-light)}
+  .server-chips .chip[data-server="아리엘"].active{background:linear-gradient(135deg,rgba(56,189,248,.30),rgba(14,165,233,.20));border-color:#7dd3fc}
   .sortbox{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted);font-weight:700}
   select{
     font:inherit;font-size:13px;font-weight:700;color:var(--text);
@@ -132,6 +136,8 @@
   .badge.race-elyos{color:#93c5fd;border-color:rgba(96,165,250,.5);background:rgba(30,64,175,.35)}
   .badge.job{color:var(--jc,#c4b5fd);border-color:color-mix(in srgb,var(--jc,#a78bfa) 55%,transparent);background:color-mix(in srgb,var(--jc,#a78bfa) 16%,rgba(13,17,23,.7))}
   .badge.lv{color:var(--bright);border-color:var(--border);background:rgba(13,17,23,.72)}
+  .badge.server{color:#fde68a;border-color:rgba(251,191,36,.5);background:rgba(120,53,15,.4)}
+  .badge.server.srv-ariel{color:#7dd3fc;border-color:rgba(56,189,248,.55);background:rgba(12,74,110,.45)}
   .no-img{background:radial-gradient(circle at 50% 30%,color-mix(in srgb,var(--jc,#a78bfa) 38%,#05070b),#05070b 72%)}
   .no-img img{display:none}
   .fallback{
@@ -323,7 +329,7 @@
   <div class="wrap header-inner">
     <a class="brand" href="./">
       <img src="https://rejoice.kr/favicon.svg" alt="" width="30" height="30">
-      <span class="server">트리니엘</span>
+      <span class="server">트리니엘 · 아리엘</span>
       <span>내 캐릭터 정보</span>
     </a>
     <div class="header-actions">
@@ -338,7 +344,10 @@
   <div class="meta-line" id="meta-line"></div>
 
   <section class="toolbar">
-    <div class="chips" id="job-chips" role="tablist" aria-label="직업 필터"></div>
+    <div class="filter-stack">
+      <div class="chips server-chips" id="server-chips" role="tablist" aria-label="서버 필터"></div>
+      <div class="chips" id="job-chips" role="tablist" aria-label="직업 필터"></div>
+    </div>
     <div class="sortbox">
       <label for="sort-select">정렬</label>
       <select id="sort-select">
@@ -378,7 +387,7 @@
 (function () {
   "use strict";
 
-  var STATE = { data: null, job: "all", sort: "default", modalId: null };
+  var STATE = { data: null, server: "all", job: "all", sort: "default", modalId: null };
 
   var JOB_COLORS = {
     "살성": "#c084fc",
@@ -387,7 +396,9 @@
     "정령성": "#2dd4bf",
     "궁성": "#4ade80",
     "수호성": "#60a5fa",
-    "권성": "#fb923c"
+    "권성": "#fb923c",
+    "호법성": "#facc15",
+    "치유성": "#34d399"
   };
 
   function esc(v) {
@@ -401,6 +412,7 @@
     return Number(v).toLocaleString("ko-KR");
   }
   function jobColor(job) { return JOB_COLORS[job] || "#a78bfa"; }
+  function serverOf(c) { return c.server || "트리니엘"; }
   function $(id) { return document.getElementById(id); }
 
   function toast(msg, isErr) {
@@ -430,11 +442,15 @@
     var cpChar = ok.find(function (c) { return c.combat_power === maxCp; });
     var ilChar = ok.find(function (c) { return c.item_level === maxIl; });
     var meta = d.meta || {};
+    var serverNames = (meta.servers && meta.servers.length ? meta.servers.map(function (s) { return s.name; }) : [meta.server || "트리니엘"]).join(" · ");
+    var serverSub = (meta.servers && meta.servers.length)
+      ? meta.servers.map(function (s) { return s.name + " " + s.count; }).join(" · ")
+      : (chars.length - ok.length > 0 ? "미등록 " + (chars.length - ok.length) + "명 포함" : "전원 등록");
     $("kpi-row").innerHTML =
       '<div class="kpi">' +
         '<div class="k-label">등록 캐릭터</div>' +
         '<div class="k-value">' + ok.length + ' <span style="font-size:15px;color:var(--muted)">/ ' + chars.length + '</span></div>' +
-        '<div class="k-sub">' + (chars.length - ok.length > 0 ? "미등록 " + (chars.length - ok.length) + "명 포함" : "전원 등록") + '</div>' +
+        '<div class="k-sub">' + esc(serverSub) + '</div>' +
       '</div>' +
       '<div class="kpi hero">' +
         '<div class="k-label">최고 전투력</div>' +
@@ -449,18 +465,38 @@
       '<div class="kpi">' +
         '<div class="k-label">기준일</div>' +
         '<div class="k-value" style="font-size:22px">' + esc(meta.baseline_date || "—") + '</div>' +
-        '<div class="k-sub">' + esc(meta.server || "트리니엘") + ' 서버</div>' +
+        '<div class="k-sub">' + esc(serverNames) + ' 서버</div>' +
       '</div>';
 
     $("meta-line").innerHTML =
       '<span><i class="dot"></i>마지막 자동 갱신 <b>' + esc(meta.updated_at_kst || meta.updated_at || "—") + '</b></span>' +
       '<span>· 공식 캐릭터 정보실 API 실시간 조회' + (meta.atool_snapshot_date ? ' · 아툴 PVP 스냅샷 ' + esc(meta.atool_snapshot_date) : '') + '</span>' +
+      (meta.servers && meta.servers.length ? '<span>· ' + meta.servers.map(function (s) { return esc(s.name) + ' ' + esc(s.count) + '명'; }).join(' / ') + '</span>' : '') +
       '<span>· 자동 갱신 주기 30분(GitHub Actions)</span>';
   }
 
   /* ---------------- render: filters ---------------- */
-  function renderChips() {
+  function renderServerChips() {
     var chars = STATE.data.characters || [];
+    var counts = {};
+    chars.forEach(function (c) {
+      var s = serverOf(c);
+      counts[s] = (counts[s] || 0) + 1;
+    });
+    var order = (STATE.data.meta && STATE.data.meta.servers && STATE.data.meta.servers.length)
+      ? STATE.data.meta.servers.map(function (s) { return s.name; })
+      : Object.keys(counts);
+    order.forEach(function (s) { if (!counts[s]) counts[s] = 0; });
+    var html = '<button class="chip' + (STATE.server === "all" ? " active" : "") + '" data-server="all" role="tab">전체 <span class="count">' + chars.length + '</span></button>';
+    order.forEach(function (s) {
+      html += '<button class="chip' + (STATE.server === s ? " active" : "") + '" data-server="' + esc(s) + '" role="tab">' + esc(s) + ' <span class="count">' + (counts[s] || 0) + '</span></button>';
+    });
+    $("server-chips").innerHTML = html;
+  }
+
+  function renderChips() {
+    var all = STATE.data.characters || [];
+    var chars = all.filter(function (c) { return STATE.server === "all" || serverOf(c) === STATE.server; });
     var counts = {};
     var order = [];
     chars.forEach(function (c) {
@@ -468,6 +504,7 @@
       if (!counts[c.job]) { counts[c.job] = 0; order.push(c.job); }
       counts[c.job]++;
     });
+    if (STATE.job !== "all" && STATE.job !== "__none__" && !counts[STATE.job]) STATE.job = "all";
     var html = '<button class="chip' + (STATE.job === "all" ? " active" : "") + '" data-job="all" role="tab">전체 <span class="count">' + chars.length + '</span></button>';
     order.forEach(function (job) {
       html += '<button class="chip' + (STATE.job === job ? " active" : "") + '" data-job="' + esc(job) + '" role="tab" style="color:' + jobColor(job) + '">' +
@@ -487,6 +524,8 @@
 
   function cardHtml(c) {
     var jc = jobColor(c.job);
+    var srv = serverOf(c);
+    var srvBadge = '<span class="badge server' + (srv === "아리엘" ? " srv-ariel" : "") + '">' + esc(srv) + '</span>';
     if (c.status !== "ok") {
       var sim = c.similar;
       return '<article class="card notfound" data-id="' + esc(c.id) + '" style="--jc:' + jc + '">' +
@@ -494,12 +533,12 @@
           '<div class="fallback">' +
             '<div class="fb-ring">?</div>' +
             '<div class="fb-job">미등록 / 검색 불가</div>' +
-            '<div class="fb-sub">트리니엘 서버에서 검색되지 않음</div>' +
+            '<div class="fb-sub">' + esc(srv) + ' 서버에서 검색되지 않음</div>' +
           '</div>' +
-          '<div class="media-top"><div class="badges"><span class="badge">미등록</span></div></div>' +
+          '<div class="media-top"><div class="badges">' + srvBadge + '<span class="badge">미등록</span></div></div>' +
         '</div>' +
         '<div class="card-body">' +
-          '<div class="card-head"><div><h3 class="card-name">' + esc(c.name) + '</h3><div class="card-guild">트리니엘 · 닉네임 미검색</div></div></div>' +
+          '<div class="card-head"><div><h3 class="card-name">' + esc(c.name) + '</h3><div class="card-guild">' + esc(srv) + ' · 닉네임 미검색</div></div></div>' +
           '<div class="note-box">' + esc(c.note || "아이온2 공식 캐릭터 검색에서 찾을 수 없습니다.") + '</div>' +
           (sim ? '<div class="similar"><div>유사 닉네임 <b>' + esc(sim.name) + '</b><br><span style="color:var(--muted)">' + esc(sim.job) + ' · ' + esc(sim.race) + ' · Lv.' + esc(sim.level) + ' · 전투력 ' + num(sim.combat_power) + '</span></div><a class="btn ghost" href="' + esc(sim.official_url) + '" target="_blank" rel="noopener">보기 →</a></div>' : '') +
           '<div class="card-foot">' +
@@ -527,6 +566,7 @@
         '<div class="grad"></div>' +
         '<div class="media-top">' +
           '<div class="badges">' +
+            srvBadge +
             '<span class="badge ' + (c.race === "천족" ? "race-elyos" : "race-asmo") + '">' + esc(c.race) + '</span>' +
             '<span class="badge job">' + esc(c.job) + '</span>' +
           '</div>' +
@@ -557,6 +597,7 @@
 
   function visibleCharacters() {
     var chars = (STATE.data.characters || []).slice();
+    if (STATE.server !== "all") chars = chars.filter(function (c) { return serverOf(c) === STATE.server; });
     if (STATE.job === "__none__") chars = chars.filter(function (c) { return c.status !== "ok"; });
     else if (STATE.job !== "all") chars = chars.filter(function (c) { return c.status === "ok" && c.job === STATE.job; });
 
@@ -593,6 +634,7 @@
 
   function render() {
     renderKpis();
+    renderServerChips();
     renderChips();
     renderGrid();
   }
@@ -619,7 +661,7 @@
             '<span class="badge ' + (c.race === "천족" ? "race-elyos" : "race-asmo") + '">' + esc(c.race) + '</span>' +
             '<span class="badge job" style="--jc:' + jc + '">' + esc(c.job) + '</span>' +
             '<span class="badge">Lv.' + esc(c.level) + '</span>' +
-            '<span class="badge">' + esc(c.server) + '</span>' +
+            '<span class="badge server' + (c.server === "아리엘" ? " srv-ariel" : "") + '">' + esc(c.server) + '</span>' +
           '</div>' +
           '<h2 id="modal-title">' + esc(c.name) + '</h2>' +
           '<div class="m-meta">레기온 <b>' + esc(c.guild || "없음") + '</b> · 성별 ' + esc(c.gender || "—") +
@@ -798,6 +840,14 @@
   /* ---------------- events ---------------- */
   document.addEventListener("click", function (e) {
     var t = e.target;
+    var schip = t.closest ? t.closest('.chip[data-server]') : null;
+    if (schip) {
+      STATE.server = schip.getAttribute("data-server");
+      renderChips();
+      renderServerChips();
+      renderGrid();
+      return;
+    }
     var chip = t.closest ? t.closest(".chip") : null;
     if (chip) {
       STATE.job = chip.getAttribute("data-job");

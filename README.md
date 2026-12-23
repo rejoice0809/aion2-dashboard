@@ -1,28 +1,38 @@
-# 아이온2 — 트리니엘 내 캐릭터 정보 (aion2-dashboard)
+# 아이온2 — 트리니엘 · 아리엘 내 캐릭터 정보 (aion2-dashboard)
 
-`https://aion2-dashboard.rejoice.kr/` — 아이온2 **트리니엘** 서버 7캐릭터(징아·해나리·정단비·까스활명수·펜잘·알마겔·부루펜)의 정보 대시보드.
+`https://aion2-dashboard.rejoice.kr/` — 아이온2 **트리니엘**(serverId `2003`)·**아리엘**(serverId `1006`) 두 서버 **12캐릭터**의 정보 대시보드.
+
+| 서버 | 캐릭터 |
+| --- | --- |
+| 트리니엘 (10명) | 징아 · 해나리 · 정단비 · 까스활명수 · 펜잘 · 알마겔 · 부루펜 · **장찡찡** · **낙센** · **암씨룽** |
+| 아리엘 (2명) | **철학** · **꼬꼬밍** |
 
 ## 구조
 
 | 경로 | 설명 |
 | --- | --- |
-| `index.html` | 정적 대시보드 (다크 게이밍 UI, 직업 필터·정렬, 상세 모달, 실시간 새로고침) |
+| `index.html` | 정적 대시보드 (다크 게이밍 UI, 서버·직업 필터, 정렬, 상세 모달, 실시간 새로고침) |
 | `data/characters.json` | 캐릭터 스냅샷 데이터 (공식 API 조회 + 아툴 스코어 보강) |
-| `data/atool_snapshot.json` | 아툴(aion2tool.com) 페이지에서 2026-12-23 직접 확인한 PVP 점수·랭킹·딜 스탯 육각형 |
+| `data/atool_snapshot.json` | 아툴(aion2tool.com) 페이지에서 2026-12-23 직접 확인한 PVP 점수·랭킹·딜 스탯 육각형 (`"서버:닉네임"` 키, 기존 트리니엘 7명은 닉네임 키 호환) |
 | `assets/*.jpg` | 공식 프로필 이미지 (512×512, 로컬 보관 → hotlink/CORS 차단 없음) |
 | `scripts/update_characters.py` | 공식 API에서 최신 정보를 조회해 `data/characters.json`·이미지를 갱신하는 스크립트 |
 | `CNAME` | `aion2-dashboard.rejoice.kr` (유지) |
 
+### 캐릭터 추가·멀티 서버 방법
+
+`scripts/update_characters.py` 의 `SERVERS`(서버명·serverId·아툴 race)와 `CHARACTERS` 목록에 `{"id": "영문id", "name": "닉네임", "server": "서버명"}` 한 줄을 추가하고 `python3 scripts/update_characters.py` 를 실행하면 됩니다. 아툴 PVP·육각형 스냅샷은 `data/atool_snapshot.json` 에 `"서버:닉네임"` 키로 넣습니다.
+
 ## 데이터 출처
 
 1. **아이온2 공식 캐릭터 정보실 API (우선 소스)**
-   - 검색: `https://api-search.plaync.com/aion2/search/v2/character?keyword=…&serverId=2003`
-   - 정보: `https://aion2.plaync.com/api/character/info?lang=ko&serverId=2003&characterId=…`
-   - 장비: `https://aion2.plaync.com/api/character/equipment?lang=ko&serverId=2003&characterId=…`
+   - 검색: `https://api-search.plaync.com/aion2/search/v2/character?keyword=…&serverId=2003` (아리엘은 `serverId=1006`)
+   - 정보: `https://aion2.plaync.com/api/character/info?lang=ko&serverId=…&characterId=…`
+   - 장비: `https://aion2.plaync.com/api/character/equipment?lang=ko&serverId=…&characterId=…`
    - 이미지: 공식 프로필 이미지 URL → HTTP/1.1 리다이렉트 → CDN JPEG 저장
 2. **아툴(aion2tool.com) — 보조**
-   - `POST https://www.aion2tool.com/api/character/search` → 전투력 서버 순위, 아툴 전투 점수(PVE)
+   - `POST https://www.aion2tool.com/api/character/search` → 전투력 서버 순위, 아툴 전투 점수(PVE). `race` 는 1=천족(아리엘), 2=마족(트리니엘)으로 공식 정보의 `raceId` 를 그대로 사용
    - 아툴 PVP 점수·등급·6축, 딜 스탯 육각형, 전투력 랭킹 퍼센트 → 2026-12-23 수동 확인 스냅샷(`data/atool_snapshot.json`)
+   - 캐릭터 페이지 URL: `https://www.aion2tool.com/char/serverid=<serverId>/<닉네임>`
 
 ### 실시간 조회 / CORS 확인 결과
 
@@ -88,6 +98,6 @@ jobs:
 python3 scripts/update_characters.py
 ```
 
-- 7캐릭(트리니엘=서버 ID 2003)을 공식 검색 API로 찾아 정보·장비·이미지를 갱신합니다.
+- 12캐릭(트리니엘 10명=서버 ID 2003, 아리엘 2명=서버 ID 1006)을 공식 검색 API로 찾아 정보·장비·이미지를 갱신합니다.
 - 검색에서 정확 일치 캐릭터가 없으면 `status: "not_found"`로 기록되며, 나중에 검색되기 시작하면 자동으로 `ok`로 바뀝니다.
 - 아툴 보조 API가 실패하면 기존 `atool` 값을 유지합니다.
