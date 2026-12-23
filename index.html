@@ -924,7 +924,7 @@
       '<div class="ip-title"><h3 class="ip-name" id="item-title">' + esc(d.name || "") + '</h3><div class="ip-badges">' +
         (gradeTxt ? '<span class="ip-badge grade">' + esc(gradeTxt) + '</span>' : '') +
         '<span class="ip-badge">' + esc(slotLabel) + '</span>' +
-        (d.category ? '<span class="ip-badge">' + esc(d.category) + '</span>' : '') +
+        (d.category && d.category !== slotLabel ? '<span class="ip-badge">' + esc(d.category) + '</span>' : '') +
         (d.enchant ? '<span class="ip-badge enchant">강화 +' + esc(d.enchant) + '</span>' : '') +
         (d.exceed ? '<span class="ip-badge enchant">돌파 ' + esc(d.exceed) + '단계</span>' : '') +
       '</div></div></div>';
