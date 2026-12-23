@@ -3,6 +3,30 @@
   "source": "아툴(aion2tool.com) 캐릭터 페이지 직접 확인",
   "note": "아툴 PVP 점수·딜 스탯 육각형·전투력 랭킹 퍼센트는 아툴 페이지에서만 계산·표시되어 서버측 API로 갱신되지 않습니다. 2026-12-23 확인값입니다.",
   "characters": {
+    "징아": {
+      "best_combat_power": 1147792,
+      "pvp": {
+        "score": 551,
+        "tier": "실버",
+        "overall_percent": 46.2,
+        "overall_rank": 41216,
+        "overall_total": 89305,
+        "job_percent": 47.6,
+        "job_rank": 5683,
+        "job_total": 11937,
+        "server_percent": 49.7,
+        "server_rank": 2208,
+        "server_total": 4443,
+        "axes": { "화력": 59, "적중": 59, "상태이상": 30, "회피·막기": 55, "저항": 63, "생존": 43 }
+      },
+      "combat_rank": {
+        "overall_percent": 5.13, "overall_rank": 30069, "overall_total": 586269,
+        "job_percent": 5.67, "job_rank": 4107, "job_total": 72449,
+        "server_percent": 7.41, "server_rank": 1575, "server_total": 21241,
+        "bracket_label": "6,500~7,100", "bracket_percent": 29.26, "bracket_rank": 12796, "bracket_total": 43730
+      },
+      "hexagon": { "공격력": 10301, "피증": 135.7, "무피증": 72.2, "전후피증": 7.1, "전속": 75.7, "강타": 39.0 }
+    },
     "해나리": {
       "best_combat_power": 1023209,
       "pvp": {

@@ -5,8 +5,8 @@
     "server": "트리니엘",
     "server_id": 2003,
     "baseline_date": "2026-12-23",
-    "updated_at": "2026-12-23T14:51:35+09:00",
-    "updated_at_kst": "2026-12-23 14:51 KST",
+    "updated_at": "2026-12-23T14:54:52+09:00",
+    "updated_at_kst": "2026-12-23 14:54 KST",
     "registered": 7,
     "requested": 7,
     "source_primary": "AION2 공식 캐릭터 정보실 API (api-search.plaync.com · aion2.plaync.com)",
@@ -616,9 +616,55 @@
         "in_game_combat_power": 1147792,
         "nc_combat_power": 1147792,
         "lumiel_points": 124,
+        "pvp": {
+          "score": 551,
+          "tier": "실버",
+          "overall_percent": 46.2,
+          "overall_rank": 41216,
+          "overall_total": 89305,
+          "job_percent": 47.6,
+          "job_rank": 5683,
+          "job_total": 11937,
+          "server_percent": 49.7,
+          "server_rank": 2208,
+          "server_total": 4443,
+          "axes": {
+            "화력": 59,
+            "적중": 59,
+            "상태이상": 30,
+            "회피·막기": 55,
+            "저항": 63,
+            "생존": 43
+          }
+        },
+        "combat_rank": {
+          "overall_percent": 5.13,
+          "overall_rank": 30069,
+          "overall_total": 586269,
+          "job_percent": 5.67,
+          "job_rank": 4107,
+          "job_total": 72449,
+          "server_percent": 7.41,
+          "server_rank": 1575,
+          "server_total": 21241,
+          "bracket_label": "6,500~7,100",
+          "bracket_percent": 29.26,
+          "bracket_rank": 12796,
+          "bracket_total": 43730
+        },
+        "hexagon": {
+          "공격력": 10301,
+          "피증": 135.7,
+          "무피증": 72.2,
+          "전후피증": 7.1,
+          "전속": 75.7,
+          "강타": 39.0
+        },
+        "best_combat_power": 1147792,
+        "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%A7%95%EC%95%84"
       },
-      "updated_at": "2026-12-23T14:51:35+09:00"
+      "updated_at": "2026-12-23T14:54:52+09:00"
     },
     {
       "id": "haenari",
@@ -1266,7 +1312,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%ED%95%B4%EB%82%98%EB%A6%AC"
       },
-      "updated_at": "2026-12-23T14:51:35+09:00"
+      "updated_at": "2026-12-23T14:54:52+09:00"
     },
     {
       "id": "jeongdanbi",
@@ -1914,7 +1960,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%A0%95%EB%8B%A8%EB%B9%84"
       },
-      "updated_at": "2026-12-23T14:51:35+09:00"
+      "updated_at": "2026-12-23T14:54:52+09:00"
     },
     {
       "id": "kkaseu",
@@ -2562,7 +2608,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EA%B9%8C%EC%8A%A4%ED%99%9C%EB%AA%85%EC%88%98"
       },
-      "updated_at": "2026-12-23T14:51:35+09:00"
+      "updated_at": "2026-12-23T14:54:52+09:00"
     },
     {
       "id": "penzal",
@@ -3210,7 +3256,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%ED%8E%9C%EC%9E%98"
       },
-      "updated_at": "2026-12-23T14:51:35+09:00"
+      "updated_at": "2026-12-23T14:54:52+09:00"
     },
     {
       "id": "almagel",
@@ -3858,7 +3904,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%95%8C%EB%A7%88%EA%B2%94"
       },
-      "updated_at": "2026-12-23T14:51:35+09:00"
+      "updated_at": "2026-12-23T14:54:52+09:00"
     },
     {
       "id": "burupen",
@@ -4497,7 +4543,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EB%B6%80%EB%A3%A8%ED%8E%9C"
       },
-      "updated_at": "2026-12-23T14:51:35+09:00"
+      "updated_at": "2026-12-23T14:54:52+09:00"
     }
   ]
 }
