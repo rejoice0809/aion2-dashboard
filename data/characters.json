@@ -18,8 +18,8 @@
       }
     ],
     "baseline_date": "2026-12-23",
-    "updated_at": "2026-12-23T19:05:24+09:00",
-    "updated_at_kst": "2026-12-23 19:05 KST",
+    "updated_at": "2026-12-23T22:32:14+09:00",
+    "updated_at_kst": "2026-12-23 22:32 KST",
     "registered": 12,
     "requested": 12,
     "source_primary": "AION2 공식 캐릭터 정보실 API (api-search.plaync.com · aion2.plaync.com)",
@@ -51,7 +51,7 @@
       "gender": "여성",
       "guild": "Dream",
       "item_level": 6832,
-      "combat_power": 1147802,
+      "combat_power": 1152088,
       "title": {
         "name": "비탄의 설원을 지배한",
         "grade": "Legend",
@@ -115,13 +115,13 @@
           "name": "네자칸",
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Weapon_Sword_1H.png",
           "boardOpen": 1,
-          "open": 127,
+          "open": 118,
           "total": 152,
-          "percent": 84,
+          "percent": 78,
           "statEffects": [
-            "생명력 +1300",
-            "정신력 +600",
-            "치명타 저항 +100",
+            "생명력 +1500",
+            "정신력 +500",
+            "치명타 저항 +30",
             "추가 공격력 +205",
             "치명타 +200",
             "재시전 시간 감소 +5%",
@@ -133,7 +133,6 @@
             "내려찍기 +1",
             "약점 파악 +2",
             "발목 베기 +1",
-            "보호의 갑옷 +2",
             "예리한 일격 +1",
             "충격 해제 +1",
             "도약 찍기 +1",
@@ -153,16 +152,16 @@
           "name": "지켈",
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Weapon_Mace.png",
           "boardOpen": 1,
-          "open": 123,
+          "open": 117,
           "total": 152,
-          "percent": 81,
+          "percent": 77,
           "statEffects": [
-            "생명력 +1000",
+            "생명력 +1400",
             "피해 내성 +10%",
             "추가 명중 +150",
-            "정신력 +500",
+            "정신력 +400",
             "피해 증폭 +10%",
-            "치명타 저항 +140",
+            "치명타 저항 +60",
             "추가 공격력 +100",
             "치명타 +210",
             "추가 방어력 +1000"
@@ -192,25 +191,24 @@
           "name": "바이젤",
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Weapon_Sword_1H.png",
           "boardOpen": 1,
-          "open": 127,
+          "open": 122,
           "total": 152,
-          "percent": 84,
+          "percent": 80,
           "statEffects": [
-            "생명력 +1400",
+            "생명력 +1700",
             "치명타 피해 증폭 +20%",
             "정신력 +550",
-            "치명타 저항 +120",
+            "치명타 저항 +70",
             "추가 공격력 +105",
-            "치명타 피해 내성 +20%",
             "치명타 +200",
-            "추가 방어력 +1000"
+            "추가 방어력 +1050"
           ],
           "skillEffects": [
+            "돌진 일격 +1",
             "파괴 충동 +1",
             "내려찍기 +1",
             "약점 파악 +1",
             "발목 베기 +1",
-            "보호의 갑옷 +1",
             "충격 해제 +1",
             "예리한 일격 +1",
             "도약 찍기 +1",
@@ -234,25 +232,24 @@
           "name": "트리니엘",
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Weapon_Mace.png",
           "boardOpen": 1,
-          "open": 123,
+          "open": 116,
           "total": 152,
-          "percent": 81,
+          "percent": 76,
           "statEffects": [
-            "생명력 +1200",
-            "정신력 +550",
-            "다단 히트 저항 +3%",
-            "치명타 저항 +160",
+            "생명력 +1500",
+            "정신력 +500",
+            "치명타 저항 +50",
             "추가 공격력 +100",
             "치명타 +210",
             "다단 히트 적중 +12%",
-            "추가 방어력 +850"
+            "추가 방어력 +1000"
           ],
           "skillEffects": [
+            "돌진 일격 +1",
             "내려찍기 +1",
             "파괴 충동 +1",
             "약점 파악 +1",
             "발목 베기 +1",
-            "보호의 갑옷 +1",
             "예리한 일격 +1",
             "충격 해제 +1",
             "도약 찍기 +1",
@@ -276,21 +273,20 @@
           "name": "루미엘",
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Weapon_Sword_1H.png",
           "boardOpen": 1,
-          "open": 85,
+          "open": 120,
           "total": 152,
-          "percent": 56,
+          "percent": 79,
           "statEffects": [
-            "생명력 +700",
-            "정신력 +550",
-            "추가 공격력 +95",
+            "생명력 +1800",
+            "정신력 +450",
+            "추가 공격력 +105",
             "공격력 증가 +6%",
-            "치명타 +90",
+            "치명타 +230",
             "방어력 증가 +6%",
-            "추가 방어력 +800",
-            "철벽 +1%",
+            "추가 방어력 +1200",
+            "철벽 +6%",
             "추가 명중 +20",
             "추가 회피 +20",
-            "재생 +2%",
             "치명타 저항 +70",
             "생명력 증가 +3%",
             "막기 +20",
@@ -482,7 +478,7 @@
           "id": 11360000,
           "name": "돌진 일격",
           "category": "Active",
-          "level": 12,
+          "level": 14,
           "need_level": 1,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_036.png",
           "acquired": true,
@@ -532,7 +528,7 @@
           "id": 11720000,
           "name": "보호의 갑옷",
           "category": "Passive",
-          "level": 13,
+          "level": 9,
           "need_level": 1,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_002.png",
           "acquired": true,
@@ -1274,7 +1270,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%A7%95%EC%95%84"
       },
-      "updated_at": "2026-12-23T19:05:24+09:00"
+      "updated_at": "2026-12-23T22:32:14+09:00"
     },
     {
       "id": "haenari",
@@ -2511,7 +2507,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%ED%95%B4%EB%82%98%EB%A6%AC"
       },
-      "updated_at": "2026-12-23T19:05:24+09:00"
+      "updated_at": "2026-12-23T22:32:14+09:00"
     },
     {
       "id": "jeongdanbi",
@@ -3735,7 +3731,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%A0%95%EB%8B%A8%EB%B9%84"
       },
-      "updated_at": "2026-12-23T19:05:24+09:00"
+      "updated_at": "2026-12-23T22:32:14+09:00"
     },
     {
       "id": "kkaseu",
@@ -4973,7 +4969,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EA%B9%8C%EC%8A%A4%ED%99%9C%EB%AA%85%EC%88%98"
       },
-      "updated_at": "2026-12-23T19:05:24+09:00"
+      "updated_at": "2026-12-23T22:32:14+09:00"
     },
     {
       "id": "penzal",
@@ -6194,7 +6190,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%ED%8E%9C%EC%9E%98"
       },
-      "updated_at": "2026-12-23T19:05:24+09:00"
+      "updated_at": "2026-12-23T22:32:14+09:00"
     },
     {
       "id": "almagel",
@@ -7424,7 +7420,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%95%8C%EB%A7%88%EA%B2%94"
       },
-      "updated_at": "2026-12-23T19:05:24+09:00"
+      "updated_at": "2026-12-23T22:32:14+09:00"
     },
     {
       "id": "burupen",
@@ -8637,7 +8633,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EB%B6%80%EB%A3%A8%ED%8E%9C"
       },
-      "updated_at": "2026-12-23T19:05:24+09:00"
+      "updated_at": "2026-12-23T22:32:14+09:00"
     },
     {
       "id": "jangjjingjjing",
@@ -8655,8 +8651,8 @@
       "level": 55,
       "gender": "여성",
       "guild": "Dream",
-      "item_level": 6683,
-      "combat_power": 1107008,
+      "item_level": 6691,
+      "combat_power": 1108024,
       "title": {
         "name": "비탄의 설원을 지배한",
         "grade": "Legend",
@@ -9362,9 +9358,9 @@
         {
           "name": "지식",
           "type": "INT",
-          "value": 207,
+          "value": 208,
           "effects": [
-            "상태이상 적중 +20.7%"
+            "상태이상 적중 +20.8%"
           ]
         },
         {
@@ -9597,7 +9593,7 @@
         {
           "slot": "귀걸이 2",
           "slot_code": "Earring2",
-          "name": "건룡왕의 귀걸이",
+          "name": "빛나는 건룡왕의 귀걸이",
           "grade": "Unique",
           "enchant": 15,
           "exceed": 5,
@@ -9707,7 +9703,7 @@
           "slot_code": "Pendant",
           "name": "드라코닉 펜던트",
           "grade": "Epic",
-          "enchant": 12,
+          "enchant": 13,
           "exceed": 0,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Pendant_A_e_001.png"
         }
@@ -9865,7 +9861,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%9E%A5%EC%B0%A1%EC%B0%A1"
       },
-      "updated_at": "2026-12-23T19:05:24+09:00"
+      "updated_at": "2026-12-23T22:32:14+09:00"
     },
     {
       "id": "naksen",
@@ -11098,7 +11094,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EB%82%99%EC%84%BC"
       },
-      "updated_at": "2026-12-23T19:05:24+09:00"
+      "updated_at": "2026-12-23T22:32:14+09:00"
     },
     {
       "id": "amssirung",
@@ -12320,7 +12316,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%95%94%EC%94%A8%EB%A3%BD"
       },
-      "updated_at": "2026-12-23T19:05:24+09:00"
+      "updated_at": "2026-12-23T22:32:14+09:00"
     },
     {
       "id": "cheolhak",
@@ -12339,10 +12335,10 @@
       "gender": "여성",
       "guild": null,
       "item_level": 6721,
-      "combat_power": 1062878,
+      "combat_power": 1062868,
       "title": {
-        "name": "2026 메리 크리스마스",
-        "grade": "Special",
+        "name": "비탄의 설원을 지배한",
+        "grade": "Legend",
         "owned": 463,
         "total": 490,
         "equipped": [
@@ -13554,7 +13550,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=1006/%EC%B2%A0%ED%95%99"
       },
-      "updated_at": "2026-12-23T19:05:24+09:00"
+      "updated_at": "2026-12-23T22:32:14+09:00"
     },
     {
       "id": "kkokkoming",
@@ -14798,7 +14794,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=1006/%EA%BC%AC%EA%BC%AC%EB%B0%8D"
       },
-      "updated_at": "2026-12-23T19:05:24+09:00"
+      "updated_at": "2026-12-23T22:32:14+09:00"
     }
   ]
 }
