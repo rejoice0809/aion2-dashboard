@@ -522,7 +522,7 @@
 
     return '<article class="card" data-id="' + esc(c.id) + '" style="--jc:' + jc + '">' +
       '<div class="card-media">' +
-        (c.image ? '<img src="' + esc(c.image) + '" alt="' + esc(c.name) + ' 캐릭터 이미지" loading="lazy" width="512" height="512">' : '') +
+        (c.image ? '<img src="' + esc(c.image) + '" alt="' + esc(c.name) + ' 캐릭터 이미지" width="512" height="512">' : '') +
         '<div class="fallback"><div class="fb-ring">' + esc((c.job || "?").slice(0, 1)) + '</div><div class="fb-job">' + esc(c.job || "") + '</div><div class="fb-sub">이미지 없음</div></div>' +
         '<div class="grad"></div>' +
         '<div class="media-top">' +

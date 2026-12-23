@@ -26,10 +26,12 @@
       try {
         var d = f.contentDocument;
         if (d && d.documentElement) {
+          d.documentElement.style.overflowY = "hidden";
+          d.querySelectorAll("img[loading=lazy]").forEach(function (im) { im.loading = "eager"; });
           var H = Math.max(d.documentElement.scrollHeight, d.body ? d.body.scrollHeight : 0);
           if (H > 0) {
             f.style.height = H + "px";
-            document.title = "preview harness w=" + w + " h=" + H;
+            document.title = "preview harness w=" + w + " h=" + H + " cards=" + d.querySelectorAll(".card").length + " imgs=" + d.images.length + " loaded=" + [...d.images].filter(function (i) { return i.complete && i.naturalWidth > 0; }).length;
           }
         }
       } catch (e) {}
