@@ -918,7 +918,7 @@
             c.gear.map(function (g) {
               var lab = (g.enchant ? "+" + g.enchant : "") + (g.exceed ? " · 돌파 +" + g.exceed : "");
               var inner = (g.icon ? '<img src="' + esc(g.icon) + '" alt="" loading="lazy">' : '') +
-                '<div class="gi"><div class="gs">' + esc(g.slot) + ' · ' + esc(g.grade) + '</div><div class="gn" title="' + esc(g.name) + '">' + esc(g.name) + '</div></div>' +
+                '<div class="gi"><div class="gs">' + esc(g.slot) + ' · ' + esc(g.grade) + '</div><div class="gn">' + esc(g.name) + '</div></div>' +
                 '<div class="gl">' + esc(lab) + '</div>';
               if (!hasDetail) return '<div class="gear-item" data-hover-kind="gear" data-item-slot="' + esc(g.slot_code) + '">' + inner + '</div>';
               return '<button class="gear-item" type="button" data-hover-kind="gear" data-item-slot="' + esc(g.slot_code) + '" aria-label="' + esc(g.slot + ' ' + g.name + ' 상세 보기') + '">' + inner + '<span class="gchev" aria-hidden="true">›</span></button>';
@@ -1067,7 +1067,7 @@
       subRows.push({ html: esc(st.name) + (st.added ? '<span class="ht-tag">영혼 결속</span>' : ''), val: esc(st.value), added: !!st.added });
     });
     (d.subSkills || []).forEach(function (sk) {
-      subRows.push({ html: esc(sk.name) + ' Lv.' + esc(sk.level) + (sk.added ? '<span class="ht-tag">영혼 결속</span>' : ''), val: 'Lv.' + esc(sk.level), added: !!sk.added });
+      subRows.push({ html: esc(sk.name) + (sk.added ? '<span class="ht-tag">영혼 결속</span>' : ''), val: 'Lv.' + esc(sk.level), added: !!sk.added });
     });
     subRows.sort(function (a, b) { return Number(a.added) - Number(b.added); });
     if (kind === "arcana") {
