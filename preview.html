@@ -22,7 +22,6 @@
     f.style.width = w + "px";
     f.style.height = "1200px";
     document.getElementById("wrap").appendChild(f);
-    var tries = 0;
     function fit() {
       try {
         var d = f.contentDocument;
@@ -34,9 +33,8 @@
           }
         }
       } catch (e) {}
-      if (++tries < 30) setTimeout(fit, 500);
     }
-    f.addEventListener("load", function () { tries = 0; setTimeout(fit, 300); });
+    setInterval(fit, 400);
   })();
 </script>
 </body>
