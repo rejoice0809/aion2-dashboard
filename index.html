@@ -255,15 +255,79 @@
   .god-chip{font-size:11.5px;font-weight:700;border:1px solid var(--border-soft);background:rgba(13,17,23,.65);border-radius:8px;padding:4px 8px;color:var(--text)}
   .god-chip b{color:var(--purple-light);margin-left:4px}
   .gear-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-  .gear-item{display:flex;gap:9px;align-items:center;background:rgba(13,17,23,.65);border:1px solid var(--border-soft);border-radius:10px;padding:7px 9px;min-width:0}
+  .gear-item{display:flex;gap:9px;align-items:center;background:rgba(13,17,23,.65);border:1px solid var(--border-soft);border-radius:10px;padding:7px 9px;min-width:0;width:100%;font:inherit;color:inherit;text-align:left}
+  button.gear-item{cursor:pointer;transition:border-color .15s ease,background .15s ease,transform .05s ease}
+  button.gear-item:hover{border-color:rgba(167,139,250,.65);background:rgba(167,139,250,.1)}
+  button.gear-item:active{transform:translateY(1px)}
+  button.gear-item:focus-visible,.arcana-btn:focus-visible,.ip-close:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  .gear-item .gchev{flex:0 0 auto;color:var(--muted);font-size:17px;font-weight:900;line-height:1;padding-left:1px}
+  button.gear-item:hover .gchev{color:var(--purple-light)}
   .gear-item img{width:38px;height:38px;border-radius:8px;object-fit:cover;background:#05070b;flex:0 0 auto}
   .gear-item .gi{min-width:0;flex:1}
   .gear-item .gs{font-size:11px;color:var(--muted);font-weight:700}
   .gear-item .gn{font-size:12.5px;font-weight:800;color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .gear-item .gl{font-size:11px;color:var(--purple-light);font-weight:800;white-space:nowrap}
   .arcana-row{display:flex;flex-wrap:wrap;gap:6px}
-  .arcana-chip{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:700;background:rgba(13,17,23,.65);border:1px solid var(--border-soft);border-radius:999px;padding:3px 8px 3px 4px}
+  .arcana-chip{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:700;color:var(--text);background:rgba(13,17,23,.65);border:1px solid var(--border-soft);border-radius:999px;padding:3px 8px 3px 4px}
+  button.arcana-chip{cursor:pointer;font-family:inherit;transition:border-color .15s ease,background .15s ease}
+  button.arcana-chip:hover{border-color:rgba(167,139,250,.65);background:rgba(167,139,250,.12)}
   .arcana-chip img{width:22px;height:22px;border-radius:50%;object-fit:cover}
+  /* ---------- item detail overlay ---------- */
+  .item-overlay{
+    position:fixed;inset:0;z-index:80;background:rgba(4,6,10,.82);backdrop-filter:blur(5px);
+    display:none;align-items:flex-start;justify-content:center;padding:28px 14px;overflow-y:auto;
+  }
+  .item-overlay.open{display:flex}
+  .item-panel{
+    width:100%;max-width:660px;background:#11151d;border:1px solid var(--border);border-radius:20px;
+    box-shadow:0 30px 80px rgba(0,0,0,.65);overflow:hidden;position:relative;
+  }
+  .ip-head{display:flex;gap:14px;align-items:flex-start;padding:18px 18px 14px;border-bottom:1px solid var(--border-soft);
+    background:linear-gradient(135deg,color-mix(in srgb,var(--gc,#a78bfa) 18%,transparent),rgba(17,21,29,0) 62%)}
+  .ip-icon{width:64px;height:64px;border-radius:14px;object-fit:cover;background:#05070b;flex:0 0 auto;
+    border:2px solid color-mix(in srgb,var(--gc,#a78bfa) 70%,transparent);box-shadow:0 0 18px color-mix(in srgb,var(--gc,#a78bfa) 28%,transparent)}
+  .ip-title{min-width:0;flex:1}
+  .ip-name{margin:0 26px 4px 0;font-size:19px;font-weight:900;line-height:1.3;letter-spacing:-.01em;color:var(--gc,#fff);word-break:keep-all}
+  .ip-badges{display:flex;gap:6px;flex-wrap:wrap}
+  .ip-badge{font-size:11.5px;font-weight:800;padding:3px 8px;border-radius:999px;border:1px solid var(--border);background:rgba(13,17,23,.65);color:var(--text)}
+  .ip-badge.grade{color:var(--gc,#fff);border-color:color-mix(in srgb,var(--gc,#a78bfa) 60%,transparent);background:color-mix(in srgb,var(--gc,#a78bfa) 14%,rgba(13,17,23,.65))}
+  .ip-badge.enchant{color:#fde68a;border-color:rgba(251,191,36,.45);background:rgba(120,53,15,.3)}
+  .ip-close{position:absolute;top:12px;right:12px;z-index:2;width:34px;height:34px;border-radius:50%;border:1px solid var(--border);background:rgba(13,17,23,.8);color:var(--bright);font-size:17px;line-height:1;cursor:pointer}
+  .ip-close:hover{border-color:var(--accent)}
+  .ip-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:14px}
+  .ip-meta{display:flex;flex-wrap:wrap;gap:6px}
+  .ip-meta span{font-size:11.5px;color:var(--muted);background:rgba(13,17,23,.65);border:1px solid var(--border-soft);border-radius:8px;padding:4px 8px}
+  .ip-meta b{color:var(--text);font-weight:800}
+  .ip-sec{background:var(--panel-2);border:1px solid var(--border-soft);border-radius:14px;padding:12px 14px}
+  .ip-sec h5{margin:0 0 8px;font-size:12.5px;font-weight:800;color:var(--purple-light);letter-spacing:.02em;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+  .ip-sec h5 small{font-size:11px;font-weight:700;color:var(--muted);letter-spacing:0}
+  .ip-rows{display:flex;flex-direction:column;gap:5px}
+  .ip-row{display:flex;justify-content:space-between;gap:10px;font-size:13px;line-height:1.45;color:var(--text)}
+  .ip-row .k{color:var(--muted);font-weight:600;min-width:0}
+  .ip-row .v{font-weight:800;color:var(--bright);font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+  .ip-row .v em{font-style:normal;color:var(--muted);font-weight:700;font-size:11.5px;margin-left:3px}
+  .ip-row.surpass .k,.ip-row.surpass .v{color:#c4b5fd}
+  .ip-row.added .k{color:#c084fc}
+  .ip-tag{display:inline-block;font-size:10.5px;font-weight:800;color:#c084fc;border:1px solid rgba(192,132,252,.45);background:rgba(88,28,135,.28);border-radius:6px;padding:0 5px;margin-left:5px;vertical-align:1px}
+  .ip-stone-list{display:flex;flex-direction:column;gap:5px}
+  .ip-stone{display:flex;align-items:center;gap:8px;font-size:12.5px;background:rgba(13,17,23,.6);border:1px solid var(--border-soft);border-radius:9px;padding:6px 8px}
+  .ip-stone .no{flex:0 0 auto;width:18px;height:18px;border-radius:50%;display:grid;place-items:center;font-size:10px;font-weight:900;color:var(--muted);border:1px solid var(--border-soft);background:rgba(13,17,23,.8)}
+  .ip-stone .sn{font-weight:800;color:var(--gc,#e6edf3)}
+  .ip-stone .sv{font-weight:900;color:var(--bright);font-variant-numeric:tabular-nums;margin-left:auto;white-space:nowrap;padding-left:8px}
+  .ip-stone.empty{opacity:.62;font-style:italic;color:var(--muted)}
+  .ip-stone .sg{font-size:10.5px;font-weight:800;border:1px solid currentColor;border-radius:6px;padding:0 4px;margin-left:5px;opacity:.9}
+  .ip-stone .desc{color:var(--muted);font-size:11.5px;line-height:1.55;white-space:pre-line}
+  .ip-bonus{font-size:12px;color:var(--muted);line-height:1.5;padding:4px 0;border-top:1px dashed var(--border-soft)}
+  .ip-bonus:first-of-type{border-top:0}
+  .ip-bonus.on{color:var(--text)}
+  .ip-bonus b{color:var(--purple-light);font-weight:800;margin-right:5px}
+  .ip-setitems{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+  .ip-setitem{font-size:11px;font-weight:700;border:1px solid var(--border-soft);border-radius:999px;padding:2px 7px;color:var(--muted);background:rgba(13,17,23,.55)}
+  .ip-setitem.on{color:var(--text);border-color:rgba(167,139,250,.5);background:rgba(124,58,237,.16)}
+  .ip-desc{font-size:12.5px;color:var(--text);line-height:1.6;white-space:pre-line}
+  .ip-empty{font-size:12.5px;color:var(--muted);padding:4px 0}
+  .ip-loading{padding:40px 18px;text-align:center;color:var(--muted);font-size:13px;line-height:1.7}
+  .ip-foot{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:11.5px;color:var(--muted);border-top:1px solid var(--border-soft);padding-top:10px}
   .dae-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
   .dae-row{display:flex;align-items:center;gap:8px;font-size:12px}
   .dae-row .dn{width:62px;font-weight:700;color:var(--text);white-space:nowrap}
@@ -320,6 +384,11 @@
     .rank-grid{grid-template-columns:1fr}
     .dae-grid{grid-template-columns:1fr}
     .petwing{grid-template-columns:1fr}
+    .item-overlay{padding:12px 10px}
+    .ip-head{padding:14px 14px 12px;gap:12px}
+    .ip-icon{width:54px;height:54px}
+    .ip-name{font-size:17px}
+    .ip-body{padding:14px 14px 16px}
   }
 </style>
 </head>
@@ -374,6 +443,7 @@
       GitHub Actions(<code>.github/workflows/update-characters.yml</code>, 30분 주기)가 서버측에서 최신 정보를 조회해 <code>data/characters.json</code>을 자동 갱신합니다.
       <b>🔄 실시간 새로고침</b>을 누르면 가장 최근에 갱신된 데이터를 즉시 다시 불러옵니다.
       아툴 PVP 점수·랭킹 퍼센트는 아툴 페이지에서만 계산되는 값으로 2026-12-23 확인 스냅샷입니다.
+      장비 상세(마석·영혼 각인/조율·신석·세트)는 공식 장비 상세 API 응답을 캐릭터별 <code>assets/equipment/&lt;id&gt;.json</code>으로 저장해 두고, 상세 모달에서 부위를 누를 때 불러옵니다.
     </div>
   </footer>
 </main>
@@ -381,13 +451,25 @@
 <div class="modal-backdrop" id="modal-backdrop" aria-hidden="true">
   <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" id="modal"></div>
 </div>
+<div class="item-overlay" id="item-overlay" aria-hidden="true">
+  <div class="item-panel" role="dialog" aria-modal="true" aria-labelledby="item-title" id="item-panel"></div>
+</div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
 (function () {
   "use strict";
 
-  var STATE = { data: null, server: "all", job: "all", sort: "default", modalId: null };
+  var STATE = { data: null, server: "all", job: "all", sort: "default", modalId: null, itemCharId: null, itemSlot: null, detailCache: {} };
+
+  var GRADE_COLORS = {
+    Common: "#e6e6e6", Rare: "#52b35c", Legend: "#3d94d8",
+    Unique: "#fb9800", Epic: "#ee6c2a", Mythic: "#d33939", Special: "#34b798"
+  };
+  var GRADE_KO = {
+    Common: "일반", Rare: "희귀", Legend: "전설", Unique: "유일",
+    Epic: "영웅", Mythic: "신화", Special: "특수"
+  };}, {
 
   var JOB_COLORS = {
     "살성": "#c084fc",
@@ -412,6 +494,8 @@
     return Number(v).toLocaleString("ko-KR");
   }
   function jobColor(job) { return JOB_COLORS[job] || "#a78bfa"; }
+  function gradeColor(g) { return GRADE_COLORS[g] || "#a78bfa"; }
+  function gradeKo(g) { return GRADE_KO[g] || g || ""; }
   function serverOf(c) { return c.server || "트리니엘"; }
   function $(id) { return document.getElementById(id); }
 
@@ -755,21 +839,26 @@
 
     var gearHtml = "";
     if (c.gear && c.gear.length) {
+      var hasDetail = !!c.equipment_detail;
       gearHtml =
         '<section>' +
-          '<h4 class="sec-title">장비 <small>' + c.gear.length + '부위 · 공식 캐릭터 정보실</small></h4>' +
+          '<h4 class="sec-title">장비 <small>' + c.gear.length + '부위 · ' + (hasDetail ? '부위를 누르면 마석·영혼 각인·조율 상세' : '공식 캐릭터 정보실') + '</small></h4>' +
           '<div class="gear-grid">' +
             c.gear.map(function (g) {
-              var lab = (g.enchant ? "+" + g.enchant : "") + (g.exceed ? " · 초월 +" + g.exceed : "");
-              return '<div class="gear-item">' + (g.icon ? '<img src="' + esc(g.icon) + '" alt="" loading="lazy">' : '') +
+              var lab = (g.enchant ? "+" + g.enchant : "") + (g.exceed ? " · 돌파 +" + g.exceed : "");
+              var inner = (g.icon ? '<img src="' + esc(g.icon) + '" alt="" loading="lazy">' : '') +
                 '<div class="gi"><div class="gs">' + esc(g.slot) + ' · ' + esc(g.grade) + '</div><div class="gn" title="' + esc(g.name) + '">' + esc(g.name) + '</div></div>' +
-                '<div class="gl">' + esc(lab) + '</div></div>';
+                '<div class="gl">' + esc(lab) + '</div>';
+              if (!hasDetail) return '<div class="gear-item">' + inner + '</div>';
+              return '<button class="gear-item" type="button" data-item-slot="' + esc(g.slot_code) + '" aria-label="' + esc(g.slot + ' ' + g.name + ' 상세 보기') + '">' + inner + '<span class="gchev" aria-hidden="true">›</span></button>';
             }).join("") +
           '</div>' +
           ((c.arcana || []).length ?
-            '<h4 class="sec-title" style="margin-top:14px">아르카나 <small>' + c.arcana.length + '개</small></h4>' +
+            '<h4 class="sec-title" style="margin-top:14px">아르카나 <small>' + c.arcana.length + '개' + (hasDetail ? ' · 눌러서 상세' : '') + '</small></h4>' +
             '<div class="arcana-row">' + c.arcana.map(function (a) {
-              return '<span class="arcana-chip">' + (a.icon ? '<img src="' + esc(a.icon) + '" alt="" loading="lazy">' : '') + esc(a.name) + (a.enchant ? ' +' + esc(a.enchant) : '') + '</span>';
+              var achip = (a.icon ? '<img src="' + esc(a.icon) + '" alt="" loading="lazy">' : '') + esc(a.name) + (a.enchant ? ' +' + esc(a.enchant) : '');
+              if (!hasDetail) return '<span class="arcana-chip">' + achip + '</span>';
+              return '<button class="arcana-chip" type="button" data-item-slot="' + esc(a.slot_code) + '" aria-label="' + esc(a.slot + ' ' + a.name + ' 상세 보기') + '">' + achip + '</button>';
             }).join("") + '</div>' : '') +
         '</section>';
     }
@@ -814,9 +903,191 @@
     return head + '<div class="m-body">' + kpis + pvpSection + statHtml + petwingHtml + gearHtml + daeHtml + titleHtml + foot + '</div>';
   }
 
+  /* ---------------- item detail overlay ---------------- */
+  function closeItemDetail() {
+    STATE.itemCharId = null;
+    STATE.itemSlot = null;
+    var ov = $("item-overlay");
+    if (ov) { ov.classList.remove("open"); ov.setAttribute("aria-hidden", "true"); }
+    var p = $("item-panel");
+    if (p) p.innerHTML = "";
+  }
+
+  function itemDetailHtml(c, d, slotCode, meta) {
+    var gc = gradeColor(d.grade);
+    var slotRow = (c.gear || []).concat(c.arcana || []).filter(function (g) { return g.slot_code === slotCode; })[0] || {};
+    var slotLabel = slotRow.slot || slotCode;
+    var gradeTxt = d.gradeName || gradeKo(d.grade);
+    var h = '<button class="ip-close" type="button" id="item-close" aria-label="닫기">✕</button>';
+    h += '<div class="ip-head" style="--gc:' + gc + '">' +
+      (d.icon ? '<img class="ip-icon" src="' + esc(d.icon) + '" alt="">' : '') +
+      '<div class="ip-title"><h3 class="ip-name" id="item-title">' + esc(d.name || "") + '</h3><div class="ip-badges">' +
+        (gradeTxt ? '<span class="ip-badge grade">' + esc(gradeTxt) + '</span>' : '') +
+        '<span class="ip-badge">' + esc(slotLabel) + '</span>' +
+        (d.category ? '<span class="ip-badge">' + esc(d.category) + '</span>' : '') +
+        (d.enchant ? '<span class="ip-badge enchant">강화 +' + esc(d.enchant) + '</span>' : '') +
+        (d.exceed ? '<span class="ip-badge enchant">돌파 ' + esc(d.exceed) + '단계</span>' : '') +
+      '</div></div></div>';
+
+    h += '<div class="ip-body">';
+
+    var metas = [];
+    if (d.level) metas.push('아이템 레벨 <b>' + esc(d.level) + '</b>' + (d.levelValue ? ' <span>(+' + esc(d.levelValue) + ')</span>' : ''));
+    if (d.equipLevel > 1) metas.push('장착 제한 <b>Lv.' + esc(d.equipLevel) + '</b>');
+    if (d.race) metas.push('종족 제한 <b>' + esc(d.race) + '</b>');
+    if (d.classes && d.classes.length) metas.push('직업 제한 <b>' + esc(d.classes.join(", ")) + '</b>');
+    if (d.maxEnchant) metas.push('최대 강화 <b>+' + esc(d.maxEnchant) + '</b>' + (d.maxExceed ? ' · 최대 돌파 <b>' + esc(d.maxExceed) + '단계</b>' : ''));
+    if (metas.length) h += '<div class="ip-meta">' + metas.map(function (m) { return '<span>' + m + '</span>'; }).join("") + '</div>';
+
+    // 기본/주 옵션 + 돌파 옵션
+    var main = [];
+    (d.mainStats || []).forEach(function (s) {
+      var val;
+      if (s.exceed) { val = esc(s.extra || ""); }
+      else {
+        val = esc(s.minValue !== undefined && s.minValue !== null && s.minValue !== "" ? (s.minValue + " ~ " + s.value) : s.value);
+        if (s.extra) val += '<em>(+' + esc(s.extra) + ')</em>';
+      }
+      main.push('<div class="ip-row"><span class="k">' + esc(s.name) + '</span><span class="v">' + val + '</span></div>');
+    });
+    (d.surpassStats || []).forEach(function (s) {
+      main.push('<div class="ip-row surpass"><span class="k">' + esc(s.name) + '<span class="ip-tag" style="color:#c4b5fd;border-color:rgba(196,181,253,.45);background:rgba(59,130,246,.16)">돌파</span></span><span class="v">' + esc(s.value) + '</span></div>');
+    });
+    if (main.length) {
+      h += '<section class="ip-sec"><h5>기본 옵션 <small>주 옵션' + ((d.surpassStats || []).length ? ' · 돌파 효과 포함' : '') + '</small></h5><div class="ip-rows">' + main.join("") + '</div></section>';
+    }
+
+    // 영혼 각인(조율 대상 옵션) — 공식 페이지와 같이 추가(영혼 결속) 옵션은 뒤로
+    var soul = [];
+    (d.subStats || []).forEach(function (s) { soul.push({ n: s.name, v: s.value, added: !!s.added }); });
+    (d.subSkills || []).forEach(function (s) { soul.push({ n: s.name, v: "Lv." + s.level, added: !!s.added }); });
+    soul.sort(function (a, b) { return Number(a.added) - Number(b.added); });
+    if (soul.length || d.soulBindRate !== undefined && d.soulBindRate !== null) {
+      var rate = d.soulBindRate !== undefined && d.soulBindRate !== null ? '각인율 ' + esc(d.soulBindRate) + '%' : '';
+      var soulRows = soul.map(function (s) {
+        return '<div class="ip-row' + (s.added ? ' added' : '') + '"><span class="k">' + esc(s.n) + (s.added ? '<span class="ip-tag">영혼 결속</span>' : '') + '</span><span class="v">' + esc(s.v) + '</span></div>';
+      }).join("");
+      h += '<section class="ip-sec"><h5>영혼 각인 · 조율 <small>' + rate +
+        (d.subStatCount ? ' · 옵션 ' + esc(d.subStatCount) + '개' : '') +
+        (d.subSkillMax ? ' · 스킬 최대 ' + esc(d.subSkillMax) + '개' : '') + '</small></h5>' +
+        (soulRows ? '<div class="ip-rows">' + soulRows + '</div>' : '<div class="ip-empty">각인된 옵션이 없습니다.</div>') +
+        (soul.length ? '<div class="ip-empty" style="padding-top:6px;font-size:11px">조율로 바꿀 수 있는 각인 옵션입니다. 「영혼 결속」은 각인율 100%에서 추가된 옵션.</div>' : '') +
+        '</section>';
+    }
+
+    // 마석 각인(장신구는 영석 각인) — 빈 슬롯까지 표시
+    var mSlots = d.magicSlots || 0;
+    var stones = d.magicStones || [];
+    if (mSlots > 0 || stones.length) {
+      var mBy = {};
+      stones.forEach(function (s) { if (s.slot !== undefined && s.slot !== null) mBy[s.slot] = s; });
+      var mCount = Math.max(mSlots, stones.length);
+      var mRows = [];
+      for (var mi = 0; mi < mCount; mi++) {
+        var st = mBy[mi];
+        if (st) {
+          mRows.push('<div class="ip-stone" style="--gc:' + gradeColor(st.grade) + '"><span class="no">' + (mi + 1) + '</span><span class="sn">' + esc(st.name) + '<span class="sg">' + esc(gradeKo(st.grade)) + '</span></span><span class="sv">' + esc(st.value || "") + '</span></div>');
+        } else {
+          mRows.push('<div class="ip-stone empty"><span class="no">' + (mi + 1) + '</span>빈 슬롯</div>');
+        }
+      }
+      h += '<section class="ip-sec"><h5>' + (d.type === "Accessory" ? "영석 각인" : "마석 각인") + ' <small>' + esc(stones.length) + ' / ' + esc(mSlots) + ' 슬롯 장착</small></h5><div class="ip-stone-list">' + mRows.join("") + '</div></section>';
+    }
+
+    // 신석 각인
+    var gSlots = d.godSlots || 0;
+    var gods = d.godStones || [];
+    if (gSlots > 0 || gods.length) {
+      var gBy = {};
+      gods.forEach(function (s) { if (s.slot !== undefined && s.slot !== null) gBy[s.slot] = s; });
+      var gCount = Math.max(gSlots, gods.length);
+      var gRows = [];
+      for (var gi = 0; gi < gCount; gi++) {
+        var gs = gBy[gi];
+        if (gs) {
+          gRows.push('<div class="ip-stone" style="--gc:' + gradeColor(gs.grade) + ';flex-direction:column;align-items:stretch;gap:2px"><div style="display:flex;align-items:center;gap:8px"><span class="no">' + (gi + 1) + '</span><span class="sn" style="flex:1">' + esc(gs.name) + '<span class="sg">' + esc(gradeKo(gs.grade)) + '</span></span></div>' + (gs.desc ? '<div class="desc">' + esc(gs.desc) + '</div>' : '') + '</div>');
+        } else {
+          gRows.push('<div class="ip-stone empty"><span class="no">' + (gi + 1) + '</span>빈 슬롯</div>');
+        }
+      }
+      h += '<section class="ip-sec"><h5>신석 각인 <small>' + esc(gods.length) + ' / ' + esc(gSlots) + ' 슬롯 장착</small></h5><div class="ip-stone-list">' + gRows.join("") + '</div></section>';
+    }
+
+    // 세트 효과
+    if (d.set && ((d.set.bonuses || []).length || (d.set.items || []).length)) {
+      var eqc = d.set.equippedCount || 0;
+      var bonuses = (d.set.bonuses || []).map(function (b) {
+        var on = eqc >= (b.degree || 0);
+        return '<div class="ip-bonus' + (on ? ' on' : '') + '"><b>' + esc(b.degree) + '세트</b>' + esc((b.descriptions || []).join(" ")) + '</div>';
+      }).join("");
+      var setItems = (d.set.items || []).map(function (it) {
+        return '<span class="ip-setitem' + (it.equipped ? ' on' : '') + '">' + esc(it.name) + '</span>';
+      }).join("");
+      h += '<section class="ip-sec"><h5>세트 효과 <small>' + esc(d.set.name || "") + ' · ' + esc(eqc) + ' / ' + esc((d.set.items || []).length) + ' 착용</small></h5>' +
+        (bonuses ? '<div>' + bonuses + '</div>' : '') +
+        (setItems ? '<div class="ip-setitems">' + setItems + '</div>' : '') + '</section>';
+    }
+
+    if (d.desc) h += '<section class="ip-sec"><h5>설명</h5><div class="ip-desc">' + esc(d.desc) + '</div></section>';
+
+    var extras = [];
+    if ((d.costumes || []).length) extras.push('외형 <b>' + esc(d.costumes.join(", ")) + '</b>');
+    if ((d.sources || []).length) extras.push('획득처 <b>' + esc(d.sources.join(", ")) + '</b>');
+    if (d.enchantable !== undefined) extras.push(d.enchantable ? '강화 가능' : '강화 불가');
+    extras.push(d.storable ? '창고 보관 가능' : '창고 보관 불가');
+    extras.push(d.tradable ? '거래 가능' : '거래 불가');
+    h += '<div class="ip-meta">' + extras.map(function (m) { return '<span>' + m + '</span>'; }).join("") + '</div>';
+
+    h += '<div class="ip-foot"><span>공홈 데이터 갱신 · <b>' + esc(meta.updated_at_kst || (c.updated_at || "").replace("T", " ").slice(0, 16)) + '</b></span><span>출처 · AION2 공식 캐릭터 정보실 API</span></div>';
+    h += '</div>';
+    return h;
+  }
+
+  function openItemDetail(charId, slotCode) {
+    var c = (STATE.data.characters || []).find(function (x) { return x.id === charId; });
+    if (!c) return;
+    STATE.itemCharId = charId;
+    STATE.itemSlot = slotCode;
+    var overlay = $("item-overlay"), panel = $("item-panel");
+    overlay.classList.add("open");
+    overlay.setAttribute("aria-hidden", "false");
+    panel.innerHTML = '<button class="ip-close" type="button" id="item-close" aria-label="닫기">✕</button><div class="ip-loading">장비 상세를 불러오는 중…</div>';
+    var cb = $("item-close");
+    if (cb) cb.addEventListener("click", closeItemDetail);
+    var url = c.equipment_detail || ("assets/equipment/" + c.id + ".json");
+    var p = STATE.detailCache[c.id]
+      ? Promise.resolve(STATE.detailCache[c.id])
+      : fetch(url, { cache: "no-store" }).then(function (r) {
+          if (!r.ok) throw new Error("HTTP " + r.status);
+          return r.json();
+        }).then(function (doc) {
+          STATE.detailCache[c.id] = doc;
+          return doc;
+        });
+    p.then(function (doc) {
+      if (STATE.itemCharId !== charId || STATE.itemSlot !== slotCode) return;
+      var d = (doc.slots || {})[slotCode];
+      if (!d) {
+        panel.innerHTML = '<button class="ip-close" type="button" id="item-close" aria-label="닫기">✕</button><div class="ip-loading">이 부위의 상세 정보가 없습니다.</div>';
+        var b0 = $("item-close"); if (b0) b0.addEventListener("click", closeItemDetail);
+        return;
+      }
+      panel.innerHTML = itemDetailHtml(c, d, slotCode, doc.meta || {});
+      var b1 = $("item-close"); if (b1) b1.addEventListener("click", closeItemDetail);
+    }).catch(function (err) {
+      if (STATE.itemCharId !== charId || STATE.itemSlot !== slotCode) return;
+      delete STATE.detailCache[c.id];
+      panel.innerHTML = '<button class="ip-close" type="button" id="item-close" aria-label="닫기">✕</button><div class="ip-loading">장비 상세를 불러오지 못했습니다.<br><span style="font-size:11.5px">' + esc(err && err.message ? err.message : "") + '</span><br><br><button class="btn ghost" type="button" id="item-retry">다시 시도</button></div>';
+      var b2 = $("item-close"); if (b2) b2.addEventListener("click", closeItemDetail);
+      var rt = $("item-retry");
+      if (rt) rt.addEventListener("click", function () { openItemDetail(charId, slotCode); });
+    });
+  }
+
   function openModal(id) {
     var c = (STATE.data.characters || []).find(function (x) { return x.id === id; });
     if (!c) return;
+    closeItemDetail();
     STATE.modalId = id;
     var modal = $("modal");
     modal.innerHTML = modalHtml(c);
@@ -830,6 +1101,7 @@
     });
   }
   function closeModal() {
+    closeItemDetail();
     STATE.modalId = null;
     $("modal-backdrop").classList.remove("open");
     $("modal-backdrop").setAttribute("aria-hidden", "true");
@@ -860,9 +1132,16 @@
       openModal(detailBtn.getAttribute("data-id"));
       return;
     }
+    var itemBtn = t.closest ? t.closest("[data-item-slot]") : null;
+    if (itemBtn) {
+      openItemDetail(STATE.modalId, itemBtn.getAttribute("data-item-slot"));
+      return;
+    }
+    if (t === $("item-overlay")) { closeItemDetail(); return; }
     if (t === $("modal-backdrop")) closeModal();
   });
   document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && STATE.itemSlot) { closeItemDetail(); return; }
     if (e.key === "Escape" && STATE.modalId) closeModal();
   });
   $("sort-select").addEventListener("change", function (e) {
@@ -881,6 +1160,7 @@
     try {
       var data = await fetchData(true);
       STATE.data = data;
+      STATE.detailCache = {};
       render();
       if (STATE.modalId) openModal(STATE.modalId);
       if (manual) toast("최신 데이터로 갱신됨 · " + (data.meta && data.meta.updated_at_kst ? data.meta.updated_at_kst : ""));

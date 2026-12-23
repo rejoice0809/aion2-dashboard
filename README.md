@@ -15,8 +15,16 @@
 | `data/characters.json` | 캐릭터 스냅샷 데이터 (공식 API 조회 + 아툴 스코어 보강) |
 | `data/atool_snapshot.json` | 아툴(aion2tool.com) 페이지에서 2026-12-23 직접 확인한 PVP 점수·랭킹·딜 스탯 육각형 (`"서버:닉네임"` 키, 기존 트리니엘 7명은 닉네임 키 호환) |
 | `assets/*.jpg` | 공식 프로필 이미지 (512×512, 로컬 보관 → hotlink/CORS 차단 없음) |
-| `scripts/update_characters.py` | 공식 API에서 최신 정보를 조회해 `data/characters.json`·이미지를 갱신하는 스크립트 |
+| `assets/equipment/<id>.json` | 캐릭터별 착용 장비 상세 (기본 옵션·영혼 각인/조율·마석·신석·세트·각인율). 상세 모달에서 장비를 클릭할 때 온디맨드로 불러옵니다 |
+| `scripts/update_characters.py` | 공식 API에서 최신 정보를 조회해 `data/characters.json`·이미지·장비 상세를 갱신하는 스크립트 |
 | `CNAME` | `aion2-dashboard.rejoice.kr` (유지) |
+
+### 장비 클릭 상세(마석·조율)
+
+- 상세 모달의 장비 격자·아르카나 칩이 버튼으로 바뀌어, 누르면 **아이템 상세 패널**이 열립니다(ESC/바깥 클릭/✕ 닫기).
+- 표시 항목: 아이템명·등급색·강화/돌파·부위·템렙·아이콘, 기본 옵션(+돌파 옵션), **영혼 각인 · 조율** 옵션과 각인율(%), **마석 각인(장신구는 영석 각인)** 슬롯별 장착 상태(빈 슬롯 포함), **신석 각인**, 아르카나 **세트 효과**(착용 수·세트 아이템), 설명·외형·획득처, 공홈 갱신 시각.
+- 공식 API에는 글자 그대로의 `조율` 필드는 없고, 조율로 바뀌는 대상인 **영혼 각인 옵션**(`subStats`·`subSkills`)·**각인율**(`soulBindRate`)·**추가 옵션**(`added: true`, 영혼 결속)이 내려옵니다. 패널에서는 이를 영혼 각인 · 조율 섹션으로 보여 줍니다.
+- 상세 JSON은 워크플로의 `git add data/characters.json assets` 에 포함되도록 `assets/equipment/` 에 둡니다(워크플로 파일은 수정하지 않음). `data/characters.json` 의 각 캐릭터에 `equipment_detail` 경로가 들어 있습니다.
 
 ### 캐릭터 추가·멀티 서버 방법
 
@@ -28,6 +36,7 @@
    - 검색: `https://api-search.plaync.com/aion2/search/v2/character?keyword=…&serverId=2003` (아리엘은 `serverId=1006`)
    - 정보: `https://aion2.plaync.com/api/character/info?lang=ko&serverId=…&characterId=…`
    - 장비: `https://aion2.plaync.com/api/character/equipment?lang=ko&serverId=…&characterId=…`
+   - 장비 상세: `https://aion2.plaync.com/api/character/equipment/item?lang=ko&serverId=…&characterId=…&id=…&enchantLevel=…&slotPos=…` (기본 옵션·영혼 각인·마석·신석·세트 등)
    - 이미지: 공식 프로필 이미지 URL → HTTP/1.1 리다이렉트 → CDN JPEG 저장
 2. **아툴(aion2tool.com) — 보조**
    - `POST https://www.aion2tool.com/api/character/search` → 전투력 서버 순위, 아툴 전투 점수(PVE). `race` 는 1=천족(아리엘), 2=마족(트리니엘)으로 공식 정보의 `raceId` 를 그대로 사용
@@ -98,6 +107,6 @@ jobs:
 python3 scripts/update_characters.py
 ```
 
-- 12캐릭(트리니엘 10명=서버 ID 2003, 아리엘 2명=서버 ID 1006)을 공식 검색 API로 찾아 정보·장비·이미지를 갱신합니다.
+- 12캐릭(트리니엘 10명=서버 ID 2003, 아리엘 2명=서버 ID 1006)을 공식 검색 API로 찾아 정보·장비·이미지·장비 상세(4병렬 조회)를 갱신합니다. 전체 실행 시간 약 1분(로컬 측정 67초).
 - 검색에서 정확 일치 캐릭터가 없으면 `status: "not_found"`로 기록되며, 나중에 검색되기 시작하면 자동으로 `ok`로 바뀝니다.
 - 아툴 보조 API가 실패하면 기존 `atool` 값을 유지합니다.

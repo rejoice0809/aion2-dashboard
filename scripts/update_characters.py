@@ -14,6 +14,7 @@
 따라서 GitHub Actions(서버측)에서 이 스크립트를 주기 실행해 JSON을 갱신하고,
 페이지는 같은 출처의 data/characters.json 을 읽어 표시한다.
 """
+import concurrent.futures
 import datetime
 import json
 import re
@@ -45,6 +46,10 @@ DEFAULT_SERVER = "트리니엘"
 SEARCH_URL = "https://api-search.plaync.com/aion2/search/v2/character"
 INFO_URL = "https://aion2.plaync.com/api/character/info"
 EQUIP_URL = "https://aion2.plaync.com/api/character/equipment"
+ITEM_URL = "https://aion2.plaync.com/api/character/equipment/item"
+# 장비별 상세(마석·영혼 각인·신석·세트 등)는 캐릭터별 파일로 분리한다.
+# 워크플로가 `git add data/characters.json assets` 로 커밋하므로 assets/equipment/ 에 둔다.
+DETAIL_DIR = ASSETS_DIR / "equipment"
 ATOOL_SEARCH_URL = "https://www.aion2tool.com/api/character/search"
 OFFICIAL_CHAR_BASE = "https://aion2.plaync.com/ko-kr/characters"
 ATOOL_CHAR_BASE = "https://www.aion2tool.com/char/serverid={server_id}/"
@@ -212,6 +217,147 @@ def download_image(image_url: str, out_base: Path):
     raise last_exc
 
 
+def fetch_item_detail(cid: str, server_id: int, item: dict):
+    """착용 장비 1개의 공식 상세(/api/character/equipment/item)를 조회한다.
+
+    장비 목록 API(/api/character/equipment)에는 id·이름·등급·강화·돌파만 들어 있고,
+    기본 옵션·영혼 각인(조율)·마석·신석·세트 효과는 이 개별 상세 API가 준다.
+    """
+    params = {
+        "lang": "ko",
+        "serverId": server_id,
+        "characterId": cid,
+        "id": item.get("id"),
+        "enchantLevel": item.get("enchantLevel") or 0,
+        "slotPos": item.get("slotPos") or 0,
+    }
+    last_exc = None
+    for attempt in range(3):
+        try:
+            return get_json(ITEM_URL, params, timeout=30)
+        except Exception as exc:  # noqa: BLE001
+            last_exc = exc
+            time.sleep(0.7 * (attempt + 1))
+    raise last_exc
+
+
+def trim_item_detail(d: dict, equip_row: dict) -> dict:
+    """화면 표시에 쓰는 필드만 남겨 data 용량을 줄인다(원본 응답의 약 절반)."""
+    def main_row(s):
+        row = {"name": s.get("name"), "value": s.get("value")}
+        if s.get("minValue") is not None:
+            row["minValue"] = s.get("minValue")
+        if s.get("extra") not in (None, "", "0", "0%"):
+            row["extra"] = s.get("extra")
+        if s.get("exceed"):
+            row["exceed"] = True
+        return row
+
+    detail = {
+        "id": d.get("id"),
+        "name": d.get("name"),
+        "grade": d.get("grade"),
+        "gradeName": d.get("gradeName"),
+        "icon": d.get("icon"),
+        "level": d.get("level"),
+        "levelValue": d.get("levelValue"),
+        "category": d.get("categoryName"),
+        "type": d.get("type"),
+        "equipLevel": d.get("equipLevel"),
+        "race": d.get("raceName"),
+        "classes": d.get("classNames") or [],
+        "enchant": equip_row.get("enchantLevel"),
+        "exceed": equip_row.get("exceedLevel"),
+        "maxEnchant": d.get("maxEnchantLevel"),
+        "maxExceed": d.get("maxExceedEnchantLevel"),
+        "enchantable": bool(d.get("enchantable")),
+        "surpassable": bool(d.get("surpassable")),
+        "tradable": bool(d.get("tradable")),
+        "storable": bool(d.get("storable")),
+        "soulBindRate": d.get("soulBindRate"),
+        "magicSlots": d.get("magicStoneSlotCount") or 0,
+        "godSlots": d.get("godStoneSlotCount") or 0,
+        "subStatCount": d.get("subStatCount"),
+        "subSkillMax": d.get("subSkillCountMax"),
+        "mainStats": [main_row(s) for s in (d.get("mainStats") or [])],
+        "surpassStats": [
+            {"name": s.get("name"), "value": s.get("value")}
+            for s in (d.get("surpassStats") or [])
+        ],
+        "subStats": [
+            {"name": s.get("name"), "value": s.get("value"), "added": bool(s.get("added"))}
+            for s in (d.get("subStats") or [])
+        ],
+        "subSkills": [
+            {"name": s.get("name"), "level": s.get("level"), "added": bool(s.get("added"))}
+            for s in (d.get("subSkills") or [])
+        ],
+        "magicStones": [
+            {
+                "name": s.get("name"), "value": s.get("value"),
+                "grade": s.get("grade"), "slot": s.get("slotPos"),
+            }
+            for s in (d.get("magicStoneStat") or [])
+        ],
+        "godStones": [
+            {
+                "name": s.get("name"), "desc": s.get("desc"),
+                "grade": s.get("grade"), "slot": s.get("slotPos"),
+            }
+            for s in (d.get("godStoneStat") or [])
+        ],
+    }
+    if d.get("desc"):
+        detail["desc"] = d.get("desc")
+    if d.get("costumes"):
+        detail["costumes"] = d.get("costumes")
+    if d.get("sources"):
+        detail["sources"] = d.get("sources")
+    st = d.get("set") or {}
+    if st and (st.get("bonuses") or st.get("items")):
+        detail["set"] = {
+            "id": st.get("id"),
+            "name": st.get("name"),
+            "equippedCount": st.get("equippedCount"),
+            "bonuses": [
+                {"degree": b.get("degree"), "descriptions": b.get("descriptions") or []}
+                for b in (st.get("bonuses") or [])
+            ],
+            "items": [
+                {
+                    "id": i.get("id"), "name": i.get("name"),
+                    "grade": i.get("grade"), "equipped": bool(i.get("equipped")),
+                }
+                for i in (st.get("items") or [])
+            ],
+        }
+    return detail
+
+
+def collect_equipment_details(equipment_list, cid: str, server_id: int, prev_slots: dict):
+    """착용 장비 전체의 개별 상세를 4개씩 병렬 조회한다. 실패한 부위는 이전 상세를 유지."""
+    slots, errors = {}, []
+
+    def one(item):
+        slot_code = item.get("slotPosName") or ""
+        try:
+            time.sleep(0.05)
+            raw = fetch_item_detail(cid, server_id, item)
+            return slot_code, trim_item_detail(raw, item), None
+        except Exception as exc:  # noqa: BLE001
+            return slot_code, None, exc
+
+    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+        for slot_code, detail, exc in pool.map(one, equipment_list):
+            if detail is not None:
+                slots[slot_code] = detail
+            else:
+                errors.append((slot_code, str(exc)))
+                if slot_code in prev_slots:
+                    slots[slot_code] = prev_slots[slot_code]
+    return slots, errors
+
+
 def fetch_atool(name: str, server_id: int, race: int):
     """아툴 검색 API(보조 소스). Cloudflare 뒤에 있어 실패할 수 있음 → None 반환.
 
@@ -258,7 +404,8 @@ def snapshot_get(snapshot, section: str, server_name: str, name: str):
     return None
 
 
-def build_character(cfg, prev, snapshot):
+def build_character(cfg, prev, snapshot, now=None):
+    now = now or datetime.datetime.now(KST)
     name = cfg["name"]
     server_name = cfg.get("server") or DEFAULT_SERVER
     server = SERVER_BY_NAME.get(server_name)
@@ -317,7 +464,8 @@ def build_character(cfg, prev, snapshot):
         (main_stats if st in ("STR", "DEX", "INT", "CON", "AGI", "WIS") else god_stats).append(row)
 
     gear, arcana = [], []
-    for e in ((equip.get("equipment") or {}).get("equipmentList") or []):
+    equipment_list = (equip.get("equipment") or {}).get("equipmentList") or []
+    for e in equipment_list:
         slot_pos = e.get("slotPosName") or ""
         row = {
             "slot": slot_label(slot_pos),
@@ -329,6 +477,37 @@ def build_character(cfg, prev, snapshot):
             "icon": e.get("icon"),
         }
         (arcana if slot_pos.startswith("Arcana") else gear).append(row)
+
+    # 장비별 상세(기본 옵션·영혼 각인/조율·마석·신석·세트) 수집 → assets/equipment/<id>.json
+    detail_path = DETAIL_DIR / f"{cfg['id']}.json"
+    prev_slots = {}
+    if detail_path.exists():
+        try:
+            prev_slots = (json.loads(detail_path.read_text(encoding="utf-8")) or {}).get("slots") or {}
+        except Exception:  # noqa: BLE001
+            prev_slots = {}
+    detail_slots, detail_errors = collect_equipment_details(equipment_list, cid, server_id, prev_slots)
+    if detail_slots:
+        DETAIL_DIR.mkdir(parents=True, exist_ok=True)
+        detail_doc = {
+            "meta": {
+                "schema": 1,
+                "character_id": cfg["id"],
+                "name": name,
+                "server": server_name,
+                "server_id": server_id,
+                "updated_at": now.isoformat(timespec="seconds"),
+                "updated_at_kst": now.strftime("%Y-%m-%d %H:%M KST"),
+                "source": "AION2 공식 캐릭터 정보실 API /api/character/equipment/item",
+                "item_count": len(detail_slots),
+            },
+            "slots": detail_slots,
+        }
+        tmp_path = detail_path.with_suffix(".json.tmp")
+        tmp_path.write_text(json.dumps(detail_doc, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        tmp_path.replace(detail_path)
+    if detail_errors:
+        print(f"  [detail] {name}: {len(detail_errors)}건 조회 실패 {detail_errors[:3]}", file=sys.stderr)
 
     petwing = equip.get("petwing") or {}
     pet = petwing.get("pet") or {}
@@ -433,6 +612,8 @@ def build_character(cfg, prev, snapshot):
             "god_stats": god_stats,
             "gear": gear,
             "arcana": arcana,
+            "equipment_detail": f"assets/equipment/{cfg['id']}.json" if detail_slots else None,
+            "equipment_detail_count": len(detail_slots),
             "image": image_rel,
             "image_remote": remote_image,
             "official_url": f"{OFFICIAL_CHAR_BASE}/{server_id}/{urllib.parse.quote(cid, safe='')}",
@@ -470,7 +651,7 @@ def main():
         print(f"[{server_name}] {cfg['name']} 조회 중…", flush=True)
         prev = prev_by_id.get(cfg["id"]) or prev_by_key.get(f"{server_name}:{cfg['name']}")
         try:
-            entry = build_character(cfg, prev, snapshot)
+            entry = build_character(cfg, prev, snapshot, now)
         except Exception as exc:  # noqa: BLE001
             print(f"  !! {cfg['name']} 실패: {exc}", file=sys.stderr)
             if prev:
@@ -498,7 +679,7 @@ def main():
     servers_title = " · ".join(s["name"] for s in SERVERS)
     doc = {
         "meta": {
-            "schema": 3,
+            "schema": 4,
             "title": f"{servers_title} · 내 캐릭터 정보",
             "server": servers_title,
             "servers": server_summary,
@@ -513,6 +694,7 @@ def main():
             "notes": [
                 "공식 API는 브라우저 교차 출처(Origin 헤더) 요청을 403으로 거부하므로, GitHub Actions가 서버측에서 주기 조회해 이 JSON을 갱신합니다.",
                 "아툴 PVP 점수·딜 스탯 육각형·전투력 랭킹 퍼센트는 아툴 페이지에서 직접 확인한 2026-12-23 스냅샷(data/atool_snapshot.json)입니다.",
+                "장비별 상세(기본 옵션·영혼 각인/조율·마석·신석·세트 효과)는 공식 /api/character/equipment/item 응답을 추려 assets/equipment/<id>.json 에 캐릭터별로 저장하며, 페이지에서 장비를 클릭할 때 불러옵니다.",
             ],
         },
         "characters": characters,
