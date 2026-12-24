@@ -32,6 +32,9 @@ DATA_DIR = ROOT / "data"
 ASSETS_DIR = ROOT / "assets"
 OUT_FILE = DATA_DIR / "characters.json"
 ATOOL_SNAPSHOT = DATA_DIR / "atool_snapshot.json"
+# 클래스별 스킬 설명·쿨타임·특성·특화 스냅샷(scripts/fetch_skill_details.py 가 생성).
+# 공식 API에 스킬 설명이 없어 Shugo.GG 한국 페이지에서 한 번 받아 둔 파일을 읽기만 한다.
+SKILL_DETAILS_FILE = DATA_DIR / "skill_details.json"
 
 KST = datetime.timezone(datetime.timedelta(hours=9))
 
@@ -336,15 +339,31 @@ def trim_item_detail(d: dict, equip_row: dict) -> dict:
 
 
 SKILL_CATEGORY_LABELS = {"Active": "액티브", "Passive": "패시브", "Stigma": "스티그마"}
+SKILL_DETAIL_FIELDS = ("desc", "cooldown", "mp", "cast", "range", "weapon", "properties", "specs")
 
 
-def normalize_skills(equip: dict):
+def load_skill_details():
+    """data/skill_details.json 의 jobs 테이블(직업 → '분류|스킬명' → 상세)을 읽는다. 없으면 {}."""
+    if not SKILL_DETAILS_FILE.exists():
+        return {}
+    try:
+        doc = json.loads(SKILL_DETAILS_FILE.read_text(encoding="utf-8"))
+        return (doc or {}).get("jobs") or {}
+    except Exception as exc:  # noqa: BLE001
+        print(f"  [skills] {SKILL_DETAILS_FILE.name} 읽기 실패 ({exc}) — 설명 없이 진행", file=sys.stderr)
+        return {}
+
+
+def normalize_skills(equip: dict, job: str = None, skill_details: dict = None):
     """공식 /api/character/equipment 응답의 skill.skillList 를 화면용으로 정리한다.
 
     카테고리는 Active / Passive / Dp 이며, 공식 페이지 표기대로 Dp 를 Stigma(스티그마)로 정규화한다.
-    공식 응답에는 스킬 설명이 없어 id·이름·분류·레벨·필요 레벨·아이콘·습득/장착 여부만 저장한다.
+    공식 응답에는 스킬 설명이 없어 id·이름·분류·레벨·필요 레벨·아이콘·습득/장착 여부를 저장하고,
+    data/skill_details.json 의 같은 직업·분류·스킬명 항목에서 설명·쿨타임·정신력·시전·사거리·
+    무기·특성·특화를 붙인다.
     """
     raw = ((equip.get("skill") or {}).get("skillList") or [])
+    table = (skill_details or {}).get(job) or {}
     out = []
     for s in raw:
         cat = s.get("category") or ""
@@ -352,7 +371,7 @@ def normalize_skills(equip: dict):
             cat = "Stigma"
         if cat not in SKILL_CATEGORY_LABELS:
             cat = "Active"
-        out.append({
+        row = {
             "id": s.get("id"),
             "name": s.get("name"),
             "category": cat,
@@ -361,7 +380,13 @@ def normalize_skills(equip: dict):
             "icon": s.get("icon"),
             "acquired": bool(s.get("acquired")),
             "equip": bool(s.get("equip") == 1),
-        })
+        }
+        d = table.get(f"{cat}|{s.get('name')}") or {}
+        for key in SKILL_DETAIL_FIELDS:
+            val = d.get(key)
+            if val not in (None, "", [], {}):
+                row[key] = val
+        out.append(row)
     return out
 
 
@@ -518,7 +543,7 @@ def snapshot_get(snapshot, section: str, server_name: str, name: str):
     return None
 
 
-def build_character(cfg, prev, snapshot, now=None):
+def build_character(cfg, prev, snapshot, now=None, skill_details=None):
     now = now or datetime.datetime.now(KST)
     name = cfg["name"]
     server_name = cfg.get("server") or DEFAULT_SERVER
@@ -553,10 +578,10 @@ def build_character(cfg, prev, snapshot, now=None):
     character_id = hit["characterId"]
     cid = urllib.parse.unquote(character_id)
     info, equip = fetch_official(character_id, server_id)
-    skills = normalize_skills(equip)
+    profile = info.get("profile") or {}
+    skills = normalize_skills(equip, profile.get("className"), skill_details)
     if not skills and prev and prev.get("skills"):
         skills = prev["skills"]
-    profile = info.get("profile") or {}
     stat_list = (info.get("stat") or {}).get("statList") or []
     title_info = info.get("title") or {}
     daevanion = ((info.get("daevanion") or {}).get("boardList") or [])
@@ -769,6 +794,10 @@ def main():
     snapshot = {}
     if ATOOL_SNAPSHOT.exists():
         snapshot = json.loads(ATOOL_SNAPSHOT.read_text(encoding="utf-8"))
+    skill_details = load_skill_details()
+    if skill_details:
+        total = sum(len(v) for v in skill_details.values())
+        print(f"스킬 상세: {len(skill_details)}개 직업 · {total}개 스킬 ({SKILL_DETAILS_FILE.name})", flush=True)
 
     now = datetime.datetime.now(KST)
     characters = []
@@ -778,7 +807,7 @@ def main():
         print(f"[{server_name}] {cfg['name']} 조회 중…", flush=True)
         prev = prev_by_id.get(cfg["id"]) or prev_by_key.get(f"{server_name}:{cfg['name']}")
         try:
-            entry = build_character(cfg, prev, snapshot, now)
+            entry = build_character(cfg, prev, snapshot, now, skill_details)
         except Exception as exc:  # noqa: BLE001
             print(f"  !! {cfg['name']} 실패: {exc}", file=sys.stderr)
             if prev:
@@ -806,7 +835,7 @@ def main():
     servers_title = " · ".join(s["name"] for s in SERVERS)
     doc = {
         "meta": {
-            "schema": 6,
+            "schema": 7,
             "title": f"{servers_title} · 내 캐릭터 정보",
             "server": servers_title,
             "servers": server_summary,
@@ -823,7 +852,7 @@ def main():
                 "아툴 PVP 점수·딜 스탯 육각형·전투력 랭킹 퍼센트는 아툴 페이지에서 직접 확인한 2026-12-23 스냅샷(data/atool_snapshot.json)입니다.",
                 "장비별 상세(기본 옵션·영혼 각인/조율·마석·신석·세트 효과)는 공식 /api/character/equipment/item 응답을 추려 assets/equipment/<id>.json 에 캐릭터별로 저장하며, 페이지에서 장비·아르카나에 마우스를 올리거나 클릭할 때 표시합니다.",
                 "데바니온 보드별 적용 스탯·스킬 효과는 공식 /api/character/daevanion/detail 응답을 추려 data/characters.json 의 daevanion 에 저장합니다. 날개는 공식 /api/character/equipment 의 petwing(wing·wingSkin) 정보만 제공됩니다.",
-                "스킬(액티브·패시브·스티그마)은 공식 /api/character/equipment 응답의 skill.skillList(Dp 카테고리는 Stigma로 정규화)에서 수집해 data/characters.json 의 skills 에 저장합니다. 공식 응답에는 스킬 설명이 없어 이름·레벨·분류·아이콘만 표시합니다.",
+                "스킬(액티브·패시브·스티그마)은 공식 /api/character/equipment 응답의 skill.skillList(Dp 카테고리는 Stigma로 정규화)에서 id·이름·분류·레벨·아이콘을 수집합니다. 공식 응답에는 스킬 설명이 없어, 설명·쿨타임·정신력·시전·사거리·무기·특성·특화는 data/skill_details.json(Shugo.GG 한국 스킬 페이지 스냅샷, scripts/fetch_skill_details.py)을 같은 직업·분류·스킬명으로 붙여 skills 에 저장하고 툴팁에 표시합니다.",
             ],
         },
         "characters": characters,

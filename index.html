@@ -364,6 +364,8 @@
   .skill-card .sk-lv{font-size:11px;font-weight:800;color:var(--purple-light);white-space:nowrap}
   .skill-card.locked{opacity:.55}
   .skill-card.locked .sk-lv{color:var(--muted)}
+  .skill-card[data-hover-kind]{cursor:help;transition:border-color .15s ease,background .15s ease}
+  .skill-card[data-hover-kind]:hover{border-color:rgba(167,139,250,.6);background:rgba(124,58,237,.14)}
   .m-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;font-size:12px;color:var(--muted);border-top:1px solid var(--border-soft);padding-top:14px}
   /* ---------- hover tooltip ---------- */
   .hover-tip{
@@ -415,6 +417,11 @@
   .ht-effects{margin:0;padding-left:14px;color:var(--text);font-size:11.5px;line-height:1.48}
   .ht-effects li{margin:2px 0}
   .ht-effects.skills li{color:#fde68a}
+  .ht-desc{font-size:11.8px;line-height:1.55;color:var(--text);white-space:pre-line}
+  .ht-effects.specs li{margin:3px 0}
+  .ht-effects.specs li b{color:var(--purple-light);font-weight:800;margin-right:3px}
+  .ht-effects.specs li.off{color:var(--muted)}
+  .ht-effects.specs li.off b{color:var(--muted);font-weight:700}
   /* 영혼 각인 티어 배지 (아툴 getSoulInscriptionTier 기준 S/A/B) */
   .tier-badge{
     display:inline-flex;align-items:center;justify-content:center;
@@ -1002,14 +1009,14 @@
           '<small>' + owned + '개' + (locked ? ' · 미습득 ' + locked : '') + '</small></div><div class="skill-grid">' +
           list.map(function (s) {
             var ok = s.acquired && s.level > 0;
-            return '<div class="skill-card' + (ok ? '' : ' locked') + '" data-skill-id="' + esc(s.id) + '">' +
+            return '<div class="skill-card' + (ok ? '' : ' locked') + '" data-hover-kind="skill" data-skill-id="' + esc(s.id) + '" aria-label="' + esc(s.name + ' 스킬 상세') + '">' +
               (s.icon ? '<img src="' + esc(s.icon) + '" alt="" loading="lazy">' : '') +
               '<div class="sk-body"><div class="sk-name">' + esc(s.name) + '</div><div class="sk-lv">' + (ok ? 'Lv.' + esc(s.level) : '미습득') + '</div></div></div>';
           }).join("") +
           '</div></div>';
       });
       if (skillGroups) {
-        skillsHtml = '<section><h4 class="sec-title">스킬 <small>' + esc(skillSummary) + '</small></h4>' +
+        skillsHtml = '<section><h4 class="sec-title">스킬 <small>' + esc(skillSummary) + ' · 카드에 마우스를 올리면 스킬 설명</small></h4>' +
           '<div class="skill-groups">' + skillGroups + '</div></section>';
       }
     }
@@ -1278,6 +1285,56 @@
     return h;
   }
 
+  var SKILL_CAT = {
+    Active: { label: "액티브", color: "#a78bfa" },
+    Passive: { label: "패시브", color: "#4ade80" },
+    Stigma: { label: "스티그마", color: "#facc15" }
+  };
+
+  function hoverSkillHtml(c, sid) {
+    var s = null;
+    (c.skills || []).forEach(function (x) { if (String(x.id) === String(sid)) s = x; });
+    if (!s) return "";
+    var cat = SKILL_CAT[s.category] || SKILL_CAT.Active;
+    var ok = s.acquired && s.level > 0;
+    var b = '<span class="ht-badge grade">' + esc(cat.label) + '</span>' +
+      (ok ? '<span class="ht-badge">Lv.' + esc(s.level) + '</span>' : '<span class="ht-badge">미습득</span>');
+    var h = '<div class="ht-head" style="--gc:' + cat.color + '">' +
+      (s.icon ? '<img class="ht-icon" src="' + esc(s.icon) + '" alt="">' : '') +
+      '<div class="ht-title"><div class="ht-name">' + esc(s.name) + '</div><div class="ht-badges">' + b + '</div>' +
+      '<div class="ht-sub">' + esc(c.job || "") + ' 스킬' + (s.need_level ? ' · 습득 Lv.' + esc(s.need_level) : '') + '</div></div></div>';
+
+    if (!s.desc) {
+      return h + '<div class="ht-section"><div class="ht-empty">이 스킬의 설명 데이터가 없습니다.</div></div>';
+    }
+
+    var rows = [];
+    if (s.cooldown) rows.push(htRow('재사용 시간', esc(s.cooldown) + '초'));
+    if (s.mp) rows.push(htRow('정신력', esc(s.mp)));
+    if (s.cast) rows.push(htRow('시전', esc(s.cast)));
+    if (s.range) rows.push(htRow('사거리', esc(s.range)));
+    if (s.weapon) rows.push(htRow('무기', esc(s.weapon)));
+    if (rows.length) h += '<div class="ht-section"><h6>스킬 정보</h6><div class="ht-rows">' + rows.join("") + '</div></div>';
+
+    if ((s.properties || []).length) {
+      h += '<div class="ht-section"><h6>특성</h6><div class="ht-chips">' +
+        s.properties.map(function (p) { return '<span class="ht-chip">' + esc(p) + '</span>'; }).join("") + '</div></div>';
+    }
+
+    h += '<div class="ht-section"><h6>스킬 설명</h6><div class="ht-desc">' + esc(s.desc) + '</div></div>';
+
+    if ((s.specs || []).length) {
+      h += '<div class="ht-section"><h6>특화 <small>' + esc(s.specs.length) + '개' + (ok ? ' · Lv.' + esc(s.level) + ' 기준 활성' : '') + '</small></h6><ul class="ht-effects specs">' +
+        s.specs.map(function (sp) {
+          var on = ok && sp.level && s.level >= sp.level;
+          return '<li class="' + (on ? 'on' : 'off') + '"><b>Lv.' + esc(sp.level) + '</b>' + esc(sp.text) + '</li>';
+        }).join("") + '</ul></div>';
+    }
+
+    h += '<div class="ht-note" style="margin-top:9px">설명·수치는 한국 클라이언트 게임 데이터 기준(기본값)이며, 캐릭터 스킬 레벨에 따른 수치 변화는 반영하지 않습니다.</div>';
+    return h;
+  }
+
   function hoverTipHtml(el) {
     var c = currentChar();
     if (!c || !el) return "";
@@ -1285,6 +1342,7 @@
     if (kind === "gear" || kind === "arcana") return hoverItemHtml(c, kind, el.getAttribute("data-item-slot"));
     if (kind === "daevanion") return hoverDaevanionHtml(c, parseInt(el.getAttribute("data-dae-index"), 10));
     if (kind === "godstat") return hoverGodStatHtml(c, parseInt(el.getAttribute("data-god-index"), 10));
+    if (kind === "skill") return hoverSkillHtml(c, el.getAttribute("data-skill-id"));
     return "";
   }
 

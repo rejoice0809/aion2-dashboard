@@ -12,11 +12,13 @@
 | 경로 | 설명 |
 | --- | --- |
 | `index.html` | 정적 대시보드 (다크 게이밍 UI, 서버·직업 필터, 정렬, 상세 모달, 실시간 새로고침) |
-| `data/characters.json` | 캐릭터 스냅샷 데이터 (공식 API 조회 + 아툴 스코어 보강). 캐릭터별 `skills` 배열(액티브·패시브·스티그마: id·이름·레벨·필요 레벨·아이콘·습득/장착 여부)을 포함합니다 |
+| `data/characters.json` | 캐릭터 스냅샷 데이터 (공식 API 조회 + 아툴 스코어 보강). 캐릭터별 `skills` 배열(액티브·패시브·스티그마: id·이름·레벨·필요 레벨·아이콘·습득/장착 여부 + `desc`·`cooldown`·`mp`·`cast`·`range`·`weapon`·`properties`·`specs` 상세)을 포함합니다 |
+| `data/skill_details.json` | 직업별 스킬 설명·쿨타임·정신력·시전·사거리·무기·특성·특화 스냅샷(한국 클라이언트 게임 데이터, Shugo.GG 한국 스킬 페이지에서 `scripts/fetch_skill_details.py`로 수집). `update_characters.py`가 같은 직업·분류·스킬명으로 `skills`에 붙입니다 |
 | `data/atool_snapshot.json` | 아툴(aion2tool.com) 페이지에서 2026-12-23 직접 확인한 PVP 점수·랭킹·딜 스탯 육각형 (`"서버:닉네임"` 키, 기존 트리니엘 7명은 닉네임 키 호환) |
 | `assets/*.jpg` | 공식 프로필 이미지 (512×512, 로컬 보관 → hotlink/CORS 차단 없음) |
 | `assets/equipment/<id>.json` | 캐릭터별 착용 장비 상세 (기본 옵션·영혼 각인/조율·마석·신석·세트·각인율). 상세 모달에서 장비를 클릭할 때 온디맨드로 불러옵니다 |
 | `scripts/update_characters.py` | 공식 API에서 최신 정보를 조회해 `data/characters.json`·이미지·장비 상세를 갱신하는 스크립트 |
+| `scripts/fetch_skill_details.py` | Shugo.GG 한국 스킬 페이지(9개 직업)를 긁어 `data/skill_details.json` 스냅샷을 만드는 스크립트(패치로 설명이 바뀔 때만 실행) |
 | `CNAME` | `aion2-dashboard.rejoice.kr` (유지) |
 
 ### 장비 클릭 상세(마석·조율)
@@ -32,7 +34,7 @@
 - **날개**는 공식 API에 능력치가 없어 hover 툴팁을 붙이지 않고, 날개 이름·등급·강화 카드만 표시합니다.
 - **마석·영석 각인**은 어두운 배경에서 선명하게 읽히도록 일반 등급색보다 밝은 색(`STONE_GRADE_COLORS`: 희귀 `#6ee787`, 전설 `#7dd3fc`, 유일 `#fde047`, 영웅 `#fb923c` 등)을 툴팁·상세 오버레이 양쪽에 적용합니다.
 - **영혼 각인 · 조율 옵션의 S클래스**(노란색 `#fde047`)는 공식 API에 등급 필드가 없어, 아툴(aion2tool.com)의 `getSoulInscriptionTier(optionName)` 판정 규칙(옵션 이름 포함관계로 S/A/B 분류)을 그대로 옮겨 `index.html`의 `soulInscriptionTier()`로 판정합니다. 예: `무기 피해 증폭`, `전투 속도`, `피해 증폭`, `치명타 피해 증폭`, `위력`, `다단 히트 적중`, `정확`, `파괴[지켈]`·`지혜[루미엘]` 등 주신 스탯 → S.
-- **스킬**은 공식 `/api/character/equipment` 응답의 `skill.skillList`에서 수집합니다(카테고리 `Active`→액티브, `Passive`→패시브, `Dp`→스티그마). 공식 응답에는 스킬 설명이 없어 이름·레벨·분류·아이콘만 카드로 표시합니다.
+- **스킬**은 공식 `/api/character/equipment` 응답의 `skill.skillList`에서 이름·레벨·분류·아이콘을 수집합니다(카테고리 `Active`→액티브, `Passive`→패시브, `Dp`→스티그마). 공식 응답에는 스킬 설명이 없어, 설명·쿨타임·정신력·시전·사거리·무기·특성·특화는 `data/skill_details.json`(Shugo.GG 한국 스킬 페이지 스냅샷, 한국 클라이언트 게임 데이터)에서 같은 직업·분류·스킬명으로 붙입니다. 스킬 카드에 마우스를 올리면 장비·데바니온과 같은 hover 툴팁으로 스킬 정보·특성·설명·특화(현재 스킬 레벨 기준 활성/비활성)를 보여 줍니다. 특화 표시는 캐릭터 스킬 레벨이 해금 레벨 이상이면 활성으로 칠합니다. 설명 수치는 게임 데이터 기본값이라 스킬 레벨별 수치 변화는 반영하지 않으며, 원본에 수치가 비어 있는 자리(`공격력이 %`)는 그대로 둡니다.
 
 ### 캐릭터 추가·멀티 서버 방법
 
@@ -50,6 +52,10 @@
    - `POST https://www.aion2tool.com/api/character/search` → 전투력 서버 순위, 아툴 전투 점수(PVE). `race` 는 1=천족(아리엘), 2=마족(트리니엘)으로 공식 정보의 `raceId` 를 그대로 사용
    - 아툴 PVP 점수·등급·6축, 딜 스탯 육각형, 전투력 랭킹 퍼센트 → 2026-12-23 수동 확인 스냅샷(`data/atool_snapshot.json`)
    - 캐릭터 페이지 URL: `https://www.aion2tool.com/char/serverid=<serverId>/<닉네임>`
+3. **스킬 상세(설명·쿨타임·특성·특화) — Shugo.GG 한국 스킬 페이지**
+   - `https://shugo.gg/ko/skills/<class>` (gladiator·templar·assassin·ranger·sorcerer·elementalist·cleric·chanter·fighter) 9개 페이지를 `scripts/fetch_skill_details.py`로 한 번 긁어 `data/skill_details.json`에 저장
+   - 공식 캐릭터 API(`/api/character/equipment`)의 `skill.skillList`에는 id·이름·분류·레벨·필요 레벨·아이콘·습득/장착 여부만 있고 스킬 설명이 없으며 공식 캐릭터 페이지 JS 번들에도 스킬 상세 엔드포인트가 없습니다. 아툴 API는 Cloudflare 403이라 서버측에서도 받지 못합니다
+   - 30분 갱신 워크플로는 `data/skill_details.json` 파일을 읽기만 하므로 외부 사이트 상태와 무관하게 동작합니다
 
 ### 실시간 조회 / CORS 확인 결과
 
