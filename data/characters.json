@@ -18,8 +18,8 @@
       }
     ],
     "baseline_date": "2026-12-24",
-    "updated_at": "2026-12-24T15:37:41+09:00",
-    "updated_at_kst": "2026-12-24 15:37 KST",
+    "updated_at": "2026-12-24T23:45:37+09:00",
+    "updated_at_kst": "2026-12-24 23:45 KST",
     "registered": 12,
     "requested": 12,
     "source_primary": "AION2 공식 캐릭터 정보실 API (api-search.plaync.com · aion2.plaync.com)",
@@ -50,8 +50,8 @@
       "level": 55,
       "gender": "여성",
       "guild": "Dream",
-      "item_level": 6832,
-      "combat_power": 1152100,
+      "item_level": 6919,
+      "combat_power": 1164278,
       "title": {
         "name": "비탄의 설원을 지배한",
         "grade": "Legend",
@@ -91,17 +91,17 @@
         ]
       },
       "wing": {
-        "id": 40400600,
-        "name": "봄빛 잎사귀 날개",
+        "id": 40300900,
+        "name": "잠식된 금빛 날개",
         "grade": "Unique",
         "enchant": 10,
-        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingD_006.png",
+        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingC_009.png",
         "skin": {
-          "id": 40101400,
-          "name": "황혼을 두른 날개",
+          "id": 40500500,
+          "name": "타락한 황금깃의 날개",
           "grade": "Unique",
-          "enchant": 5,
-          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingA_014.png"
+          "enchant": 0,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingE_005.png"
         }
       },
       "pet": {
@@ -1448,9 +1448,9 @@
         {
           "name": "지식",
           "type": "INT",
-          "value": 177,
+          "value": 180,
           "effects": [
-            "상태이상 적중 +17.7%"
+            "상태이상 적중 +18%"
           ]
         },
         {
@@ -1473,9 +1473,9 @@
         {
           "name": "의지",
           "type": "WIS",
-          "value": 119,
+          "value": 120,
           "effects": [
-            "상태이상 저항 +11.9%"
+            "상태이상 저항 +12%"
           ]
         }
       ],
@@ -1613,8 +1613,8 @@
           "slot_code": "Helmet",
           "name": "해방된 백야의 투구",
           "grade": "Epic",
-          "enchant": 12,
-          "exceed": 0,
+          "enchant": 20,
+          "exceed": 3,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0087_T05_Helmet.png"
         },
         {
@@ -1640,8 +1640,8 @@
           "slot_code": "Boots",
           "name": "해방된 백야의 장화",
           "grade": "Epic",
-          "enchant": 10,
-          "exceed": 0,
+          "enchant": 20,
+          "exceed": 3,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0087_T05_Boots.png"
         },
         {
@@ -1658,8 +1658,8 @@
           "slot_code": "Belt",
           "name": "고결의 허리띠",
           "grade": "Epic",
-          "enchant": 6,
-          "exceed": 0,
+          "enchant": 20,
+          "exceed": 5,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Belt_R_041.png"
         },
         {
@@ -1951,7 +1951,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%A7%95%EC%95%84"
       },
-      "updated_at": "2026-12-24T15:37:41+09:00"
+      "updated_at": "2026-12-24T23:45:37+09:00"
     },
     {
       "id": "haenari",
@@ -1970,7 +1970,7 @@
       "gender": "여성",
       "guild": "Dream",
       "item_level": 6468,
-      "combat_power": 1023159,
+      "combat_power": 1023412,
       "title": {
         "name": "비탄의 설원을 지배한",
         "grade": "Legend",
@@ -3373,9 +3373,9 @@
         {
           "name": "지식",
           "type": "INT",
-          "value": 177,
+          "value": 180,
           "effects": [
-            "상태이상 적중 +17.7%"
+            "상태이상 적중 +18%"
           ]
         },
         {
@@ -3398,9 +3398,9 @@
         {
           "name": "의지",
           "type": "WIS",
-          "value": 119,
+          "value": 120,
           "effects": [
-            "상태이상 저항 +11.9%"
+            "상태이상 저항 +12%"
           ]
         }
       ],
@@ -3876,7 +3876,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%ED%95%B4%EB%82%98%EB%A6%AC"
       },
-      "updated_at": "2026-12-24T15:37:41+09:00"
+      "updated_at": "2026-12-24T23:45:37+09:00"
     },
     {
       "id": "jeongdanbi",
@@ -3895,7 +3895,7 @@
       "gender": "여성",
       "guild": "Dream",
       "item_level": 5669,
-      "combat_power": 704461,
+      "combat_power": 704707,
       "title": {
         "name": "무스펠의 성배를 지배한",
         "grade": "Legend",
@@ -5278,9 +5278,9 @@
         {
           "name": "지식",
           "type": "INT",
-          "value": 177,
+          "value": 180,
           "effects": [
-            "상태이상 적중 +17.7%"
+            "상태이상 적중 +18%"
           ]
         },
         {
@@ -5303,9 +5303,9 @@
         {
           "name": "의지",
           "type": "WIS",
-          "value": 119,
+          "value": 120,
           "effects": [
-            "상태이상 저항 +11.9%"
+            "상태이상 저항 +12%"
           ]
         }
       ],
@@ -5781,7 +5781,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%A0%95%EB%8B%A8%EB%B9%84"
       },
-      "updated_at": "2026-12-24T15:37:41+09:00"
+      "updated_at": "2026-12-24T23:45:37+09:00"
     },
     {
       "id": "kkaseu",
@@ -5800,7 +5800,7 @@
       "gender": "여성",
       "guild": "Dream",
       "item_level": 5648,
-      "combat_power": 726640,
+      "combat_power": 727267,
       "title": {
         "name": "무스펠의 성배를 지배한",
         "grade": "Legend",
@@ -7210,9 +7210,9 @@
         {
           "name": "지식",
           "type": "INT",
-          "value": 177,
+          "value": 180,
           "effects": [
-            "상태이상 적중 +17.7%"
+            "상태이상 적중 +18%"
           ]
         },
         {
@@ -7235,9 +7235,9 @@
         {
           "name": "의지",
           "type": "WIS",
-          "value": 119,
+          "value": 120,
           "effects": [
-            "상태이상 저항 +11.9%"
+            "상태이상 저항 +12%"
           ]
         }
       ],
@@ -7713,7 +7713,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EA%B9%8C%EC%8A%A4%ED%99%9C%EB%AA%85%EC%88%98"
       },
-      "updated_at": "2026-12-24T15:37:41+09:00"
+      "updated_at": "2026-12-24T23:45:37+09:00"
     },
     {
       "id": "penzal",
@@ -7732,7 +7732,7 @@
       "gender": "여성",
       "guild": "Dream",
       "item_level": 5624,
-      "combat_power": 675238,
+      "combat_power": 675848,
       "title": {
         "name": "무스펠의 성배를 지배한",
         "grade": "Legend",
@@ -9126,9 +9126,9 @@
         {
           "name": "지식",
           "type": "INT",
-          "value": 177,
+          "value": 180,
           "effects": [
-            "상태이상 적중 +17.7%"
+            "상태이상 적중 +18%"
           ]
         },
         {
@@ -9151,9 +9151,9 @@
         {
           "name": "의지",
           "type": "WIS",
-          "value": 119,
+          "value": 120,
           "effects": [
-            "상태이상 저항 +11.9%"
+            "상태이상 저항 +12%"
           ]
         }
       ],
@@ -9629,7 +9629,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%ED%8E%9C%EC%9E%98"
       },
-      "updated_at": "2026-12-24T15:37:41+09:00"
+      "updated_at": "2026-12-24T23:45:37+09:00"
     },
     {
       "id": "almagel",
@@ -9648,7 +9648,7 @@
       "gender": "여성",
       "guild": "Dream",
       "item_level": 5365,
-      "combat_power": 618556,
+      "combat_power": 619161,
       "title": {
         "name": "무스펠의 성배를 지배한",
         "grade": "Legend",
@@ -11031,9 +11031,9 @@
         {
           "name": "지식",
           "type": "INT",
-          "value": 177,
+          "value": 180,
           "effects": [
-            "상태이상 적중 +17.7%"
+            "상태이상 적중 +18%"
           ]
         },
         {
@@ -11056,9 +11056,9 @@
         {
           "name": "의지",
           "type": "WIS",
-          "value": 119,
+          "value": 120,
           "effects": [
-            "상태이상 저항 +11.9%"
+            "상태이상 저항 +12%"
           ]
         }
       ],
@@ -11534,7 +11534,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%95%8C%EB%A7%88%EA%B2%94"
       },
-      "updated_at": "2026-12-24T15:37:41+09:00"
+      "updated_at": "2026-12-24T23:45:37+09:00"
     },
     {
       "id": "burupen",
@@ -11553,7 +11553,7 @@
       "gender": "여성",
       "guild": "Dream",
       "item_level": 5577,
-      "combat_power": 720438,
+      "combat_power": 721043,
       "title": {
         "name": "무스펠의 성배를 지배한",
         "grade": "Legend",
@@ -12932,9 +12932,9 @@
         {
           "name": "지식",
           "type": "INT",
-          "value": 177,
+          "value": 180,
           "effects": [
-            "상태이상 적중 +17.7%"
+            "상태이상 적중 +18%"
           ]
         },
         {
@@ -12957,9 +12957,9 @@
         {
           "name": "의지",
           "type": "WIS",
-          "value": 141,
+          "value": 142,
           "effects": [
-            "상태이상 저항 +14.1%"
+            "상태이상 저항 +14.2%"
           ]
         }
       ],
@@ -13426,7 +13426,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EB%B6%80%EB%A3%A8%ED%8E%9C"
       },
-      "updated_at": "2026-12-24T15:37:41+09:00"
+      "updated_at": "2026-12-24T23:45:37+09:00"
     },
     {
       "id": "jangjjingjjing",
@@ -13444,8 +13444,8 @@
       "level": 55,
       "gender": "여성",
       "guild": "Dream",
-      "item_level": 6691,
-      "combat_power": 1108024,
+      "item_level": 6818,
+      "combat_power": 1130517,
       "title": {
         "name": "비탄의 설원을 지배한",
         "grade": "Legend",
@@ -14279,7 +14279,7 @@
           "id": 16730000,
           "name": "정령 강림",
           "category": "Passive",
-          "level": 25,
+          "level": 26,
           "need_level": 1,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_003.png",
           "acquired": true,
@@ -15012,7 +15012,7 @@
           "name": "해방된 백야의 투구",
           "grade": "Epic",
           "enchant": 20,
-          "exceed": 2,
+          "exceed": 5,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0087_T05_Helmet.png"
         },
         {
@@ -15045,11 +15045,11 @@
         {
           "slot": "망토",
           "slot_code": "Cape",
-          "name": "용암 심장의 망토",
+          "name": "해방된 백야의 망토",
           "grade": "Epic",
           "enchant": 20,
-          "exceed": 2,
-          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Gerod_01_Cape.png"
+          "exceed": 5,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0087_T05_Cape.png"
         },
         {
           "slot": "허리띠",
@@ -15081,11 +15081,11 @@
         {
           "slot": "귀걸이 2",
           "slot_code": "Earring2",
-          "name": "빛나는 건룡왕의 귀걸이",
-          "grade": "Unique",
-          "enchant": 15,
+          "name": "빛나는 멸룡왕의 귀걸이",
+          "grade": "Epic",
+          "enchant": 20,
           "exceed": 5,
-          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0036.png"
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_Beads_06.png"
         },
         {
           "slot": "반지 2",
@@ -15349,7 +15349,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%9E%A5%EC%B0%A1%EC%B0%A1"
       },
-      "updated_at": "2026-12-24T15:37:41+09:00"
+      "updated_at": "2026-12-24T23:45:37+09:00"
     },
     {
       "id": "naksen",
@@ -17268,7 +17268,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EB%82%99%EC%84%BC"
       },
-      "updated_at": "2026-12-24T15:37:41+09:00"
+      "updated_at": "2026-12-24T23:45:37+09:00"
     },
     {
       "id": "amssirung",
@@ -19196,7 +19196,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%95%94%EC%94%A8%EB%A3%BD"
       },
-      "updated_at": "2026-12-24T15:37:41+09:00"
+      "updated_at": "2026-12-24T23:45:37+09:00"
     },
     {
       "id": "cheolhak",
@@ -21111,7 +21111,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=1006/%EC%B2%A0%ED%95%99"
       },
-      "updated_at": "2026-12-24T15:37:41+09:00"
+      "updated_at": "2026-12-24T23:45:37+09:00"
     },
     {
       "id": "kkokkoming",
@@ -23061,7 +23061,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=1006/%EA%BC%AC%EA%BC%AC%EB%B0%8D"
       },
-      "updated_at": "2026-12-24T15:37:41+09:00"
+      "updated_at": "2026-12-24T23:45:37+09:00"
     }
   ]
 }
