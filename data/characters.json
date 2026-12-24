@@ -17,9 +17,9 @@
         "registered": 2
       }
     ],
-    "baseline_date": "2026-12-24",
-    "updated_at": "2026-12-24T23:45:37+09:00",
-    "updated_at_kst": "2026-12-24 23:45 KST",
+    "baseline_date": "2026-12-25",
+    "updated_at": "2026-12-25T05:32:09+09:00",
+    "updated_at_kst": "2026-12-25 05:32 KST",
     "registered": 12,
     "requested": 12,
     "source_primary": "AION2 공식 캐릭터 정보실 API (api-search.plaync.com · aion2.plaync.com)",
@@ -1951,7 +1951,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%A7%95%EC%95%84"
       },
-      "updated_at": "2026-12-24T23:45:37+09:00"
+      "updated_at": "2026-12-25T05:32:09+09:00"
     },
     {
       "id": "haenari",
@@ -3876,7 +3876,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%ED%95%B4%EB%82%98%EB%A6%AC"
       },
-      "updated_at": "2026-12-24T23:45:37+09:00"
+      "updated_at": "2026-12-25T05:32:09+09:00"
     },
     {
       "id": "jeongdanbi",
@@ -5781,7 +5781,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%A0%95%EB%8B%A8%EB%B9%84"
       },
-      "updated_at": "2026-12-24T23:45:37+09:00"
+      "updated_at": "2026-12-25T05:32:09+09:00"
     },
     {
       "id": "kkaseu",
@@ -7713,7 +7713,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EA%B9%8C%EC%8A%A4%ED%99%9C%EB%AA%85%EC%88%98"
       },
-      "updated_at": "2026-12-24T23:45:37+09:00"
+      "updated_at": "2026-12-25T05:32:09+09:00"
     },
     {
       "id": "penzal",
@@ -9629,7 +9629,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%ED%8E%9C%EC%9E%98"
       },
-      "updated_at": "2026-12-24T23:45:37+09:00"
+      "updated_at": "2026-12-25T05:32:09+09:00"
     },
     {
       "id": "almagel",
@@ -11534,7 +11534,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%95%8C%EB%A7%88%EA%B2%94"
       },
-      "updated_at": "2026-12-24T23:45:37+09:00"
+      "updated_at": "2026-12-25T05:32:09+09:00"
     },
     {
       "id": "burupen",
@@ -13426,7 +13426,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EB%B6%80%EB%A3%A8%ED%8E%9C"
       },
-      "updated_at": "2026-12-24T23:45:37+09:00"
+      "updated_at": "2026-12-25T05:32:09+09:00"
     },
     {
       "id": "jangjjingjjing",
@@ -15349,7 +15349,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%9E%A5%EC%B0%A1%EC%B0%A1"
       },
-      "updated_at": "2026-12-24T23:45:37+09:00"
+      "updated_at": "2026-12-25T05:32:09+09:00"
     },
     {
       "id": "naksen",
@@ -17268,7 +17268,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EB%82%99%EC%84%BC"
       },
-      "updated_at": "2026-12-24T23:45:37+09:00"
+      "updated_at": "2026-12-25T05:32:09+09:00"
     },
     {
       "id": "amssirung",
@@ -19196,7 +19196,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%95%94%EC%94%A8%EB%A3%BD"
       },
-      "updated_at": "2026-12-24T23:45:37+09:00"
+      "updated_at": "2026-12-25T05:32:09+09:00"
     },
     {
       "id": "cheolhak",
@@ -19214,8 +19214,8 @@
       "level": 55,
       "gender": "여성",
       "guild": null,
-      "item_level": 6721,
-      "combat_power": 1064871,
+      "item_level": 6735,
+      "combat_power": 1121010,
       "title": {
         "name": "살아남은 자가 강하다",
         "grade": "Rare",
@@ -20355,7 +20355,7 @@
           "need_level": 1,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_038.png",
           "acquired": true,
-          "equip": false,
+          "equip": true,
           "desc": "3s 동안 피해를 받지 않으며 상태이상에 걸리지 않습니다. 효과 종료 시 3s 동안 PVE 피해 내성이 50%, PVP 피해 내성이 25%만큼 증가합니다.\n일부 강력한 공격은 방어할 수 없으며 재시전 시간이 증가하는 스킬 효과에 영향을 받지 않습니다.\n무적 중복 불가 효과를 보유한 경우 30s 동안 근성, 구원, 결계의 주문 효과가 적용되지 않습니다.",
           "cooldown": 150,
           "cast": "즉시",
@@ -20590,9 +20590,9 @@
         {
           "name": "위력",
           "type": "STR",
-          "value": 328,
+          "value": 338,
           "effects": [
-            "공격력 증가 +32.8%"
+            "공격력 증가 +33.8%"
           ]
         },
         {
@@ -20624,10 +20624,10 @@
         {
           "name": "정확",
           "type": "AGI",
-          "value": 326,
+          "value": 336,
           "effects": [
-            "명중 증가 +32.6%",
-            "치명타 증가 +32.6%"
+            "명중 증가 +33.6%",
+            "치명타 증가 +33.6%"
           ]
         },
         {
@@ -20735,11 +20735,11 @@
         {
           "slot": "주무기",
           "slot_code": "MainHand",
-          "name": "용암 심장의 공포대검",
+          "name": "[진] 창룡왕의 대검",
           "grade": "Epic",
           "enchant": 20,
           "exceed": 5,
-          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_GS_SF_01.png"
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_GS_0117_T05_s.png"
         },
         {
           "slot": "보조무기",
@@ -21111,7 +21111,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=1006/%EC%B2%A0%ED%95%99"
       },
-      "updated_at": "2026-12-24T23:45:37+09:00"
+      "updated_at": "2026-12-25T05:32:09+09:00"
     },
     {
       "id": "kkokkoming",
@@ -23061,7 +23061,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=1006/%EA%BC%AC%EA%BC%AC%EB%B0%8D"
       },
-      "updated_at": "2026-12-24T23:45:37+09:00"
+      "updated_at": "2026-12-25T05:32:09+09:00"
     }
   ]
 }
