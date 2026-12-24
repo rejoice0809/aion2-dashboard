@@ -383,6 +383,14 @@
   .hover-tip .ht-close{display:none;align-items:center;justify-content:center;padding:0;cursor:pointer;
     border-radius:50%;border:1px solid var(--border);background:rgba(13,17,23,.88);color:var(--bright);line-height:1}
   .hover-tip .ht-close:hover{border-color:var(--accent)}
+  /* 터치로 연 툴팁은 화면 폭과 무관하게 하단 시트로 표시 */
+  .hover-tip.ht-touch{
+    left:8px !important;right:8px !important;top:auto !important;bottom:max(8px,env(safe-area-inset-bottom)) !important;
+    width:auto !important;max-width:420px !important;margin:0 auto;
+    max-height:42vh !important;pointer-events:auto;overflow-y:auto;overscroll-behavior:contain;
+  }
+  .hover-tip.ht-touch .ht-close{display:inline-flex;position:absolute;top:6px;right:6px;z-index:2;width:24px;height:24px;font-size:12px}
+  .hover-tip.ht-touch .ht-head{padding-right:26px}
   .ht-head{display:flex;gap:10px;align-items:flex-start;padding-bottom:8px;border-bottom:1px solid var(--border-soft)}
   .ht-icon{width:44px;height:44px;border-radius:10px;object-fit:cover;background:#05070b;flex:0 0 auto;
     border:1.5px solid color-mix(in srgb,var(--gc,#a78bfa) 70%,transparent);box-shadow:0 0 14px color-mix(in srgb,var(--gc,#a78bfa) 24%,transparent)}
