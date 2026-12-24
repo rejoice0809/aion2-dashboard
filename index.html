@@ -380,6 +380,9 @@
   .hover-tip.show{display:block}
   .hover-tip::-webkit-scrollbar{width:7px}
   .hover-tip::-webkit-scrollbar-thumb{background:rgba(167,139,250,.35);border-radius:99px}
+  .hover-tip .ht-close{display:none;align-items:center;justify-content:center;padding:0;cursor:pointer;
+    border-radius:50%;border:1px solid var(--border);background:rgba(13,17,23,.88);color:var(--bright);line-height:1}
+  .hover-tip .ht-close:hover{border-color:var(--accent)}
   .ht-head{display:flex;gap:10px;align-items:flex-start;padding-bottom:8px;border-bottom:1px solid var(--border-soft)}
   .ht-icon{width:44px;height:44px;border-radius:10px;object-fit:cover;background:#05070b;flex:0 0 auto;
     border:1.5px solid color-mix(in srgb,var(--gc,#a78bfa) 70%,transparent);box-shadow:0 0 14px color-mix(in srgb,var(--gc,#a78bfa) 24%,transparent)}
@@ -490,6 +493,83 @@
     .ip-name{font-size:17px}
     .ip-body{padding:14px 14px 16px}
   }
+  /* ---------- mobile slim tooltips (하단 미니 시트) ---------- */
+  @media (max-width:680px){
+    /* 장비·데바니온·신의 스탯·스킬 툴팁: 화면을 덮지 않는 하단 시트 */
+    .hover-tip{
+      left:8px !important;right:8px !important;top:auto !important;bottom:max(8px,env(safe-area-inset-bottom)) !important;
+      width:auto !important;max-height:42vh !important;overflow-y:auto;overscroll-behavior:contain;
+      padding:8px 10px 9px;border-radius:16px;font-size:11px;line-height:1.4;pointer-events:auto;
+      box-shadow:0 -10px 30px rgba(0,0,0,.65),0 0 0 1px rgba(255,255,255,.04) inset;
+    }
+    .hover-tip .ht-close{display:inline-flex;position:absolute;top:6px;right:6px;z-index:2;width:24px;height:24px;font-size:12px}
+    .hover-tip::-webkit-scrollbar{width:4px}
+    .ht-head{gap:7px;padding-bottom:6px;padding-right:26px}
+    .ht-icon{width:32px;height:32px;border-radius:8px;border-width:1px;box-shadow:0 0 9px color-mix(in srgb,var(--gc,#a78bfa) 20%,transparent)}
+    .ht-name{font-size:13px;line-height:1.25}
+    .ht-badges{gap:4px;margin-top:3px}
+    .ht-badge{font-size:9.5px;padding:1px 5px}
+    .ht-sub{font-size:9.5px;margin-top:2px}
+    .ht-section{margin-top:6px}
+    .ht-section h6{font-size:10px;margin-bottom:3px}
+    .ht-section h6 small{font-size:9.5px}
+    .ht-rows{gap:2px}
+    .ht-row{font-size:11px;line-height:1.35;gap:8px}
+    .ht-row .v em{font-size:9.5px}
+    .ht-tag{font-size:8.5px;padding:0 3px;margin-left:3px;border-radius:4px}
+    .ht-chips{gap:3px}
+    .ht-chip{font-size:10px;padding:1px 5px}
+    .ht-stone{margin-top:4px;padding:4px 6px;border-radius:6px}
+    .ht-stone .sn{font-size:10.5px}
+    .ht-stone .sg{font-size:8.5px;padding:0 3px}
+    .ht-stone .desc{font-size:10px;line-height:1.4}
+    .ht-bonus{font-size:10px;line-height:1.4;padding:1px 0}
+    .ht-effects{font-size:10.5px;line-height:1.4;padding-left:12px}
+    .ht-effects li{margin:1px 0}
+    .ht-desc{font-size:11px;line-height:1.45}
+    .ht-note{font-size:9.5px;line-height:1.4;padding:4px 6px;margin-top:6px !important;border-radius:6px}
+    .ht-empty{font-size:10px}
+    .ht-progress{height:4px;margin:3px 0 5px}
+    .ht-god-value{font-size:11px;margin-top:3px}
+    .ht-god-value small{font-size:9.5px}
+    .tier-badge{width:15px;height:15px;font-size:8.5px;margin-right:3px;vertical-align:-2px}
+
+    /* 장비 상세 오버레이: 위쪽 메인 화면이 남는 하단 슬림 시트 */
+    .item-overlay{padding:0;align-items:flex-end;background:rgba(4,6,10,.58)}
+    .item-panel{
+      max-width:none;width:100%;max-height:68vh;overflow-y:auto;overscroll-behavior:contain;
+      border-radius:18px 18px 0 0;border-bottom:0;box-shadow:0 -14px 40px rgba(0,0,0,.7);
+    }
+    .item-panel::-webkit-scrollbar{width:5px}
+    .item-panel::-webkit-scrollbar-thumb{background:rgba(167,139,250,.35);border-radius:99px}
+    .ip-head{padding:10px 12px 8px;gap:9px}
+    .ip-icon{width:42px;height:42px;border-radius:10px;border-width:1.5px}
+    .ip-name{font-size:14.5px;margin:0 28px 2px 0}
+    .ip-badges{gap:4px}
+    .ip-badge{font-size:10px;padding:2px 6px}
+    .ip-close{top:8px;right:8px;width:28px;height:28px;font-size:14px}
+    .ip-body{padding:10px 12px 14px;gap:8px}
+    .ip-meta{gap:4px}
+    .ip-meta span{font-size:10px;padding:2px 6px}
+    .ip-sec{padding:8px 10px;border-radius:10px}
+    .ip-sec h5{font-size:11px;margin-bottom:5px}
+    .ip-sec h5 small{font-size:9.5px}
+    .ip-rows{gap:3px}
+    .ip-row{font-size:11px;line-height:1.35;gap:8px}
+    .ip-row .v em{font-size:9.5px}
+    .ip-tag{font-size:8.5px;padding:0 3px;margin-left:3px}
+    .ip-stone-list{gap:3px}
+    .ip-stone{font-size:10.5px;padding:4px 6px;gap:6px;border-radius:7px}
+    .ip-stone .no{width:15px;height:15px;font-size:8.5px}
+    .ip-stone .sg{font-size:8.5px;padding:0 3px}
+    .ip-stone .desc{font-size:10px;line-height:1.4}
+    .ip-bonus{font-size:10.5px;line-height:1.4;padding:3px 0}
+    .ip-setitems{gap:4px;margin-top:5px}
+    .ip-setitem{font-size:9.5px;padding:1px 6px}
+    .ip-desc{font-size:10.5px;line-height:1.45}
+    .ip-foot{font-size:10px;padding-top:8px}
+    .ip-loading{padding:24px 12px;font-size:12px}
+  }
 </style>
 </head>
 <body>
@@ -544,7 +624,7 @@
       <b>🔄 실시간 새로고침</b>을 누르면 가장 최근에 갱신된 데이터를 즉시 다시 불러옵니다.
       아툴 PVP 점수·랭킹 퍼센트는 아툴 페이지에서만 계산되는 값으로 2026-12-23 확인 스냅샷입니다.
       장비 상세(마석·영혼 각인/조율·신석·세트)는 공식 장비 상세 API 응답을 캐릭터별 <code>assets/equipment/&lt;id&gt;.json</code>으로 저장해 두고, 상세 모달을 열면 미리 불러와 장비·아르카나에 마우스를 올리면 즉시 표시합니다.
-      장비·아르카나·데바니온(정의·자유 등 신의 스탯 효과와 보드별 적용 효과)은 마우스를 올려 확인할 수 있습니다. 스킬은 캐릭터 상세 모달의 「스킬」 섹션에서 확인합니다.
+      장비·아르카나·데바니온(정의·자유 등 신의 스탯 효과와 보드별 적용 효과)·스킬은 마우스를 올리거나 모바일에서 카드를 눌러 확인할 수 있습니다.
     </div>
   </footer>
 </main>
@@ -565,7 +645,8 @@
   var STATE = {
     data: null, server: "all", job: "all", sort: "default", modalId: null,
     itemCharId: null, itemSlot: null, detailCache: {}, detailPromises: {},
-    hoverEl: null, hoverX: 0, hoverY: 0, hoverHideTimer: null, hoverInTip: false
+    hoverEl: null, hoverX: 0, hoverY: 0, hoverHideTimer: null, hoverInTip: false,
+    touchTip: false, lastPointerType: ""
   };
 
   var GRADE_COLORS = {
@@ -1016,7 +1097,7 @@
           '</div></div>';
       });
       if (skillGroups) {
-        skillsHtml = '<section><h4 class="sec-title">스킬 <small>' + esc(skillSummary) + ' · 카드에 마우스를 올리면 스킬 설명</small></h4>' +
+        skillsHtml = '<section><h4 class="sec-title">스킬 <small>' + esc(skillSummary) + ' · 카드를 누르거나 마우스를 올리면 스킬 설명</small></h4>' +
           '<div class="skill-groups">' + skillGroups + '</div></section>';
       }
     }
@@ -1379,20 +1460,30 @@
     if (!el || !tip) return;
     var html = hoverTipHtml(el);
     if (!html) { hideHoverTip(); return; }
-    tip.innerHTML = html;
+    tip.innerHTML = '<button class="ht-close" type="button" aria-label="툴팁 닫기">✕</button>' + html;
     tip.setAttribute("aria-hidden", "false");
-    placeHoverTip(STATE.hoverX, STATE.hoverY);
+    if (STATE.touchTip) {
+      tip.classList.add("ht-touch");
+      tip.style.left = ""; tip.style.top = ""; tip.style.visibility = "";
+      tip.classList.add("show");
+    } else {
+      tip.classList.remove("ht-touch");
+      placeHoverTip(STATE.hoverX, STATE.hoverY);
+    }
   }
 
   function hideHoverTip() {
     clearTimeout(STATE.hoverHideTimer);
     STATE.hoverEl = null;
     STATE.hoverInTip = false;
+    STATE.touchTip = false;
     var tip = $("hover-tip");
     if (tip) {
       tip.classList.remove("show");
+      tip.classList.remove("ht-touch");
       tip.setAttribute("aria-hidden", "true");
       tip.innerHTML = "";
+      tip.style.left = ""; tip.style.top = ""; tip.style.visibility = "";
     }
   }
 
@@ -1408,7 +1499,36 @@
     STATE.hoverX = x;
     STATE.hoverY = y;
     STATE.hoverInTip = false;
+    STATE.touchTip = false;
     renderHoverTip();
+    var c = currentChar();
+    if (!STATE.detailCache[c.id]) {
+      loadDetail(c).then(function () {
+        if (STATE.hoverEl === el) renderHoverTip();
+      }).catch(function () {
+        if (STATE.hoverEl === el) renderHoverTip();
+      });
+    }
+  }
+
+  // 모바일(터치)에서는 같은 툴팁을 카드 탭으로 열고, 다시 탭하거나 바깥을 탭하면 닫는다.
+  function isTouchLike() {
+    return !(window.matchMedia && window.matchMedia("(hover: hover)").matches);
+  }
+
+  function showTouchTip(el) {
+    if (!currentChar()) return;
+    var tip = $("hover-tip");
+    if (STATE.hoverEl === el && STATE.touchTip && tip && tip.classList.contains("show")) {
+      hideHoverTip();
+      return;
+    }
+    clearTimeout(STATE.hoverHideTimer);
+    STATE.hoverEl = el;
+    STATE.touchTip = true;
+    STATE.hoverInTip = false;
+    renderHoverTip();
+    if (tip) tip.scrollTop = 0;
     var c = currentChar();
     if (!STATE.detailCache[c.id]) {
       loadDetail(c).then(function () {
@@ -1627,6 +1747,10 @@
   }
 
   /* ---------------- events ---------------- */
+  document.addEventListener("pointerdown", function (e) {
+    STATE.lastPointerType = e.pointerType || "mouse";
+  }, true);
+
   document.addEventListener("pointerover", function (e) {
     if (e.pointerType && e.pointerType !== "mouse") return;
     if (window.matchMedia && !window.matchMedia("(hover: hover)").matches) return;
@@ -1634,7 +1758,7 @@
     var el = e.target.closest("[data-hover-kind]");
     if (!el || !STATE.modalId || $("item-overlay").classList.contains("open")) return;
     clearTimeout(STATE.hoverHideTimer);
-    if (STATE.hoverEl === el && $("hover-tip").classList.contains("show")) {
+    if (STATE.hoverEl === el && !STATE.touchTip && $("hover-tip").classList.contains("show")) {
       STATE.hoverX = e.clientX;
       STATE.hoverY = e.clientY;
       return;
@@ -1658,7 +1782,7 @@
   });
 
   document.addEventListener("pointermove", function (e) {
-    if (!STATE.hoverEl || (e.pointerType && e.pointerType !== "mouse")) return;
+    if (!STATE.hoverEl || STATE.touchTip || (e.pointerType && e.pointerType !== "mouse")) return;
     var tip = $("hover-tip");
     if (!tip || !tip.classList.contains("show")) return;
     var el = e.target && e.target.closest ? e.target.closest("[data-hover-kind]") : null;
@@ -1713,6 +1837,18 @@
     if (itemBtn) {
       openItemDetail(STATE.modalId, itemBtn.getAttribute("data-item-slot"));
       return;
+    }
+    if (t.closest && t.closest(".ht-close")) { hideHoverTip(); return; }
+    // 모바일 터치: 툴팁 대상(스킬·데바니온·신의 스탯)을 누르면 하단 슬림 툴팁을 열고/닫는다.
+    var hoverKind = t.closest ? t.closest("[data-hover-kind]") : null;
+    var touchLike = isTouchLike() || STATE.lastPointerType === "touch" || STATE.lastPointerType === "pen";
+    if (hoverKind && !hoverKind.hasAttribute("data-item-slot") && touchLike) {
+      showTouchTip(hoverKind);
+      return;
+    }
+    if (STATE.touchTip && !(t.closest && t.closest("#hover-tip"))) {
+      hideHoverTip();
+      if (t === $("item-overlay") || t === $("modal-backdrop")) return;
     }
     if (t === $("item-overlay")) { closeItemDetail(); return; }
     if (t === $("modal-backdrop")) closeModal();
