@@ -18,8 +18,8 @@
       }
     ],
     "baseline_date": "2026-12-26",
-    "updated_at": "2026-12-26T00:38:57+09:00",
-    "updated_at_kst": "2026-12-26 00:38 KST",
+    "updated_at": "2026-12-26T06:14:52+09:00",
+    "updated_at_kst": "2026-12-26 06:14 KST",
     "registered": 12,
     "requested": 12,
     "source_primary": "AION2 공식 캐릭터 정보실 API (api-search.plaync.com · aion2.plaync.com)",
@@ -1951,7 +1951,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%A7%95%EC%95%84"
       },
-      "updated_at": "2026-12-26T00:38:57+09:00"
+      "updated_at": "2026-12-26T06:14:52+09:00"
     },
     {
       "id": "haenari",
@@ -3876,7 +3876,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%ED%95%B4%EB%82%98%EB%A6%AC"
       },
-      "updated_at": "2026-12-26T00:38:57+09:00"
+      "updated_at": "2026-12-26T06:14:52+09:00"
     },
     {
       "id": "jeongdanbi",
@@ -5781,7 +5781,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%A0%95%EB%8B%A8%EB%B9%84"
       },
-      "updated_at": "2026-12-26T00:38:57+09:00"
+      "updated_at": "2026-12-26T06:14:52+09:00"
     },
     {
       "id": "kkaseu",
@@ -7713,7 +7713,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EA%B9%8C%EC%8A%A4%ED%99%9C%EB%AA%85%EC%88%98"
       },
-      "updated_at": "2026-12-26T00:38:57+09:00"
+      "updated_at": "2026-12-26T06:14:52+09:00"
     },
     {
       "id": "penzal",
@@ -9629,7 +9629,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%ED%8E%9C%EC%9E%98"
       },
-      "updated_at": "2026-12-26T00:38:57+09:00"
+      "updated_at": "2026-12-26T06:14:52+09:00"
     },
     {
       "id": "almagel",
@@ -11534,7 +11534,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%95%8C%EB%A7%88%EA%B2%94"
       },
-      "updated_at": "2026-12-26T00:38:57+09:00"
+      "updated_at": "2026-12-26T06:14:52+09:00"
     },
     {
       "id": "burupen",
@@ -13426,7 +13426,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EB%B6%80%EB%A3%A8%ED%8E%9C"
       },
-      "updated_at": "2026-12-26T00:38:57+09:00"
+      "updated_at": "2026-12-26T06:14:52+09:00"
     },
     {
       "id": "jangjjingjjing",
@@ -15349,7 +15349,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%9E%A5%EC%B0%A1%EC%B0%A1"
       },
-      "updated_at": "2026-12-26T00:38:57+09:00"
+      "updated_at": "2026-12-26T06:14:52+09:00"
     },
     {
       "id": "naksen",
@@ -17268,7 +17268,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EB%82%99%EC%84%BC"
       },
-      "updated_at": "2026-12-26T00:38:57+09:00"
+      "updated_at": "2026-12-26T06:14:52+09:00"
     },
     {
       "id": "amssirung",
@@ -19196,7 +19196,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%95%94%EC%94%A8%EB%A3%BD"
       },
-      "updated_at": "2026-12-26T00:38:57+09:00"
+      "updated_at": "2026-12-26T06:14:52+09:00"
     },
     {
       "id": "cheolhak",
@@ -19214,8 +19214,8 @@
       "level": 55,
       "gender": "여성",
       "guild": null,
-      "item_level": 6735,
-      "combat_power": 1121010,
+      "item_level": 6741,
+      "combat_power": 1121993,
       "title": {
         "name": "살아남은 자가 강하다",
         "grade": "Rare",
@@ -19483,7 +19483,7 @@
           "name": "아스펠",
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Weapon_Mace.png",
           "boardOpen": 1,
-          "open": 109,
+          "open": 110,
           "total": 152,
           "percent": 72,
           "statEffects": [
@@ -19496,7 +19496,7 @@
             "PVP 치명타 +105",
             "PVP 피해 내성 +10%",
             "PVP 회피 +180",
-            "PVP 명중 +220",
+            "PVP 명중 +230",
             "상태이상 적중 +2%",
             "PVP 공격력 +120"
           ],
@@ -20355,7 +20355,7 @@
           "need_level": 1,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_038.png",
           "acquired": true,
-          "equip": true,
+          "equip": false,
           "desc": "3s 동안 피해를 받지 않으며 상태이상에 걸리지 않습니다. 효과 종료 시 3s 동안 PVE 피해 내성이 50%, PVP 피해 내성이 25%만큼 증가합니다.\n일부 강력한 공격은 방어할 수 없으며 재시전 시간이 증가하는 스킬 효과에 영향을 받지 않습니다.\n무적 중복 불가 효과를 보유한 경우 30s 동안 근성, 구원, 결계의 주문 효과가 적용되지 않습니다.",
           "cooldown": 150,
           "cast": "즉시",
@@ -21111,7 +21111,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=1006/%EC%B2%A0%ED%95%99"
       },
-      "updated_at": "2026-12-26T00:38:57+09:00"
+      "updated_at": "2026-12-26T06:14:52+09:00"
     },
     {
       "id": "kkokkoming",
@@ -21129,22 +21129,22 @@
       "level": 55,
       "gender": "여성",
       "guild": null,
-      "item_level": 6621,
-      "combat_power": 948852,
+      "item_level": 6646,
+      "combat_power": 962371,
       "title": {
         "name": "비탄의 설원이 익숙한",
         "grade": "Rare",
-        "owned": 448,
+        "owned": 449,
         "total": 490,
         "equipped": [
           {
-            "name": "종족의 굴레를 벗다",
+            "name": "천지창조",
             "grade": "Unique",
             "category": "Attack",
             "stats": [
               "PVE 피해 증폭 +5.5%",
-              "추가 공격력 +30",
-              "치명타 +80"
+              "강타 +4%",
+              "추가 명중 +90"
             ]
           },
           {
@@ -21184,9 +21184,9 @@
         }
       },
       "pet": {
-        "name": "달콤한 유니콘",
+        "name": "빨간 목도리 아기 펭귄",
         "level": 5,
-        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Horse_01_CV02.png"
+        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Penguin_02.png"
       },
       "daevanion": [
         {
@@ -22114,7 +22114,7 @@
           "id": 17290000,
           "name": "면죄",
           "category": "Stigma",
-          "level": 23,
+          "level": 20,
           "need_level": 1,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_028.png",
           "acquired": true,
@@ -22503,7 +22503,7 @@
           "id": 17440000,
           "name": "고결한 기운",
           "category": "Stigma",
-          "level": 20,
+          "level": 23,
           "need_level": 1,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CL_SKILL_046.png",
           "acquired": true,
@@ -22611,10 +22611,10 @@
         {
           "name": "환상[카이시넬]",
           "type": "Illusion",
-          "value": 109,
+          "value": 110,
           "effects": [
-            "재시전 시간 -10.9%",
-            "철벽 관통 +10.9%"
+            "재시전 시간 -11%",
+            "철벽 관통 +11%"
           ]
         },
         {
@@ -22656,19 +22656,19 @@
         {
           "name": "지혜[루미엘]",
           "type": "Wisdom",
-          "value": 191,
+          "value": 192,
           "effects": [
-            "정신력 소모량 -19.1%",
-            "강타 +19.1%"
+            "정신력 소모량 -19.2%",
+            "강타 +19.2%"
           ]
         },
         {
           "name": "운명[마르쿠탄]",
           "type": "Destiny",
-          "value": 80,
+          "value": 81,
           "effects": [
-            "정신력 증가 +8%",
-            "철벽 +8%"
+            "정신력 증가 +8.1%",
+            "철벽 +8.1%"
           ]
         },
         {
@@ -22697,7 +22697,7 @@
           "name": "용암 심장의 결계",
           "grade": "Epic",
           "enchant": 20,
-          "exceed": 3,
+          "exceed": 5,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_SF_01.png"
         },
         {
@@ -22769,7 +22769,7 @@
           "name": "고결의 허리띠",
           "grade": "Epic",
           "enchant": 20,
-          "exceed": 3,
+          "exceed": 4,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Belt_R_041.png"
         },
         {
@@ -23061,7 +23061,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=1006/%EA%BC%AC%EA%BC%AC%EB%B0%8D"
       },
-      "updated_at": "2026-12-26T00:38:57+09:00"
+      "updated_at": "2026-12-26T06:14:52+09:00"
     }
   ]
 }
