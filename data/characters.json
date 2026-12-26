@@ -18,8 +18,8 @@
       }
     ],
     "baseline_date": "2026-12-26",
-    "updated_at": "2026-12-26T10:34:04+09:00",
-    "updated_at_kst": "2026-12-26 10:34 KST",
+    "updated_at": "2026-12-26T17:29:21+09:00",
+    "updated_at_kst": "2026-12-26 17:29 KST",
     "registered": 12,
     "requested": 12,
     "source_primary": "AION2 공식 캐릭터 정보실 API (api-search.plaync.com · aion2.plaync.com)",
@@ -1895,14 +1895,14 @@
       "image": "assets/jinga.jpg",
       "image_remote": "https://profileimg.plaync.com/game_profile_images/aion2/images?gameServerKey=2003&charKey=568016503002109529",
       "atool": {
-        "updated_at": "2026. 12. 23. 14:51:41",
-        "server_rank": 227,
-        "server_rank_percent": 10.82,
+        "updated_at": "2026. 12. 26. 17:29:30",
+        "server_rank": 167,
+        "server_rank_percent": 7.94,
         "pve_score": null,
         "pve_score_updated_at": null,
-        "in_game_combat_power": 1147792,
-        "nc_combat_power": 1147792,
-        "lumiel_points": 124,
+        "in_game_combat_power": 1164278,
+        "nc_combat_power": 1164278,
+        "lumiel_points": 166,
         "pvp": {
           "score": 551,
           "tier": "실버",
@@ -1951,7 +1951,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%A7%95%EC%95%84"
       },
-      "updated_at": "2026-12-26T10:34:04+09:00"
+      "updated_at": "2026-12-26T17:29:21+09:00"
     },
     {
       "id": "haenari",
@@ -3820,13 +3820,13 @@
       "image": "assets/haenari.jpg",
       "image_remote": "https://profileimg.plaync.com/game_profile_images/aion2/images?gameServerKey=2003&charKey=568016503002409476",
       "atool": {
-        "updated_at": "2026. 12. 23. 14:22:12",
-        "server_rank": 762,
-        "server_rank_percent": 36.34,
+        "updated_at": "2026. 12. 26. 17:29:40",
+        "server_rank": 167,
+        "server_rank_percent": 7.94,
         "pve_score": null,
         "pve_score_updated_at": null,
-        "in_game_combat_power": 1023209,
-        "nc_combat_power": 1023209,
+        "in_game_combat_power": 1023412,
+        "nc_combat_power": 1023412,
         "lumiel_points": 88,
         "pvp": {
           "score": 456,
@@ -3876,7 +3876,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%ED%95%B4%EB%82%98%EB%A6%AC"
       },
-      "updated_at": "2026-12-26T10:34:04+09:00"
+      "updated_at": "2026-12-26T17:29:21+09:00"
     },
     {
       "id": "jeongdanbi",
@@ -5725,13 +5725,13 @@
       "image": "assets/jeongdanbi.jpg",
       "image_remote": "https://profileimg.plaync.com/game_profile_images/aion2/images?gameServerKey=2003&charKey=568016503002227621",
       "atool": {
-        "updated_at": "2026. 12. 23. 14:22:41",
-        "server_rank": 522,
-        "server_rank_percent": 24.89,
+        "updated_at": "2026. 12. 26. 17:29:50",
+        "server_rank": 167,
+        "server_rank_percent": 7.94,
         "pve_score": null,
         "pve_score_updated_at": null,
-        "in_game_combat_power": 704062,
-        "nc_combat_power": 704062,
+        "in_game_combat_power": 704707,
+        "nc_combat_power": 704707,
         "lumiel_points": 85,
         "pvp": {
           "score": 300,
@@ -5781,7 +5781,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%A0%95%EB%8B%A8%EB%B9%84"
       },
-      "updated_at": "2026-12-26T10:34:04+09:00"
+      "updated_at": "2026-12-26T17:29:21+09:00"
     },
     {
       "id": "kkaseu",
@@ -7657,13 +7657,13 @@
       "image": "assets/kkaseu.jpg",
       "image_remote": "https://profileimg.plaync.com/game_profile_images/aion2/images?gameServerKey=2003&charKey=568016503002233233",
       "atool": {
-        "updated_at": "2026. 12. 23. 14:22:46",
-        "server_rank": 417,
-        "server_rank_percent": 19.89,
+        "updated_at": "2026. 12. 26. 17:30:00",
+        "server_rank": 167,
+        "server_rank_percent": 7.94,
         "pve_score": null,
         "pve_score_updated_at": null,
-        "in_game_combat_power": 726640,
-        "nc_combat_power": 726640,
+        "in_game_combat_power": 727267,
+        "nc_combat_power": 727267,
         "lumiel_points": 62,
         "pvp": {
           "score": 304,
@@ -7713,7 +7713,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EA%B9%8C%EC%8A%A4%ED%99%9C%EB%AA%85%EC%88%98"
       },
-      "updated_at": "2026-12-26T10:34:04+09:00"
+      "updated_at": "2026-12-26T17:29:21+09:00"
     },
     {
       "id": "penzal",
@@ -9573,13 +9573,13 @@
       "image": "assets/penzal.jpg",
       "image_remote": "https://profileimg.plaync.com/game_profile_images/aion2/images?gameServerKey=2003&charKey=568016503002384595",
       "atool": {
-        "updated_at": "2026. 12. 23. 14:22:50",
-        "server_rank": 344,
-        "server_rank_percent": 16.4,
+        "updated_at": "2026. 12. 26. 17:30:09",
+        "server_rank": 167,
+        "server_rank_percent": 7.94,
         "pve_score": 307498,
         "pve_score_updated_at": "2026-07-25T09:39:03",
         "in_game_combat_power": 794262,
-        "nc_combat_power": 675238,
+        "nc_combat_power": 675848,
         "lumiel_points": 0,
         "pvp": {
           "score": 390,
@@ -9629,7 +9629,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%ED%8E%9C%EC%9E%98"
       },
-      "updated_at": "2026-12-26T10:34:04+09:00"
+      "updated_at": "2026-12-26T17:29:21+09:00"
     },
     {
       "id": "almagel",
@@ -11478,13 +11478,13 @@
       "image": "assets/almagel.jpg",
       "image_remote": "https://profileimg.plaync.com/game_profile_images/aion2/images?gameServerKey=2003&charKey=568016503002281008",
       "atool": {
-        "updated_at": "2026. 12. 23. 14:22:55",
-        "server_rank": 305,
-        "server_rank_percent": 14.54,
+        "updated_at": "2026. 12. 26. 17:30:18",
+        "server_rank": 167,
+        "server_rank_percent": 7.94,
         "pve_score": null,
         "pve_score_updated_at": null,
-        "in_game_combat_power": 618556,
-        "nc_combat_power": 618556,
+        "in_game_combat_power": 619161,
+        "nc_combat_power": 619161,
         "lumiel_points": 70,
         "pvp": {
           "score": 261,
@@ -11534,7 +11534,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%95%8C%EB%A7%88%EA%B2%94"
       },
-      "updated_at": "2026-12-26T10:34:04+09:00"
+      "updated_at": "2026-12-26T17:29:21+09:00"
     },
     {
       "id": "burupen",
@@ -13370,13 +13370,13 @@
       "image": "assets/burupen.jpg",
       "image_remote": "https://profileimg.plaync.com/game_profile_images/aion2/images?gameServerKey=2003&charKey=568016503002387381",
       "atool": {
-        "updated_at": "2026. 12. 23. 14:22:59",
-        "server_rank": 274,
-        "server_rank_percent": 13.07,
+        "updated_at": "2026. 12. 26. 17:30:30",
+        "server_rank": 167,
+        "server_rank_percent": 7.94,
         "pve_score": null,
         "pve_score_updated_at": null,
-        "in_game_combat_power": 720438,
-        "nc_combat_power": 720438,
+        "in_game_combat_power": 721043,
+        "nc_combat_power": 721043,
         "lumiel_points": 67,
         "pvp": {
           "score": 306,
@@ -13426,7 +13426,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EB%B6%80%EB%A3%A8%ED%8E%9C"
       },
-      "updated_at": "2026-12-26T10:34:04+09:00"
+      "updated_at": "2026-12-26T17:29:21+09:00"
     },
     {
       "id": "jangjjingjjing",
@@ -15293,13 +15293,13 @@
       "image": "assets/jangjjingjjing.jpg",
       "image_remote": "https://profileimg.plaync.com/game_profile_images/aion2/images?gameServerKey=2003&charKey=568016503002186457",
       "atool": {
-        "updated_at": "2026. 12. 23. 15:22:42",
-        "server_rank": 200,
-        "server_rank_percent": 9.54,
+        "updated_at": "2026. 12. 26. 17:30:40",
+        "server_rank": 167,
+        "server_rank_percent": 7.94,
         "pve_score": null,
         "pve_score_updated_at": null,
-        "in_game_combat_power": 1107028,
-        "nc_combat_power": 1107028,
+        "in_game_combat_power": 1130517,
+        "nc_combat_power": 1130517,
         "lumiel_points": 177,
         "pvp": {
           "score": 615,
@@ -15349,7 +15349,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%9E%A5%EC%B0%A1%EC%B0%A1"
       },
-      "updated_at": "2026-12-26T10:34:04+09:00"
+      "updated_at": "2026-12-26T17:29:21+09:00"
     },
     {
       "id": "naksen",
@@ -15367,12 +15367,12 @@
       "level": 55,
       "gender": "여성",
       "guild": "Dream",
-      "item_level": 6453,
-      "combat_power": 934822,
+      "item_level": 6543,
+      "combat_power": 973819,
       "title": {
-        "name": "비탄의 설원에 거주하는",
-        "grade": "Rare",
-        "owned": 381,
+        "name": "비탄의 설원을 지배한",
+        "grade": "Legend",
+        "owned": 382,
         "total": 490,
         "equipped": [
           {
@@ -16714,7 +16714,7 @@
           "need_level": 1,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_044.png",
           "acquired": true,
-          "equip": true,
+          "equip": false,
           "desc": "3s 동안 자신과 주변 40m내에 있는 파티원들의 생명력이 50% 이하로 감소하지 않습니다.\n일부 강력한 공격은 방어할 수 없으며 재시전 시간이 증가하는 스킬 효과에 영향을 받지 않습니다.\n무적 중복 불가 효과를 보유한 경우 30s 동안 근성, 구원, 결계의 주문, 저지 불가 효과가 적용되지 않습니다.",
           "cooldown": 180,
           "cast": "즉시",
@@ -16747,9 +16747,9 @@
         {
           "name": "위력",
           "type": "STR",
-          "value": 320,
+          "value": 330,
           "effects": [
-            "공격력 증가 +32%"
+            "공격력 증가 +33%"
           ]
         },
         {
@@ -16790,9 +16790,9 @@
         {
           "name": "의지",
           "type": "WIS",
-          "value": 177,
+          "value": 178,
           "effects": [
-            "상태이상 저항 +17.7%"
+            "상태이상 저항 +17.8%"
           ]
         }
       ],
@@ -16892,11 +16892,11 @@
         {
           "slot": "주무기",
           "slot_code": "MainHand",
-          "name": "용암 심장의 화염봉",
+          "name": "해방된 백야의 계시",
           "grade": "Epic",
           "enchant": 20,
           "exceed": 5,
-          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_ST_SF_01.png"
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_ST_0130_T05.png"
         },
         {
           "slot": "보조무기",
@@ -16922,7 +16922,7 @@
           "name": "용암 심장의 각반",
           "grade": "Epic",
           "enchant": 20,
-          "exceed": 0,
+          "exceed": 1,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Gerod_01_Pants.png"
         },
         {
@@ -16930,8 +16930,8 @@
           "slot_code": "Helmet",
           "name": "용암 심장의 투구",
           "grade": "Epic",
-          "enchant": 12,
-          "exceed": 0,
+          "enchant": 20,
+          "exceed": 2,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Gerod_01_Helmet.png"
         },
         {
@@ -16949,7 +16949,7 @@
           "name": "해방된 백야의 장갑",
           "grade": "Epic",
           "enchant": 20,
-          "exceed": 0,
+          "exceed": 1,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0087_T05_Gloves.png"
         },
         {
@@ -16966,7 +16966,7 @@
           "slot_code": "Cape",
           "name": "용암 심장의 망토",
           "grade": "Epic",
-          "enchant": 12,
+          "enchant": 17,
           "exceed": 0,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Gerod_01_Cape.png"
         },
@@ -16975,8 +16975,8 @@
           "slot_code": "Belt",
           "name": "고결의 허리띠",
           "grade": "Epic",
-          "enchant": 12,
-          "exceed": 0,
+          "enchant": 20,
+          "exceed": 5,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Belt_R_041.png"
         },
         {
@@ -17012,7 +17012,7 @@
           "name": "용암 심장의 반지",
           "grade": "Epic",
           "enchant": 20,
-          "exceed": 4,
+          "exceed": 5,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0075.png"
         },
         {
@@ -17212,13 +17212,13 @@
       "image": "assets/naksen.jpg",
       "image_remote": "https://profileimg.plaync.com/game_profile_images/aion2/images?gameServerKey=2003&charKey=568016503002108337",
       "atool": {
-        "updated_at": "2026. 12. 23. 15:22:46",
-        "server_rank": 182,
-        "server_rank_percent": 8.68,
+        "updated_at": "2026. 12. 26. 17:30:50",
+        "server_rank": 167,
+        "server_rank_percent": 7.94,
         "pve_score": null,
         "pve_score_updated_at": null,
-        "in_game_combat_power": 934822,
-        "nc_combat_power": 934822,
+        "in_game_combat_power": 973819,
+        "nc_combat_power": 973819,
         "lumiel_points": 137,
         "pvp": {
           "score": 535,
@@ -17268,7 +17268,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EB%82%99%EC%84%BC"
       },
-      "updated_at": "2026-12-26T10:34:04+09:00"
+      "updated_at": "2026-12-26T17:29:21+09:00"
     },
     {
       "id": "amssirung",
@@ -19140,9 +19140,9 @@
       "image": "assets/amssirung.jpg",
       "image_remote": "https://profileimg.plaync.com/game_profile_images/aion2/images?gameServerKey=2003&charKey=568016503002466177",
       "atool": {
-        "updated_at": "2026. 12. 23. 15:22:50",
+        "updated_at": "2026. 12. 26. 17:30:59",
         "server_rank": 167,
-        "server_rank_percent": 7.96,
+        "server_rank_percent": 7.94,
         "pve_score": null,
         "pve_score_updated_at": null,
         "in_game_combat_power": 801930,
@@ -19196,7 +19196,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%95%94%EC%94%A8%EB%A3%BD"
       },
-      "updated_at": "2026-12-26T10:34:04+09:00"
+      "updated_at": "2026-12-26T17:29:21+09:00"
     },
     {
       "id": "cheolhak",
@@ -21055,13 +21055,13 @@
       "image": "assets/cheolhak.jpg",
       "image_remote": "https://profileimg.plaync.com/game_profile_images/aion2/images?gameServerKey=1006&charKey=283163826570985264",
       "atool": {
-        "updated_at": "2026. 12. 23. 15:22:56",
+        "updated_at": "2026. 12. 26. 17:31:08",
         "server_rank": 1617,
         "server_rank_percent": 6.87,
         "pve_score": 381634,
         "pve_score_updated_at": "2026-11-07T15:35:42",
-        "in_game_combat_power": 1062878,
-        "nc_combat_power": 1062878,
+        "in_game_combat_power": 1121993,
+        "nc_combat_power": 1121993,
         "lumiel_points": 128,
         "pvp": {
           "score": 498,
@@ -21111,7 +21111,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=1006/%EC%B2%A0%ED%95%99"
       },
-      "updated_at": "2026-12-26T10:34:04+09:00"
+      "updated_at": "2026-12-26T17:29:21+09:00"
     },
     {
       "id": "kkokkoming",
@@ -23005,13 +23005,13 @@
       "image": "assets/kkokkoming.jpg",
       "image_remote": "https://profileimg.plaync.com/game_profile_images/aion2/images?gameServerKey=1006&charKey=283163826571152558",
       "atool": {
-        "updated_at": "2026. 12. 23. 15:23:01",
+        "updated_at": "2026. 12. 26. 17:31:17",
         "server_rank": 2387,
         "server_rank_percent": 10.14,
         "pve_score": null,
         "pve_score_updated_at": null,
-        "in_game_combat_power": 948852,
-        "nc_combat_power": 948852,
+        "in_game_combat_power": 962371,
+        "nc_combat_power": 962371,
         "lumiel_points": 126,
         "pvp": {
           "score": 487,
@@ -23061,7 +23061,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=1006/%EA%BC%AC%EA%BC%AC%EB%B0%8D"
       },
-      "updated_at": "2026-12-26T10:34:04+09:00"
+      "updated_at": "2026-12-26T17:29:21+09:00"
     }
   ]
 }
