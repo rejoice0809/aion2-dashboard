@@ -17,9 +17,9 @@
         "registered": 2
       }
     ],
-    "baseline_date": "2026-12-26",
-    "updated_at": "2026-12-26T17:29:21+09:00",
-    "updated_at_kst": "2026-12-26 17:29 KST",
+    "baseline_date": "2026-12-27",
+    "updated_at": "2026-12-27T00:13:52+09:00",
+    "updated_at_kst": "2026-12-27 00:13 KST",
     "registered": 12,
     "requested": 12,
     "source_primary": "AION2 공식 캐릭터 정보실 API (api-search.plaync.com · aion2.plaync.com)",
@@ -51,7 +51,7 @@
       "gender": "여성",
       "guild": "Dream",
       "item_level": 6919,
-      "combat_power": 1164278,
+      "combat_power": 1165470,
       "title": {
         "name": "비탄의 설원을 지배한",
         "grade": "Legend",
@@ -1537,10 +1537,10 @@
         {
           "name": "죽음[트리니엘]",
           "type": "Death",
-          "value": 108,
+          "value": 123,
           "effects": [
-            "치명타 증가 +10.8%",
-            "재생 관통 +10.8%"
+            "치명타 증가 +12.3%",
+            "재생 관통 +12.3%"
           ]
         },
         {
@@ -1951,7 +1951,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%A7%95%EC%95%84"
       },
-      "updated_at": "2026-12-26T17:29:21+09:00"
+      "updated_at": "2026-12-27T00:13:52+09:00"
     },
     {
       "id": "haenari",
@@ -1970,7 +1970,7 @@
       "gender": "여성",
       "guild": "Dream",
       "item_level": 6468,
-      "combat_power": 1023412,
+      "combat_power": 1024839,
       "title": {
         "name": "비탄의 설원을 지배한",
         "grade": "Legend",
@@ -3462,10 +3462,10 @@
         {
           "name": "죽음[트리니엘]",
           "type": "Death",
-          "value": 108,
+          "value": 123,
           "effects": [
-            "치명타 증가 +10.8%",
-            "재생 관통 +10.8%"
+            "치명타 증가 +12.3%",
+            "재생 관통 +12.3%"
           ]
         },
         {
@@ -3876,7 +3876,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%ED%95%B4%EB%82%98%EB%A6%AC"
       },
-      "updated_at": "2026-12-26T17:29:21+09:00"
+      "updated_at": "2026-12-27T00:13:52+09:00"
     },
     {
       "id": "jeongdanbi",
@@ -3894,8 +3894,8 @@
       "level": 55,
       "gender": "여성",
       "guild": "Dream",
-      "item_level": 5669,
-      "combat_power": 704707,
+      "item_level": 5670,
+      "combat_power": 706368,
       "title": {
         "name": "무스펠의 성배를 지배한",
         "grade": "Legend",
@@ -4106,23 +4106,22 @@
           "name": "루미엘",
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Weapon_Sword_1H.png",
           "boardOpen": 1,
-          "open": 58,
+          "open": 66,
           "total": 152,
-          "percent": 38,
+          "percent": 43,
           "statEffects": [
-            "생명력 +400",
-            "정신력 +400",
-            "추가 공격력 +50",
-            "공격력 증가 +6%",
-            "치명타 +80",
-            "방어력 증가 +3%",
-            "추가 방어력 +450",
-            "철벽 +1%",
+            "생명력 +600",
+            "정신력 +450",
             "재생 +1%",
             "치명타 저항 +100",
             "생명력 증가 +2%",
             "막기 +10",
-            "막기 관통 +10"
+            "추가 공격력 +75",
+            "공격력 증가 +6%",
+            "치명타 +90",
+            "막기 관통 +10",
+            "추가 방어력 +450",
+            "철벽 +1%"
           ],
           "skillEffects": []
         },
@@ -5781,7 +5780,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%A0%95%EB%8B%A8%EB%B9%84"
       },
-      "updated_at": "2026-12-26T17:29:21+09:00"
+      "updated_at": "2026-12-27T00:13:52+09:00"
     },
     {
       "id": "kkaseu",
@@ -7713,7 +7712,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EA%B9%8C%EC%8A%A4%ED%99%9C%EB%AA%85%EC%88%98"
       },
-      "updated_at": "2026-12-26T17:29:21+09:00"
+      "updated_at": "2026-12-27T00:13:52+09:00"
     },
     {
       "id": "penzal",
@@ -9629,7 +9628,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%ED%8E%9C%EC%9E%98"
       },
-      "updated_at": "2026-12-26T17:29:21+09:00"
+      "updated_at": "2026-12-27T00:13:52+09:00"
     },
     {
       "id": "almagel",
@@ -11534,7 +11533,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%95%8C%EB%A7%88%EA%B2%94"
       },
-      "updated_at": "2026-12-26T17:29:21+09:00"
+      "updated_at": "2026-12-27T00:13:52+09:00"
     },
     {
       "id": "burupen",
@@ -11552,8 +11551,8 @@
       "level": 50,
       "gender": "여성",
       "guild": "Dream",
-      "item_level": 5577,
-      "combat_power": 721043,
+      "item_level": 5681,
+      "combat_power": 747212,
       "title": {
         "name": "무스펠의 성배를 지배한",
         "grade": "Legend",
@@ -12410,7 +12409,7 @@
           "id": 12760000,
           "name": "충격 적중",
           "category": "Passive",
-          "level": 30,
+          "level": 31,
           "need_level": 1,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_006.png",
           "acquired": true,
@@ -12967,28 +12966,28 @@
         {
           "name": "정의[네자칸]",
           "type": "Justice",
-          "value": 45,
+          "value": 73,
           "effects": [
-            "방어력 증가 +4.5%",
-            "완벽 +4.5%"
+            "방어력 증가 +7.3%",
+            "완벽 +7.3%"
           ]
         },
         {
           "name": "자유[바이젤]",
           "type": "Freedom",
-          "value": 113,
+          "value": 94,
           "effects": [
-            "명중 증가 +11.3%",
-            "회피 증가 +11.3%"
+            "명중 증가 +9.4%",
+            "회피 증가 +9.4%"
           ]
         },
         {
           "name": "환상[카이시넬]",
           "type": "Illusion",
-          "value": 111,
+          "value": 118,
           "effects": [
-            "재시전 시간 -11.1%",
-            "철벽 관통 +11.1%"
+            "재시전 시간 -11.8%",
+            "철벽 관통 +11.8%"
           ]
         },
         {
@@ -13003,19 +13002,19 @@
         {
           "name": "시간[시엘]",
           "type": "Time",
-          "value": 163,
+          "value": 166,
           "effects": [
-            "전투 속도 +16.3%",
-            "강타 저항 +16.3%"
+            "전투 속도 +16.6%",
+            "강타 저항 +16.6%"
           ]
         },
         {
           "name": "파괴[지켈]",
           "type": "Destruction",
-          "value": 167,
+          "value": 176,
           "effects": [
-            "공격력 증가 +16.7%",
-            "완벽 저항 +16.7%"
+            "공격력 증가 +17.6%",
+            "완벽 저항 +17.6%"
           ]
         },
         {
@@ -13030,10 +13029,10 @@
         {
           "name": "지혜[루미엘]",
           "type": "Wisdom",
-          "value": 188,
+          "value": 196,
           "effects": [
-            "정신력 소모량 -18.8%",
-            "강타 +18.8%"
+            "정신력 소모량 -19.6%",
+            "강타 +19.6%"
           ]
         },
         {
@@ -13062,7 +13061,7 @@
           "name": "용암 심장의 화염검",
           "grade": "Epic",
           "enchant": 20,
-          "exceed": 3,
+          "exceed": 5,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_SW_SF_01.png"
         },
         {
@@ -13077,11 +13076,11 @@
         {
           "slot": "상의",
           "slot_code": "Torso",
-          "name": "나트하라의 흉갑",
+          "name": "바실루스의 흉갑",
           "grade": "Unique",
           "enchant": 10,
           "exceed": 0,
-          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0178_T04_Torso.png"
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0167_T03_Torso.png"
         },
         {
           "slot": "하의",
@@ -13131,11 +13130,11 @@
         {
           "slot": "망토",
           "slot_code": "Cape",
-          "name": "깨어난 알투라돈의 망토",
-          "grade": "Unique",
-          "enchant": 11,
-          "exceed": 0,
-          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0169_T03_Cape.png"
+          "name": "용암 심장의 망토",
+          "grade": "Epic",
+          "enchant": 20,
+          "exceed": 3,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Gerod_01_Cape.png"
         },
         {
           "slot": "허리띠",
@@ -13158,20 +13157,20 @@
         {
           "slot": "귀걸이 1",
           "slot_code": "Earring1",
-          "name": "비상하는 데바의 귀걸이",
-          "grade": "Unique",
-          "enchant": 15,
-          "exceed": 5,
-          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_Beads_03.png"
+          "name": "초월하는 데바의 귀걸이",
+          "grade": "Epic",
+          "enchant": 20,
+          "exceed": 3,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0015.png"
         },
         {
           "slot": "귀걸이 2",
           "slot_code": "Earring2",
-          "name": "비상하는 데바의 귀걸이",
-          "grade": "Unique",
-          "enchant": 15,
-          "exceed": 5,
-          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_Beads_03.png"
+          "name": "초월하는 데바의 귀걸이",
+          "grade": "Epic",
+          "enchant": 20,
+          "exceed": 3,
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0015.png"
         },
         {
           "slot": "반지 2",
@@ -13192,17 +13191,17 @@
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_Beads_03.png"
         },
         {
-          "slot": "팔찌 1",
-          "slot_code": "Bracelet1",
-          "name": "루드라의 팔찌",
+          "slot": "팔찌 2",
+          "slot_code": "Bracelet2",
+          "name": "초월하는 데바의 팔찌",
           "grade": "Epic",
-          "enchant": 12,
-          "exceed": 0,
+          "enchant": 20,
+          "exceed": 3,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Bracelet_R_026.png"
         },
         {
-          "slot": "팔찌 2",
-          "slot_code": "Bracelet2",
+          "slot": "팔찌 1",
+          "slot_code": "Bracelet1",
           "name": "초월하는 데바의 팔찌",
           "grade": "Epic",
           "enchant": 20,
@@ -13426,7 +13425,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EB%B6%80%EB%A3%A8%ED%8E%9C"
       },
-      "updated_at": "2026-12-26T17:29:21+09:00"
+      "updated_at": "2026-12-27T00:13:52+09:00"
     },
     {
       "id": "jangjjingjjing",
@@ -15349,7 +15348,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%9E%A5%EC%B0%A1%EC%B0%A1"
       },
-      "updated_at": "2026-12-26T17:29:21+09:00"
+      "updated_at": "2026-12-27T00:13:52+09:00"
     },
     {
       "id": "naksen",
@@ -15367,8 +15366,8 @@
       "level": 55,
       "gender": "여성",
       "guild": "Dream",
-      "item_level": 6543,
-      "combat_power": 973819,
+      "item_level": 6556,
+      "combat_power": 978219,
       "title": {
         "name": "비탄의 설원을 지배한",
         "grade": "Legend",
@@ -16966,8 +16965,8 @@
           "slot_code": "Cape",
           "name": "용암 심장의 망토",
           "grade": "Epic",
-          "enchant": 17,
-          "exceed": 0,
+          "enchant": 20,
+          "exceed": 2,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Gerod_01_Cape.png"
         },
         {
@@ -17268,7 +17267,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EB%82%99%EC%84%BC"
       },
-      "updated_at": "2026-12-26T17:29:21+09:00"
+      "updated_at": "2026-12-27T00:13:52+09:00"
     },
     {
       "id": "amssirung",
@@ -17286,8 +17285,8 @@
       "level": 55,
       "gender": "여성",
       "guild": "Dream",
-      "item_level": 6076,
-      "combat_power": 801930,
+      "item_level": 6121,
+      "combat_power": 810562,
       "title": {
         "name": "비탄의 설원이 익숙한",
         "grade": "Rare",
@@ -18868,7 +18867,7 @@
           "name": "용암 심장의 투구",
           "grade": "Epic",
           "enchant": 20,
-          "exceed": 0,
+          "exceed": 2,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Gerod_01_Helmet.png"
         },
         {
@@ -18904,7 +18903,7 @@
           "name": "용암 심장의 망토",
           "grade": "Epic",
           "enchant": 20,
-          "exceed": 0,
+          "exceed": 1,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Gerod_01_Cape.png"
         },
         {
@@ -18913,7 +18912,7 @@
           "name": "고결의 허리띠",
           "grade": "Epic",
           "enchant": 20,
-          "exceed": 0,
+          "exceed": 5,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Belt_R_041.png"
         },
         {
@@ -18922,7 +18921,7 @@
           "name": "용암 심장의 목걸이",
           "grade": "Epic",
           "enchant": 20,
-          "exceed": 3,
+          "exceed": 4,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_0075.png"
         },
         {
@@ -19196,7 +19195,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%95%94%EC%94%A8%EB%A3%BD"
       },
-      "updated_at": "2026-12-26T17:29:21+09:00"
+      "updated_at": "2026-12-27T00:13:52+09:00"
     },
     {
       "id": "cheolhak",
@@ -21111,7 +21110,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=1006/%EC%B2%A0%ED%95%99"
       },
-      "updated_at": "2026-12-26T17:29:21+09:00"
+      "updated_at": "2026-12-27T00:13:52+09:00"
     },
     {
       "id": "kkokkoming",
@@ -23061,7 +23060,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=1006/%EA%BC%AC%EA%BC%AC%EB%B0%8D"
       },
-      "updated_at": "2026-12-26T17:29:21+09:00"
+      "updated_at": "2026-12-27T00:13:52+09:00"
     }
   ]
 }
