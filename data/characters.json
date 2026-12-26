@@ -18,8 +18,8 @@
       }
     ],
     "baseline_date": "2026-12-26",
-    "updated_at": "2026-12-26T06:14:52+09:00",
-    "updated_at_kst": "2026-12-26 06:14 KST",
+    "updated_at": "2026-12-26T10:34:04+09:00",
+    "updated_at_kst": "2026-12-26 10:34 KST",
     "registered": 12,
     "requested": 12,
     "source_primary": "AION2 공식 캐릭터 정보실 API (api-search.plaync.com · aion2.plaync.com)",
@@ -1951,7 +1951,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%A7%95%EC%95%84"
       },
-      "updated_at": "2026-12-26T06:14:52+09:00"
+      "updated_at": "2026-12-26T10:34:04+09:00"
     },
     {
       "id": "haenari",
@@ -3876,7 +3876,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%ED%95%B4%EB%82%98%EB%A6%AC"
       },
-      "updated_at": "2026-12-26T06:14:52+09:00"
+      "updated_at": "2026-12-26T10:34:04+09:00"
     },
     {
       "id": "jeongdanbi",
@@ -5781,7 +5781,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%A0%95%EB%8B%A8%EB%B9%84"
       },
-      "updated_at": "2026-12-26T06:14:52+09:00"
+      "updated_at": "2026-12-26T10:34:04+09:00"
     },
     {
       "id": "kkaseu",
@@ -7713,7 +7713,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EA%B9%8C%EC%8A%A4%ED%99%9C%EB%AA%85%EC%88%98"
       },
-      "updated_at": "2026-12-26T06:14:52+09:00"
+      "updated_at": "2026-12-26T10:34:04+09:00"
     },
     {
       "id": "penzal",
@@ -9629,7 +9629,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%ED%8E%9C%EC%9E%98"
       },
-      "updated_at": "2026-12-26T06:14:52+09:00"
+      "updated_at": "2026-12-26T10:34:04+09:00"
     },
     {
       "id": "almagel",
@@ -11534,7 +11534,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%95%8C%EB%A7%88%EA%B2%94"
       },
-      "updated_at": "2026-12-26T06:14:52+09:00"
+      "updated_at": "2026-12-26T10:34:04+09:00"
     },
     {
       "id": "burupen",
@@ -13426,7 +13426,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EB%B6%80%EB%A3%A8%ED%8E%9C"
       },
-      "updated_at": "2026-12-26T06:14:52+09:00"
+      "updated_at": "2026-12-26T10:34:04+09:00"
     },
     {
       "id": "jangjjingjjing",
@@ -15349,7 +15349,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%9E%A5%EC%B0%A1%EC%B0%A1"
       },
-      "updated_at": "2026-12-26T06:14:52+09:00"
+      "updated_at": "2026-12-26T10:34:04+09:00"
     },
     {
       "id": "naksen",
@@ -17268,7 +17268,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EB%82%99%EC%84%BC"
       },
-      "updated_at": "2026-12-26T06:14:52+09:00"
+      "updated_at": "2026-12-26T10:34:04+09:00"
     },
     {
       "id": "amssirung",
@@ -19196,7 +19196,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%95%94%EC%94%A8%EB%A3%BD"
       },
-      "updated_at": "2026-12-26T06:14:52+09:00"
+      "updated_at": "2026-12-26T10:34:04+09:00"
     },
     {
       "id": "cheolhak",
@@ -21111,7 +21111,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=1006/%EC%B2%A0%ED%95%99"
       },
-      "updated_at": "2026-12-26T06:14:52+09:00"
+      "updated_at": "2026-12-26T10:34:04+09:00"
     },
     {
       "id": "kkokkoming",
@@ -23061,7 +23061,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=1006/%EA%BC%AC%EA%BC%AC%EB%B0%8D"
       },
-      "updated_at": "2026-12-26T06:14:52+09:00"
+      "updated_at": "2026-12-26T10:34:04+09:00"
     }
   ]
 }
