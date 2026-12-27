@@ -18,8 +18,8 @@
       }
     ],
     "baseline_date": "2026-12-27",
-    "updated_at": "2026-12-27T08:30:37+09:00",
-    "updated_at_kst": "2026-12-27 08:30 KST",
+    "updated_at": "2026-12-27T14:25:53+09:00",
+    "updated_at_kst": "2026-12-27 14:25 KST",
     "registered": 12,
     "requested": 12,
     "source_primary": "AION2 공식 캐릭터 정보실 API (api-search.plaync.com · aion2.plaync.com)",
@@ -1951,7 +1951,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%A7%95%EC%95%84"
       },
-      "updated_at": "2026-12-27T08:30:37+09:00"
+      "updated_at": "2026-12-27T14:25:53+09:00"
     },
     {
       "id": "haenari",
@@ -3876,7 +3876,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%ED%95%B4%EB%82%98%EB%A6%AC"
       },
-      "updated_at": "2026-12-27T08:30:37+09:00"
+      "updated_at": "2026-12-27T14:25:53+09:00"
     },
     {
       "id": "jeongdanbi",
@@ -5780,7 +5780,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%A0%95%EB%8B%A8%EB%B9%84"
       },
-      "updated_at": "2026-12-27T08:30:37+09:00"
+      "updated_at": "2026-12-27T14:25:53+09:00"
     },
     {
       "id": "kkaseu",
@@ -5799,7 +5799,7 @@
       "gender": "여성",
       "guild": "Dream",
       "item_level": 5648,
-      "combat_power": 727267,
+      "combat_power": 727454,
       "title": {
         "name": "무스펠의 성배를 지배한",
         "grade": "Legend",
@@ -7712,7 +7712,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EA%B9%8C%EC%8A%A4%ED%99%9C%EB%AA%85%EC%88%98"
       },
-      "updated_at": "2026-12-27T08:30:37+09:00"
+      "updated_at": "2026-12-27T14:25:53+09:00"
     },
     {
       "id": "penzal",
@@ -7731,7 +7731,7 @@
       "gender": "여성",
       "guild": "Dream",
       "item_level": 5624,
-      "combat_power": 675848,
+      "combat_power": 676032,
       "title": {
         "name": "무스펠의 성배를 지배한",
         "grade": "Legend",
@@ -9628,7 +9628,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%ED%8E%9C%EC%9E%98"
       },
-      "updated_at": "2026-12-27T08:30:37+09:00"
+      "updated_at": "2026-12-27T14:25:53+09:00"
     },
     {
       "id": "almagel",
@@ -11533,7 +11533,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%95%8C%EB%A7%88%EA%B2%94"
       },
-      "updated_at": "2026-12-27T08:30:37+09:00"
+      "updated_at": "2026-12-27T14:25:53+09:00"
     },
     {
       "id": "burupen",
@@ -11551,12 +11551,12 @@
       "level": 55,
       "gender": "여성",
       "guild": "Dream",
-      "item_level": 5681,
-      "combat_power": 749341,
+      "item_level": 5815,
+      "combat_power": 780047,
       "title": {
         "name": "무스펠의 성배를 지배한",
         "grade": "Legend",
-        "owned": 363,
+        "owned": 370,
         "total": 490,
         "equipped": [
           {
@@ -11616,17 +11616,17 @@
           "name": "네자칸",
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Weapon_Sword_1H.png",
           "boardOpen": 1,
-          "open": 114,
+          "open": 116,
           "total": 152,
-          "percent": 75,
+          "percent": 76,
           "statEffects": [
-            "생명력 +1200",
-            "정신력 +600",
-            "치명타 저항 +110",
+            "생명력 +1600",
+            "정신력 +250",
+            "치명타 저항 +80",
             "추가 공격력 +205",
-            "치명타 +150",
+            "치명타 +200",
             "재시전 시간 감소 +5%",
-            "추가 방어력 +1900",
+            "추가 방어력 +1800",
             "전투 속도 +5%"
           ],
           "skillEffects": [
@@ -11635,15 +11635,18 @@
             "쇠약의 맹타 +1",
             "연속 난타 +1",
             "방패 강타 +1",
+            "섬광 난무 +1",
             "섬멸 +1",
             "단죄의 가호 +2",
             "체력 강화 +2",
+            "포획 +1",
             "방패 돌격 +1",
+            "수호의 인장 +2",
             "심판 +1",
             "충격 해제 +1",
             "징벌 +1",
             "비호의 일격 +1",
-            "비호의 방패 +1"
+            "비호의 방패 +2"
           ]
         },
         {
@@ -11651,19 +11654,19 @@
           "name": "지켈",
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Weapon_Mace.png",
           "boardOpen": 1,
-          "open": 106,
+          "open": 112,
           "total": 152,
-          "percent": 70,
+          "percent": 74,
           "statEffects": [
-            "생명력 +1100",
+            "생명력 +1300",
             "피해 내성 +10%",
             "추가 명중 +150",
-            "정신력 +550",
+            "정신력 +100",
             "피해 증폭 +10%",
             "치명타 저항 +120",
             "추가 공격력 +100",
-            "치명타 +140",
-            "추가 방어력 +550"
+            "치명타 +210",
+            "추가 방어력 +800"
           ],
           "skillEffects": [
             "맹렬한 일격 +1",
@@ -11673,6 +11676,7 @@
             "모욕의 포효 +2",
             "연속 난타 +1",
             "방패 강타 +1",
+            "섬광 난무 +1",
             "섬멸 +1",
             "포획 +1",
             "방패 돌격 +1",
@@ -11689,18 +11693,18 @@
           "name": "바이젤",
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Weapon_Sword_1H.png",
           "boardOpen": 1,
-          "open": 107,
+          "open": 119,
           "total": 152,
-          "percent": 70,
+          "percent": 78,
           "statEffects": [
-            "생명력 +1500",
+            "생명력 +1800",
             "치명타 피해 증폭 +20%",
-            "정신력 +650",
-            "치명타 저항 +110",
+            "정신력 +300",
+            "치명타 저항 +80",
             "추가 공격력 +105",
             "치명타 피해 내성 +20%",
-            "치명타 +120",
-            "추가 방어력 +500"
+            "치명타 +200",
+            "추가 방어력 +800"
           ],
           "skillEffects": [
             "맹렬한 일격 +1",
@@ -11710,16 +11714,21 @@
             "쇠약의 맹타 +1",
             "연속 난타 +1",
             "모욕의 포효 +1",
+            "방패 강타 +1",
+            "섬광 난무 +1",
             "섬멸 +1",
             "단죄의 가호 +1",
             "체력 강화 +1",
+            "포획 +1",
             "방패 돌격 +1",
+            "수호의 인장 +1",
             "격앙 +1",
             "심판 +1",
             "충격 해제 +1",
             "징벌 +1",
             "비호의 일격 +1",
-            "충격 적중 +1"
+            "충격 적중 +1",
+            "비호의 방패 +1"
           ]
         },
         {
@@ -11727,34 +11736,41 @@
           "name": "트리니엘",
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Weapon_Mace.png",
           "boardOpen": 1,
-          "open": 104,
+          "open": 109,
           "total": 152,
-          "percent": 68,
+          "percent": 72,
           "statEffects": [
-            "생명력 +1100",
-            "정신력 +500",
-            "다단 히트 저항 +12%",
-            "치명타 저항 +120",
+            "생명력 +1600",
+            "정신력 +50",
+            "치명타 저항 +130",
             "추가 공격력 +100",
-            "치명타 +150",
+            "치명타 +200",
             "다단 히트 적중 +12%",
-            "추가 방어력 +700"
+            "추가 방어력 +650"
           ],
           "skillEffects": [
             "맹렬한 일격 +1",
             "철벽 방어 +1",
             "고통 차단 +1",
             "생존 의지 +1",
+            "쇠약의 맹타 +1",
             "모욕의 포효 +1",
             "연속 난타 +1",
+            "섬광 난무 +1",
+            "방패 강타 +1",
             "단죄의 가호 +1",
             "섬멸 +1",
             "체력 강화 +1",
             "포획 +1",
+            "수호의 인장 +1",
+            "방패 돌격 +1",
             "격앙 +1",
             "심판 +1",
+            "충격 해제 +1",
             "징벌 +1",
-            "충격 적중 +1"
+            "비호의 일격 +1",
+            "충격 적중 +1",
+            "비호의 방패 +1"
           ]
         },
         {
@@ -11762,22 +11778,24 @@
           "name": "루미엘",
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Weapon_Sword_1H.png",
           "boardOpen": 1,
-          "open": 46,
+          "open": 94,
           "total": 152,
-          "percent": 30,
+          "percent": 62,
           "statEffects": [
-            "생명력 +500",
-            "정신력 +500",
-            "재생 +2%",
-            "치명타 저항 +50",
-            "생명력 증가 +2%",
-            "막기 +10",
-            "추가 공격력 +25",
+            "생명력 +1200",
+            "정신력 +400",
+            "추가 공격력 +85",
             "공격력 증가 +6%",
-            "치명타 +70",
-            "막기 관통 +10",
-            "추가 방어력 +200",
-            "철벽 +1%"
+            "치명타 +160",
+            "방어력 증가 +4.5%",
+            "추가 방어력 +950",
+            "철벽 +2%",
+            "추가 명중 +10",
+            "추가 회피 +10",
+            "치명타 저항 +110",
+            "생명력 증가 +2%",
+            "막기 +20",
+            "막기 관통 +20"
           ],
           "skillEffects": []
         },
@@ -11964,7 +11982,7 @@
           "id": 12130000,
           "name": "포획",
           "category": "Active",
-          "level": 13,
+          "level": 15,
           "need_level": 1,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_013.png",
           "acquired": true,
@@ -12001,7 +12019,7 @@
           "id": 12100000,
           "name": "방패 강타",
           "category": "Active",
-          "level": 12,
+          "level": 14,
           "need_level": 1,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_010.png",
           "acquired": true,
@@ -12082,7 +12100,7 @@
           "id": 12340000,
           "name": "섬광 난무",
           "category": "Active",
-          "level": 9,
+          "level": 13,
           "need_level": 1,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_027.png",
           "acquired": true,
@@ -12118,7 +12136,7 @@
           "id": 12270000,
           "name": "쇠약의 맹타",
           "category": "Active",
-          "level": 13,
+          "level": 14,
           "need_level": 1,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_025.png",
           "acquired": true,
@@ -12155,7 +12173,7 @@
           "id": 12350000,
           "name": "비호의 일격",
           "category": "Active",
-          "level": 14,
+          "level": 15,
           "need_level": 1,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_035.png",
           "acquired": true,
@@ -12197,7 +12215,7 @@
           "id": 12430000,
           "name": "방패 돌격",
           "category": "Active",
-          "level": 6,
+          "level": 7,
           "need_level": 1,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_015.png",
           "acquired": true,
@@ -12310,7 +12328,7 @@
           "id": 12260000,
           "name": "충격 해제",
           "category": "Active",
-          "level": 12,
+          "level": 13,
           "need_level": 1,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_002.png",
           "acquired": true,
@@ -12361,7 +12379,7 @@
           "id": 12720000,
           "name": "비호의 방패",
           "category": "Passive",
-          "level": 11,
+          "level": 14,
           "need_level": 1,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_Passive_002.png",
           "acquired": true,
@@ -12397,7 +12415,7 @@
           "id": 12750000,
           "name": "수호의 인장",
           "category": "Passive",
-          "level": 10,
+          "level": 14,
           "need_level": 1,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_Passive_005.png",
           "acquired": true,
@@ -13070,7 +13088,7 @@
           "name": "용암 심장의 결계",
           "grade": "Epic",
           "enchant": 20,
-          "exceed": 3,
+          "exceed": 5,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_SF_01.png"
         },
         {
@@ -13214,7 +13232,7 @@
           "name": "칼드릭스의 브로치",
           "grade": "Unique",
           "enchant": 15,
-          "exceed": 3,
+          "exceed": 5,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Brooch_A_u_001.png"
         },
         {
@@ -13223,7 +13241,7 @@
           "name": "칼드릭스의 브로치",
           "grade": "Unique",
           "enchant": 15,
-          "exceed": 3,
+          "exceed": 5,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Brooch_A_u_001.png"
         },
         {
@@ -13425,7 +13443,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EB%B6%80%EB%A3%A8%ED%8E%9C"
       },
-      "updated_at": "2026-12-27T08:30:37+09:00"
+      "updated_at": "2026-12-27T14:25:53+09:00"
     },
     {
       "id": "jangjjingjjing",
@@ -15348,7 +15366,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%9E%A5%EC%B0%A1%EC%B0%A1"
       },
-      "updated_at": "2026-12-27T08:30:37+09:00"
+      "updated_at": "2026-12-27T14:25:53+09:00"
     },
     {
       "id": "naksen",
@@ -17267,7 +17285,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EB%82%99%EC%84%BC"
       },
-      "updated_at": "2026-12-27T08:30:37+09:00"
+      "updated_at": "2026-12-27T14:25:53+09:00"
     },
     {
       "id": "amssirung",
@@ -17286,7 +17304,7 @@
       "gender": "여성",
       "guild": "Dream",
       "item_level": 6121,
-      "combat_power": 810462,
+      "combat_power": 810562,
       "title": {
         "name": "비탄의 설원이 익숙한",
         "grade": "Rare",
@@ -19195,7 +19213,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%95%94%EC%94%A8%EB%A3%BD"
       },
-      "updated_at": "2026-12-27T08:30:37+09:00"
+      "updated_at": "2026-12-27T14:25:53+09:00"
     },
     {
       "id": "cheolhak",
@@ -21110,7 +21128,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=1006/%EC%B2%A0%ED%95%99"
       },
-      "updated_at": "2026-12-27T08:30:37+09:00"
+      "updated_at": "2026-12-27T14:25:53+09:00"
     },
     {
       "id": "kkokkoming",
@@ -23060,7 +23078,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=1006/%EA%BC%AC%EA%BC%AC%EB%B0%8D"
       },
-      "updated_at": "2026-12-27T08:30:37+09:00"
+      "updated_at": "2026-12-27T14:25:53+09:00"
     }
   ]
 }
