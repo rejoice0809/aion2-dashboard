@@ -65,6 +65,10 @@
     padding:8px 12px;border:1px solid var(--border);border-radius:10px;background:var(--panel-2);
   }
   .hub-link:hover{border-color:var(--accent);text-decoration:none;color:var(--bright)}
+  /* 허브(rejoice.kr)에서 들어온 경우에만 허브 연결 링크 표시 — 기본은 숨김(FOUC 방지) */
+  .hub-link,.hub-backlink{display:none}
+  html.from-hub .hub-link{display:inline-block}
+  html.from-hub .hub-backlink{display:block}
   .btn{
     font:inherit;font-weight:800;font-size:13px;cursor:pointer;
     padding:9px 14px;border-radius:10px;border:1px solid transparent;
@@ -579,6 +583,38 @@
     .ip-loading{padding:24px 12px;font-size:12px}
   }
 </style>
+<script>
+(function () {
+  var show = false;
+  try {
+    if (new URLSearchParams(location.search).get("from") === "hub") show = true;
+  } catch (e) {}
+  var selfRef = false;
+  try {
+    var ref = document.referrer || "";
+    if (ref) {
+      var origin = new URL(ref).origin;
+      if (origin === "https://rejoice.kr" || origin === "https://www.rejoice.kr") { show = true; }
+      else if (origin === location.origin) selfRef = true;
+    }
+  } catch (e) {}
+  var navType = "";
+  try {
+    var nav = performance.getEntriesByType && performance.getEntriesByType("navigation")[0];
+    if (nav) navType = nav.type || "";
+  } catch (e) {}
+  try {
+    if (show) {
+      sessionStorage.setItem("hubEntry", "1");
+    } else if (sessionStorage.getItem("hubEntry") === "1" && (navType === "reload" || navType === "back_forward" || selfRef)) {
+      show = true; // 같은 탭 새로고침·뒤로가기·내부 링크 이동은 유지, 주소 직접 입력/북마크는 숨김
+    } else {
+      sessionStorage.removeItem("hubEntry");
+    }
+  } catch (e) {}
+  if (show) document.documentElement.classList.add("from-hub");
+})();
+</script>
 </head>
 <body>
 
@@ -624,7 +660,7 @@
         <b>출처</b> · AION2 공식 캐릭터 정보실 API (<a href="https://aion2.plaync.com/ko-kr/characters/index" target="_blank" rel="noopener">aion2.plaync.com</a>) ·
         아툴 (<a href="https://www.aion2tool.com/" target="_blank" rel="noopener">aion2tool.com</a>) 스코어 참고
       </div>
-      <div><a href="https://rejoice.kr/">rejoice.kr</a></div>
+      <div class="hub-backlink"><a href="https://rejoice.kr/">rejoice.kr</a></div>
     </div>
     <div style="margin-top:8px">
       아이온2 공식 API는 다른 도메인 브라우저에서의 직접 호출(CORS)을 허용하지 않아,
