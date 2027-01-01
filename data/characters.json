@@ -17,9 +17,9 @@
         "registered": 2
       }
     ],
-    "baseline_date": "2027-01-01",
-    "updated_at": "2027-01-01T18:36:49+09:00",
-    "updated_at_kst": "2027-01-01 18:36 KST",
+    "baseline_date": "2027-01-02",
+    "updated_at": "2027-01-02T03:04:21+09:00",
+    "updated_at_kst": "2027-01-02 03:04 KST",
     "registered": 12,
     "requested": 12,
     "source_primary": "AION2 공식 캐릭터 정보실 API (api-search.plaync.com · aion2.plaync.com)",
@@ -50,8 +50,8 @@
       "level": 55,
       "gender": "여성",
       "guild": "Dream",
-      "item_level": 7046,
-      "combat_power": 1210148,
+      "item_level": 7047,
+      "combat_power": 1219763,
       "title": {
         "name": "비탄의 설원을 지배한",
         "grade": "Legend",
@@ -1793,7 +1793,7 @@
           "slot_code": "Pendant",
           "name": "드라코닉 펜던트",
           "grade": "Epic",
-          "enchant": 17,
+          "enchant": 19,
           "exceed": 0,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Pendant_A_e_001.png"
         }
@@ -1895,13 +1895,13 @@
       "image": "assets/jinga.jpg",
       "image_remote": "https://profileimg.plaync.com/game_profile_images/aion2/images?gameServerKey=2003&charKey=568016503002109529",
       "atool": {
-        "updated_at": "2026. 12. 29. 21:18:34",
-        "server_rank": 168,
-        "server_rank_percent": 7.97,
+        "updated_at": "2027. 01. 02. 03:04:31",
+        "server_rank": 165,
+        "server_rank_percent": 7.83,
         "pve_score": null,
         "pve_score_updated_at": null,
-        "in_game_combat_power": 1165471,
-        "nc_combat_power": 1165471,
+        "in_game_combat_power": 1219763,
+        "nc_combat_power": 1219763,
         "lumiel_points": 166,
         "pvp": {
           "score": 551,
@@ -1951,7 +1951,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%A7%95%EC%95%84"
       },
-      "updated_at": "2027-01-01T18:36:49+09:00"
+      "updated_at": "2027-01-02T03:04:21+09:00"
     },
     {
       "id": "haenari",
@@ -3820,13 +3820,13 @@
       "image": "assets/haenari.jpg",
       "image_remote": "https://profileimg.plaync.com/game_profile_images/aion2/images?gameServerKey=2003&charKey=568016503002409476",
       "atool": {
-        "updated_at": "2026. 12. 29. 21:18:42",
-        "server_rank": 168,
-        "server_rank_percent": 7.97,
+        "updated_at": "2027. 01. 02. 03:04:40",
+        "server_rank": 165,
+        "server_rank_percent": 7.83,
         "pve_score": null,
         "pve_score_updated_at": null,
-        "in_game_combat_power": 1024840,
-        "nc_combat_power": 1024840,
+        "in_game_combat_power": 1025006,
+        "nc_combat_power": 1025006,
         "lumiel_points": 88,
         "pvp": {
           "score": 456,
@@ -3876,7 +3876,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%ED%95%B4%EB%82%98%EB%A6%AC"
       },
-      "updated_at": "2027-01-01T18:36:49+09:00"
+      "updated_at": "2027-01-02T03:04:21+09:00"
     },
     {
       "id": "jeongdanbi",
@@ -5724,13 +5724,13 @@
       "image": "assets/jeongdanbi.jpg",
       "image_remote": "https://profileimg.plaync.com/game_profile_images/aion2/images?gameServerKey=2003&charKey=568016503002227621",
       "atool": {
-        "updated_at": "2026. 12. 29. 21:18:50",
-        "server_rank": 168,
-        "server_rank_percent": 7.97,
+        "updated_at": "2027. 01. 02. 03:04:49",
+        "server_rank": 165,
+        "server_rank_percent": 7.83,
         "pve_score": null,
         "pve_score_updated_at": null,
-        "in_game_combat_power": 706369,
-        "nc_combat_power": 706369,
+        "in_game_combat_power": 706525,
+        "nc_combat_power": 706525,
         "lumiel_points": 86,
         "pvp": {
           "score": 300,
@@ -5780,7 +5780,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%A0%95%EB%8B%A8%EB%B9%84"
       },
-      "updated_at": "2027-01-01T18:36:49+09:00"
+      "updated_at": "2027-01-02T03:04:21+09:00"
     },
     {
       "id": "kkaseu",
@@ -7656,13 +7656,13 @@
       "image": "assets/kkaseu.jpg",
       "image_remote": "https://profileimg.plaync.com/game_profile_images/aion2/images?gameServerKey=2003&charKey=568016503002233233",
       "atool": {
-        "updated_at": "2026. 12. 29. 21:18:58",
-        "server_rank": 168,
-        "server_rank_percent": 7.97,
+        "updated_at": "2027. 01. 02. 03:04:58",
+        "server_rank": 165,
+        "server_rank_percent": 7.83,
         "pve_score": null,
         "pve_score_updated_at": null,
-        "in_game_combat_power": 727460,
-        "nc_combat_power": 727460,
+        "in_game_combat_power": 727593,
+        "nc_combat_power": 727593,
         "lumiel_points": 62,
         "pvp": {
           "score": 304,
@@ -7712,7 +7712,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EA%B9%8C%EC%8A%A4%ED%99%9C%EB%AA%85%EC%88%98"
       },
-      "updated_at": "2027-01-01T18:36:49+09:00"
+      "updated_at": "2027-01-02T03:04:21+09:00"
     },
     {
       "id": "penzal",
@@ -7731,7 +7731,7 @@
       "gender": "여성",
       "guild": "Dream",
       "item_level": 5641,
-      "combat_power": 681623,
+      "combat_power": 681629,
       "title": {
         "name": "무스펠의 성배를 지배한",
         "grade": "Legend",
@@ -9582,13 +9582,13 @@
       "image": "assets/penzal.jpg",
       "image_remote": "https://profileimg.plaync.com/game_profile_images/aion2/images?gameServerKey=2003&charKey=568016503002384595",
       "atool": {
-        "updated_at": "2026. 12. 29. 21:19:07",
-        "server_rank": 168,
-        "server_rank_percent": 7.97,
+        "updated_at": "2027. 01. 02. 03:05:07",
+        "server_rank": 165,
+        "server_rank_percent": 7.83,
         "pve_score": 307498,
         "pve_score_updated_at": "2026-07-25T09:39:03",
         "in_game_combat_power": 794262,
-        "nc_combat_power": 681440,
+        "nc_combat_power": 681629,
         "lumiel_points": 17,
         "pvp": {
           "score": 390,
@@ -9638,7 +9638,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%ED%8E%9C%EC%9E%98"
       },
-      "updated_at": "2027-01-01T18:36:49+09:00"
+      "updated_at": "2027-01-02T03:04:21+09:00"
     },
     {
       "id": "almagel",
@@ -11487,13 +11487,13 @@
       "image": "assets/almagel.jpg",
       "image_remote": "https://profileimg.plaync.com/game_profile_images/aion2/images?gameServerKey=2003&charKey=568016503002281008",
       "atool": {
-        "updated_at": "2026. 12. 29. 21:19:15",
-        "server_rank": 168,
-        "server_rank_percent": 7.97,
+        "updated_at": "2027. 01. 02. 03:05:17",
+        "server_rank": 165,
+        "server_rank_percent": 7.83,
         "pve_score": null,
         "pve_score_updated_at": null,
-        "in_game_combat_power": 619336,
-        "nc_combat_power": 619336,
+        "in_game_combat_power": 619495,
+        "nc_combat_power": 619495,
         "lumiel_points": 70,
         "pvp": {
           "score": 261,
@@ -11543,7 +11543,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%95%8C%EB%A7%88%EA%B2%94"
       },
-      "updated_at": "2027-01-01T18:36:49+09:00"
+      "updated_at": "2027-01-02T03:04:21+09:00"
     },
     {
       "id": "burupen",
@@ -11562,7 +11562,7 @@
       "gender": "여성",
       "guild": "Dream",
       "item_level": 5910,
-      "combat_power": 813858,
+      "combat_power": 813860,
       "title": {
         "name": "무스펠의 성배를 지배한",
         "grade": "Legend",
@@ -13397,13 +13397,13 @@
       "image": "assets/burupen.jpg",
       "image_remote": "https://profileimg.plaync.com/game_profile_images/aion2/images?gameServerKey=2003&charKey=568016503002387381",
       "atool": {
-        "updated_at": "2026. 12. 29. 21:19:23",
-        "server_rank": 164,
-        "server_rank_percent": 7.78,
+        "updated_at": "2027. 01. 02. 03:05:25",
+        "server_rank": 165,
+        "server_rank_percent": 7.83,
         "pve_score": null,
         "pve_score_updated_at": null,
-        "in_game_combat_power": 813711,
-        "nc_combat_power": 813711,
+        "in_game_combat_power": 813860,
+        "nc_combat_power": 813860,
         "lumiel_points": 167,
         "pvp": {
           "score": 306,
@@ -13453,7 +13453,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EB%B6%80%EB%A3%A8%ED%8E%9C"
       },
-      "updated_at": "2027-01-01T18:36:49+09:00"
+      "updated_at": "2027-01-02T03:04:21+09:00"
     },
     {
       "id": "jangjjingjjing",
@@ -13471,8 +13471,8 @@
       "level": 55,
       "gender": "여성",
       "guild": "Dream",
-      "item_level": 6936,
-      "combat_power": 1151264,
+      "item_level": 6957,
+      "combat_power": 1154569,
       "title": {
         "name": "비탄의 설원을 지배한",
         "grade": "Legend",
@@ -14355,7 +14355,7 @@
           "id": 16800000,
           "name": "연속 역류",
           "category": "Passive",
-          "level": 15,
+          "level": 14,
           "need_level": 1,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_013.png",
           "acquired": true,
@@ -15097,17 +15097,17 @@
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_Beads_06.png"
         },
         {
-          "slot": "귀걸이 1",
-          "slot_code": "Earring1",
-          "name": "빛나는 기룡왕의 귀걸이",
+          "slot": "귀걸이 2",
+          "slot_code": "Earring2",
+          "name": "빛나는 멸룡왕의 귀걸이",
           "grade": "Epic",
           "enchant": 20,
           "exceed": 5,
-          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0025.png"
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_Beads_06.png"
         },
         {
-          "slot": "귀걸이 2",
-          "slot_code": "Earring2",
+          "slot": "귀걸이 1",
+          "slot_code": "Earring1",
           "name": "빛나는 멸룡왕의 귀걸이",
           "grade": "Epic",
           "enchant": 20,
@@ -15218,7 +15218,7 @@
           "slot_code": "Pendant",
           "name": "드라코닉 펜던트",
           "grade": "Epic",
-          "enchant": 15,
+          "enchant": 16,
           "exceed": 0,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_ACC_Pendant_A_e_001.png"
         }
@@ -15320,13 +15320,13 @@
       "image": "assets/jangjjingjjing.jpg",
       "image_remote": "https://profileimg.plaync.com/game_profile_images/aion2/images?gameServerKey=2003&charKey=568016503002186457",
       "atool": {
-        "updated_at": "2026. 12. 29. 21:19:32",
-        "server_rank": 164,
-        "server_rank_percent": 7.78,
+        "updated_at": "2027. 01. 02. 03:05:35",
+        "server_rank": 165,
+        "server_rank_percent": 7.83,
         "pve_score": null,
         "pve_score_updated_at": null,
-        "in_game_combat_power": 1130517,
-        "nc_combat_power": 1130517,
+        "in_game_combat_power": 1154569,
+        "nc_combat_power": 1154569,
         "lumiel_points": 177,
         "pvp": {
           "score": 615,
@@ -15376,7 +15376,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%9E%A5%EC%B0%A1%EC%B0%A1"
       },
-      "updated_at": "2027-01-01T18:36:49+09:00"
+      "updated_at": "2027-01-02T03:04:21+09:00"
     },
     {
       "id": "naksen",
@@ -17239,13 +17239,13 @@
       "image": "assets/naksen.jpg",
       "image_remote": "https://profileimg.plaync.com/game_profile_images/aion2/images?gameServerKey=2003&charKey=568016503002108337",
       "atool": {
-        "updated_at": "2026. 12. 29. 21:19:39",
-        "server_rank": 164,
-        "server_rank_percent": 7.78,
+        "updated_at": "2027. 01. 02. 03:05:44",
+        "server_rank": 165,
+        "server_rank_percent": 7.83,
         "pve_score": null,
         "pve_score_updated_at": null,
-        "in_game_combat_power": 978233,
-        "nc_combat_power": 978233,
+        "in_game_combat_power": 1004750,
+        "nc_combat_power": 1004750,
         "lumiel_points": 137,
         "pvp": {
           "score": 535,
@@ -17295,7 +17295,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EB%82%99%EC%84%BC"
       },
-      "updated_at": "2027-01-01T18:36:49+09:00"
+      "updated_at": "2027-01-02T03:04:21+09:00"
     },
     {
       "id": "amssirung",
@@ -19167,13 +19167,13 @@
       "image": "assets/amssirung.jpg",
       "image_remote": "https://profileimg.plaync.com/game_profile_images/aion2/images?gameServerKey=2003&charKey=568016503002466177",
       "atool": {
-        "updated_at": "2026. 12. 29. 21:19:48",
-        "server_rank": 164,
-        "server_rank_percent": 7.78,
+        "updated_at": "2027. 01. 02. 03:05:52",
+        "server_rank": 165,
+        "server_rank_percent": 7.83,
         "pve_score": null,
         "pve_score_updated_at": null,
-        "in_game_combat_power": 817065,
-        "nc_combat_power": 817065,
+        "in_game_combat_power": 831604,
+        "nc_combat_power": 831604,
         "lumiel_points": 171,
         "pvp": {
           "score": 379,
@@ -19223,7 +19223,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=2003/%EC%95%94%EC%94%A8%EB%A3%BD"
       },
-      "updated_at": "2027-01-01T18:36:49+09:00"
+      "updated_at": "2027-01-02T03:04:21+09:00"
     },
     {
       "id": "cheolhak",
@@ -21082,13 +21082,13 @@
       "image": "assets/cheolhak.jpg",
       "image_remote": "https://profileimg.plaync.com/game_profile_images/aion2/images?gameServerKey=1006&charKey=283163826570985264",
       "atool": {
-        "updated_at": "2026. 12. 29. 21:19:56",
+        "updated_at": "2027. 01. 02. 03:06:01",
         "server_rank": 1617,
         "server_rank_percent": 6.87,
         "pve_score": 381634,
         "pve_score_updated_at": "2026-11-07T15:35:42",
         "in_game_combat_power": 1131022,
-        "nc_combat_power": 1131022,
+        "nc_combat_power": 1130405,
         "lumiel_points": 128,
         "pvp": {
           "score": 498,
@@ -21138,7 +21138,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=1006/%EC%B2%A0%ED%95%99"
       },
-      "updated_at": "2027-01-01T18:36:49+09:00"
+      "updated_at": "2027-01-02T03:04:21+09:00"
     },
     {
       "id": "kkokkoming",
@@ -23032,13 +23032,13 @@
       "image": "assets/kkokkoming.jpg",
       "image_remote": "https://profileimg.plaync.com/game_profile_images/aion2/images?gameServerKey=1006&charKey=283163826571152558",
       "atool": {
-        "updated_at": "2026. 12. 29. 21:20:04",
+        "updated_at": "2027. 01. 02. 03:06:10",
         "server_rank": 2387,
         "server_rank_percent": 10.14,
         "pve_score": null,
         "pve_score_updated_at": null,
         "in_game_combat_power": 968990,
-        "nc_combat_power": 968990,
+        "nc_combat_power": 963626,
         "lumiel_points": 126,
         "pvp": {
           "score": 487,
@@ -23088,7 +23088,7 @@
         "pvp_captured_at": "2026-12-23",
         "page_url": "https://www.aion2tool.com/char/serverid=1006/%EA%BC%AC%EA%BC%AC%EB%B0%8D"
       },
-      "updated_at": "2027-01-01T18:36:49+09:00"
+      "updated_at": "2027-01-02T03:04:21+09:00"
     }
   ]
 }
